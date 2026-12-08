@@ -1,7 +1,7 @@
 // First-visit welcome dialog: split layout with cover portrait + hire-inspired pitch.
-import { createDialog } from './dialog.js?v=2.0.6';
-import { esc, html, resolve, qs } from './dom.js?v=2.0.6';
-import { icon } from './icons.js?v=2.0.6';
+import { createDialog } from './dialog.js?v=2.0.7';
+import { esc, html, resolve, qs } from './dom.js?v=2.0.7';
+import { icon } from './icons.js?v=2.0.7';
 
 const STORAGE_KEY = 'attaatariq:welcome-v1';
 
@@ -17,7 +17,7 @@ function markup(content) {
   const hire = content.hire || {};
   const profile = content.profile || {};
   const cover = resolve(profile.images?.portrait || 'assets/image/covers/image.jpg');
-  const shape = resolve('assets/image/shape/8.png');
+  const shape = resolve('assets/image/shape/shape-3.png');
 
   return html`
     <div class="welcome dialog__scroll">

@@ -1,11 +1,11 @@
 // Home page: renders every section from content.json, projects.json and blog.json.
-import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce, prefersReducedMotion, initials } from './dom.js?v=2.0.6';
-import { postCard, bindPostCards } from './posts.js?v=2.0.6';
-import { icon } from './icons.js?v=2.0.6';
-import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.6';
-import { openLightbox } from './gallery.js?v=2.0.6';
-import { initRotator } from './motion.js?v=2.0.6';
-import { initComposer } from './contact.js?v=2.0.6';
+import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce, prefersReducedMotion, initials } from './dom.js?v=2.0.7';
+import { postCard, bindPostCards } from './posts.js?v=2.0.7';
+import { icon } from './icons.js?v=2.0.7';
+import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.7';
+import { openLightbox } from './gallery.js?v=2.0.7';
+import { initRotator } from './motion.js?v=2.0.7';
+import { initComposer } from './contact.js?v=2.0.7';
 
 const sectionHead = ({ eyebrow, title, intro }, extra = '') => html`
   <header class="section-head" data-reveal>
@@ -655,8 +655,8 @@ function renderContact(content, settings) {
 function renderHire(content) {
   const hire = content.hire;
   if (!hire) return;
-  const shape = resolve('assets/image/shape/8.png');
-  const sparkle = resolve('assets/image/shape/6.png');
+  const shape = resolve('assets/image/shape/shape-3.png');
+  const sparkle = resolve('assets/image/shape/shape-1.png');
   render('#hire-content', html`
     <div class="container">
       <div class="hire__panel" data-reveal>

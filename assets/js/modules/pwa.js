@@ -63,10 +63,11 @@ async function registerServiceWorker() {
 }
 
 function setupInstall() {
+  // Do not call preventDefault() on beforeinstallprompt — that suppresses Chrome's
+  // install banner and triggers a DevTools notice until prompt() is called.
+  // Chromium can show its own install UI; we only surface a custom control on iOS.
   window.addEventListener('beforeinstallprompt', (event) => {
-    event.preventDefault();
     deferredPrompt = event;
-    setInstallVisible(true);
   });
 
   window.addEventListener('appinstalled', () => {
@@ -81,10 +82,14 @@ function setupInstall() {
   document.addEventListener('click', async (event) => {
     if (!event.target.closest('[data-install]')) return;
     if (deferredPrompt) {
-      deferredPrompt.prompt();
-      const { outcome } = await deferredPrompt.userChoice;
-      deferredPrompt = null;
-      if (outcome === 'accepted') setInstallVisible(false);
+      try {
+        deferredPrompt.prompt();
+        const { outcome } = await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        if (outcome === 'accepted') setInstallVisible(false);
+      } catch {
+        deferredPrompt = null;
+      }
     } else if (isIOS()) {
       showToast('Tap the Share button, then choose "Add to Home Screen".', { title: 'Install on iPhone or iPad', duration: 8000 });
     }

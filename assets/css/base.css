@@ -27,6 +27,7 @@ body {
   color: var(--c-text);
   font-family: var(--f-body);
   font-size: var(--fs-base);
+  font-weight: 300;
   line-height: var(--lh-body);
   font-optical-sizing: auto;
   -webkit-font-smoothing: antialiased;
@@ -100,9 +101,9 @@ h2,
 h3,
 h4 {
   font-family: var(--f-display);
-  font-weight: 650;
+  font-weight: 600;
   line-height: var(--lh-snug);
-  letter-spacing: -0.02em;
+  letter-spacing: 0.02em;
   text-wrap: balance;
   overflow-wrap: break-word;
 }

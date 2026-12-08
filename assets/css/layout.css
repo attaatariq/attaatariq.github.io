@@ -44,8 +44,9 @@
 
 .section-title {
   font-size: var(--fs-2xl);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 .section-intro {
@@ -406,7 +407,7 @@
   padding-top: var(--s-9);
   border-top: 1px solid var(--c-border);
   background:
-    radial-gradient(ellipse 60% 80% at 10% 0%, rgba(201, 164, 92, 0.06), transparent 60%),
+    radial-gradient(ellipse 60% 80% at 10% 0%, rgba(255, 182, 70, 0.06), transparent 60%),
     var(--c-bg);
 }
 
@@ -531,7 +532,7 @@
   letter-spacing: -0.06em;
   text-align: center;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(201, 164, 92, 0.18);
+  -webkit-text-stroke: 1px rgba(255, 182, 70, 0.18);
 }
 
 /* ---------- Back to top ---------- */

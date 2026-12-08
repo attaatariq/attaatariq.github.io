@@ -1,11 +1,11 @@
 // Home page: renders every section from content.json, projects.json and blog.json.
-import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce } from './dom.js?v=2.0.1';
-import { postCard } from './posts.js?v=2.0.1';
-import { icon } from './icons.js?v=2.0.1';
-import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.1';
-import { openLightbox } from './gallery.js?v=2.0.1';
-import { initRotator } from './motion.js?v=2.0.1';
-import { initComposer } from './contact.js?v=2.0.1';
+import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce, prefersReducedMotion, initials } from './dom.js?v=2.0.5';
+import { postCard, bindPostCards } from './posts.js?v=2.0.5';
+import { icon } from './icons.js?v=2.0.5';
+import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.5';
+import { openLightbox } from './gallery.js?v=2.0.5';
+import { initRotator } from './motion.js?v=2.0.5';
+import { initComposer } from './contact.js?v=2.0.5';
 
 const sectionHead = ({ eyebrow, title, intro }, extra = '') => html`
   <header class="section-head" data-reveal>
@@ -164,28 +164,51 @@ function renderExpertise(content) {
       </div>
     </div>`);
 
+  const root = qs('.expertise');
   const tabs = qsa('.expertise__tab');
   const panelEl = qs('#expertise-panel');
+  let index = 0;
+  let timer = null;
+  const reduced = prefersReducedMotion();
+
   const select = (i, focus = false) => {
+    index = (i + tabs.length) % tabs.length;
     tabs.forEach((t, n) => {
-      t.setAttribute('aria-selected', String(n === i));
-      t.tabIndex = n === i ? 0 : -1;
+      t.setAttribute('aria-selected', String(n === index));
+      t.tabIndex = n === index ? 0 : -1;
     });
-    panelEl.setAttribute('aria-labelledby', tabs[i].id);
-    panelEl.innerHTML = panel(expertise.pillars[i]);
-    if (focus) tabs[i].focus();
+    panelEl.setAttribute('aria-labelledby', tabs[index].id);
+    panelEl.innerHTML = panel(expertise.pillars[index]);
+    if (focus) tabs[index].focus();
   };
+
+  const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
+  const start = () => {
+    if (reduced || timer) return;
+    timer = setInterval(() => select(index + 1), 3000);
+  };
+
   tabs.forEach((t, i) => {
-    t.addEventListener('click', () => select(i));
+    t.addEventListener('click', () => { select(i); stop(); start(); });
     t.addEventListener('keydown', (e) => {
       const keys = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 };
       if (keys[e.key]) {
         e.preventDefault();
-        select((i + keys[e.key] + tabs.length) % tabs.length, true);
-      } else if (e.key === 'Home') { e.preventDefault(); select(0, true); }
-      else if (e.key === 'End') { e.preventDefault(); select(tabs.length - 1, true); }
+        select(i + keys[e.key], true);
+        stop();
+        start();
+      } else if (e.key === 'Home') { e.preventDefault(); select(0, true); stop(); start(); }
+      else if (e.key === 'End') { e.preventDefault(); select(tabs.length - 1, true); stop(); start(); }
     });
   });
+
+  root.addEventListener('pointerenter', stop);
+  root.addEventListener('pointerleave', start);
+  root.addEventListener('focusin', stop);
+  root.addEventListener('focusout', (e) => {
+    if (!root.contains(e.relatedTarget)) start();
+  });
+  start();
 }
 
 function renderServices(content) {
@@ -356,16 +379,27 @@ function renderWork(content, projects) {
 function renderRecognition(content, projects) {
   const { recognition } = content;
   const project = projects.projects.find((p) => p.slug === recognition.project);
-  const [main, second] = recognition.images;
+  const [main, ...carousel] = recognition.images;
+  const slides = carousel.length ? carousel : [];
+
   render('#recognition-content', html`
     <div class="container recognition__grid">
       <div class="recognition__photos" data-reveal="scale">
         <button type="button" class="recognition__photo" data-rec="0" aria-label="View photo: ${esc(main.caption)}">
           ${img(main.src, { alt: main.alt, sizes: '(min-width: 980px) 640px, 100vw', prefer: 1200 })}
         </button>
-        ${second ? `<button type="button" class="recognition__photo recognition__photo--secondary" data-rec="1" aria-label="View photo: ${esc(second.caption)}">
-          ${img(second.src, { alt: second.alt, sizes: '(min-width: 980px) 300px, 46vw', prefer: 640 })}
-        </button>` : ''}
+        ${slides.length ? `
+        <div class="recognition__photo recognition__photo--secondary" data-rec-carousel>
+          <div class="recognition__track" style="--slides:${slides.length}">
+            ${slides.map((s, i) => `
+              <button type="button" class="recognition__slide${i === 0 ? ' is-active' : ''}" data-rec="${i + 1}" aria-label="View photo: ${esc(s.caption)}" aria-hidden="${i === 0 ? 'false' : 'true'}">
+                ${img(s.src, { alt: s.alt, sizes: '(min-width: 980px) 300px, 46vw', prefer: 640 })}
+              </button>`).join('')}
+          </div>
+          <div class="recognition__dots" role="tablist" aria-label="Recognition photos">
+            ${slides.map((s, i) => `<button type="button" class="recognition__dot${i === 0 ? ' is-active' : ''}" role="tab" aria-selected="${i === 0}" aria-label="Show photo ${i + 1}" data-rec-dot="${i}"></button>`).join('')}
+          </div>
+        </div>` : ''}
         <div class="recognition__seal" aria-hidden="true">
           <svg viewBox="0 0 108 108"><defs><path id="seal-path" d="M54 54m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><text><textPath href="#seal-path">Shield of Honour · Govt. of Pakistan · </textPath></text></svg>
           ${icon('award')}
@@ -384,6 +418,135 @@ function renderRecognition(content, projects) {
   qsa('[data-rec]').forEach((btn) => btn.addEventListener('click', () => {
     openLightbox(recognition.images, Number(btn.dataset.rec), { label: recognition.title, trigger: btn });
   }));
+
+  const carouselRoot = qs('[data-rec-carousel]');
+  if (!carouselRoot || slides.length < 2) return;
+
+  const track = carouselRoot.querySelector('.recognition__track');
+  const slideEls = qsa('.recognition__slide', carouselRoot);
+  const dots = qsa('[data-rec-dot]', carouselRoot);
+  let active = 0;
+  let timer = null;
+  const reduced = prefersReducedMotion();
+
+  const show = (i) => {
+    active = (i + slides.length) % slides.length;
+    track.style.transform = `translateX(-${active * 100}%)`;
+    slideEls.forEach((el, n) => {
+      el.classList.toggle('is-active', n === active);
+      el.setAttribute('aria-hidden', String(n !== active));
+    });
+    dots.forEach((d, n) => {
+      d.classList.toggle('is-active', n === active);
+      d.setAttribute('aria-selected', String(n === active));
+    });
+  };
+
+  const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
+  const start = () => {
+    if (reduced || timer) return;
+    timer = setInterval(() => show(active + 1), 2000);
+  };
+
+  dots.forEach((d) => d.addEventListener('click', () => {
+    show(Number(d.dataset.recDot));
+    stop();
+    start();
+  }));
+
+  carouselRoot.addEventListener('pointerenter', stop);
+  carouselRoot.addEventListener('pointerleave', start);
+  carouselRoot.addEventListener('focusin', stop);
+  carouselRoot.addEventListener('focusout', (e) => {
+    if (!carouselRoot.contains(e.relatedTarget)) start();
+  });
+  start();
+}
+
+function renderImpact(content) {
+  const impact = content.impact;
+  const items = content.testimonials || [];
+  if (!impact || !items.length) {
+    const section = qs('#impact');
+    if (section) section.hidden = true;
+    return;
+  }
+
+  const card = (t, i) => {
+    const mark = initials(t.name || t.title);
+    const photo = resolve(t.image);
+    const body = t.text || t.quote || '';
+    return `<article class="impact-card${i === 0 ? ' is-active' : ''}" data-impact-slide="${i}" aria-hidden="${i === 0 ? 'false' : 'true'}">
+      <div class="impact-card__media" data-initials="${esc(mark)}">
+        <img src="${esc(photo)}" alt="${esc(t.name || '')}" width="420" height="520" loading="lazy" decoding="async" onerror="this.remove()">
+        ${t.label ? `<span class="impact-card__badge">${esc(t.label)}</span>` : ''}
+      </div>
+      <div class="impact-card__content">
+        <span class="impact-card__mark" aria-hidden="true">”</span>
+        <h3 class="impact-card__title">${esc(t.title || t.name)}</h3>
+        <p class="impact-card__subtitle">${esc(t.subtitle || t.role || '')}</p>
+        <hr class="impact-card__rule" aria-hidden="true">
+        <p class="impact-card__text">${esc(body)}</p>
+        <p class="impact-card__byline">${esc(t.name)}</p>
+      </div>
+    </article>`;
+  };
+
+  render('#impact-content', html`
+    <div class="container impact__grid">
+      <div class="impact__intro" data-reveal>
+        <span class="impact__pill">${esc(impact.eyebrow)}</span>
+        <h2 class="impact__heading">${esc(impact.title)}</h2>
+        ${impact.stat ? `<div class="impact__stat">
+          <div class="impact__ring" aria-hidden="true"><span>${esc(impact.stat.value)}</span></div>
+          <p class="impact__stat-label">${esc(impact.stat.label)}</p>
+        </div>` : ''}
+      </div>
+      <div class="impact__stage" data-reveal data-impact-root>
+        <div class="impact__viewport">
+          ${items.map((t, i) => card(t, i)).join('')}
+        </div>
+        <div class="impact__controls">
+          <button type="button" class="impact__arrow" data-impact-prev aria-label="Previous highlight">${icon('chevron-left')}</button>
+          <div class="impact__bars" role="tablist" aria-label="Impact highlights">
+            ${items.map((_, i) => `<button type="button" class="impact__bar${i === 0 ? ' is-active' : ''}" role="tab" aria-selected="${i === 0}" data-impact-dot="${i}" aria-label="Show highlight ${i + 1}"></button>`).join('')}
+          </div>
+          <button type="button" class="impact__arrow" data-impact-next aria-label="Next highlight">${icon('chevron-right')}</button>
+        </div>
+      </div>
+    </div>`);
+
+  const root = qs('[data-impact-root]');
+  const slides = qsa('[data-impact-slide]', root);
+  const dots = qsa('[data-impact-dot]', root);
+  let active = 0;
+  let timer = null;
+  const reduced = prefersReducedMotion();
+
+  const show = (i) => {
+    active = (i + slides.length) % slides.length;
+    slides.forEach((el, n) => {
+      el.classList.toggle('is-active', n === active);
+      el.setAttribute('aria-hidden', String(n !== active));
+    });
+    dots.forEach((d, n) => {
+      d.classList.toggle('is-active', n === active);
+      d.setAttribute('aria-selected', String(n === active));
+    });
+  };
+
+  const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
+  const start = () => {
+    if (reduced || slides.length < 2 || timer) return;
+    timer = setInterval(() => show(active + 1), 5500);
+  };
+
+  qs('[data-impact-prev]', root)?.addEventListener('click', () => { show(active - 1); stop(); start(); });
+  qs('[data-impact-next]', root)?.addEventListener('click', () => { show(active + 1); stop(); start(); });
+  dots.forEach((d) => d.addEventListener('click', () => { show(Number(d.dataset.impactDot)); stop(); start(); }));
+  root.addEventListener('pointerenter', stop);
+  root.addEventListener('pointerleave', start);
+  start();
 }
 
 function renderEducation(content) {
@@ -405,7 +568,7 @@ function renderEducation(content) {
 
 function renderBlogTeaser(content, blog) {
   const section = qs('#writing');
-  const posts = (blog.posts || []).filter((p) => p.featured).slice(0, 3);
+  const posts = [...(blog.posts || [])].filter((p) => p.featured).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
   if (!posts.length) {
     section.hidden = true;
     return;
@@ -414,9 +577,10 @@ function renderBlogTeaser(content, blog) {
   render('#writing-content', html`
     <div class="container">
       ${sectionHead(content.blog)}
-      <div class="posts-grid">${posts.map((p) => postCard(p)).join('')}</div>
+      <div class="posts-grid" data-blog-teaser>${posts.map((p) => postCard(p)).join('')}</div>
       <div class="work__more"><a class="btn btn--ghost" href="${esc(resolve(content.blog.cta.href))}">${esc(content.blog.cta.label)}${icon('arrow-right', 'icon--arrow')}</a></div>
     </div>`);
+  bindPostCards(qs('[data-blog-teaser]'), blog.posts);
 }
 
 function renderContact(content, settings) {
@@ -441,6 +605,10 @@ function renderContact(content, settings) {
             <span class="contact-item__icon">${icon('phone')}</span>
             <span class="contact-item__body"><span class="contact-item__label">Phone</span><a class="contact-item__value" href="tel:${esc(profile.phoneHref)}">${esc(profile.phone)}</a></span>
             <button type="button" class="icon-btn" data-copy="${esc(profile.phoneHref)}" data-copy-label="Phone number" aria-label="Copy phone number">${icon('copy')}</button>
+          </li>
+          <li class="contact-item card">
+            <span class="contact-item__icon">${icon('whatsapp')}</span>
+            <span class="contact-item__body"><span class="contact-item__label">WhatsApp</span><a class="contact-item__value" href="https://wa.me/${esc(profile.phoneHref.replace('+', ''))}" target="_blank" rel="noopener noreferrer">${esc(profile.phone)}</a></span>
           </li>
           <li class="contact-item card">
             <span class="contact-item__icon">${icon('map-pin')}</span>
@@ -484,6 +652,28 @@ function renderContact(content, settings) {
   });
 }
 
+function renderHire(content) {
+  const hire = content.hire;
+  if (!hire) return;
+  const shape = resolve('assets/image/shape/8.png');
+  const sparkle = resolve('assets/image/shape/6.png');
+  render('#hire-content', html`
+    <div class="container">
+      <div class="hire__panel" data-reveal>
+        <img class="hire__shape" src="${esc(shape)}" alt="" width="280" height="280" decoding="async" aria-hidden="true">
+        <img class="hire__sparkle" src="${esc(sparkle)}" alt="" width="120" height="120" decoding="async" aria-hidden="true">
+        <div class="hire__copy">
+          <span class="eyebrow">${esc(hire.eyebrow)}</span>
+          <h2 class="hire__title">${esc(hire.title)}</h2>
+          <p class="hire__text">${esc(hire.text)}</p>
+          <div class="hire__actions">
+            <a class="btn btn--primary" href="${esc(resolve(hire.ctaPrimary.href))}" data-magnetic>${esc(hire.ctaPrimary.label)}${icon('arrow-right', 'icon--arrow')}</a>
+          </div>
+        </div>
+      </div>
+    </div>`);
+}
+
 export function renderHome({ content, projects, blog, settings }) {
   renderHero(content, projects, settings);
   renderMarquee(content);
@@ -494,7 +684,9 @@ export function renderHome({ content, projects, blog, settings }) {
   renderExperience(content, projects);
   renderWork(content, projects);
   renderRecognition(content, projects);
+  renderImpact(content);
   renderEducation(content);
   renderBlogTeaser(content, blog);
+  renderHire(content);
   renderContact(content, settings);
 }

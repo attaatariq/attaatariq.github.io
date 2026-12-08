@@ -6,15 +6,169 @@
     "excerpt": "One or two sentence summary shown on cards.",
     "date": "YYYY-MM-DD",
     "readingTime": "6 min read",
-    "tags": ["Laravel", "DevOps"],
+    "tags": ["AI", "Strategy"],
     "featured": false,
     "cover": { "src": "assets/image/blog/example.jpg", "alt": "Describe the cover image" },
-    "url": "Full URL of the article (e.g. LinkedIn, Medium, dev.to) or a site-relative path",
-    "external": true
+    "body": ["Paragraphs of the article."],
+    "url": "Optional external URL",
+    "external": false
   },
   "emptyState": {
     "title": "Articles are on the way.",
-    "text": "I'm preparing write-ups on backend architecture, passwordless security, DevOps pipelines and practical AI integration, drawn from systems I've built and run in production. Until then, the projects page tells those stories through the work itself."
+    "text": "I'm preparing write-ups on backend architecture, passwordless security, DevOps pipelines and practical AI integration, drawn from systems I've built and run in production."
   },
-  "posts": []
+  "posts": [
+    {
+      "slug": "ai-beyond-chatbots-infrastructure-agents-robotics",
+      "title": "AI Is Moving Beyond Chatbots: The Next Battle Is Infrastructure, Agents & Robotics",
+      "excerpt": "The AI race is no longer just about smarter LLMs. The winners will combine models, compute, agents, robotics and real-world business applications.",
+      "date": "2026-03-18",
+      "readingTime": "7 min read",
+      "tags": ["AI", "Infrastructure", "Agents"],
+      "featured": true,
+      "cover": {
+        "src": "assets/image/blog/blog1.jpg",
+        "alt": "Abstract visualization of AI systems, infrastructure and robotics"
+      },
+      "body": [
+        "The AI race is no longer just about building smarter large language models. It is about turning AI into systems that can think, act, automate and interact with the physical world.",
+        "Chat interfaces were a breakthrough for adoption, but they are only the surface. The deeper competition is happening underneath — in infrastructure, autonomy and deployment into real businesses and machines.",
+        "### Five developments worth watching",
+        "1. **Frontier AI** — OpenAI, Anthropic, Google and leading Chinese AI companies continue to push reasoning, coding and autonomous capabilities. Each leap raises the bar for what “good enough” software assistance looks like.",
+        "2. **AI hardware** — Google is strengthening its TPU ecosystem, challenging NVIDIA’s long dominance in AI computing. Access to efficient, scalable compute is becoming a strategic advantage of its own.",
+        "3. **Robotics** — The United States and China are accelerating work on humanoid robots and physical AI. Models that can plan in software are beginning to meet actuators that can work in the real world.",
+        "4. **AI agents** — AI is moving beyond answering questions toward executing business tasks and workflows: researching, drafting, coordinating tools and completing multi-step jobs with less hand-holding.",
+        "5. **AI independence** — Countries such as India are investing in domestic AI capabilities, with attention to local languages and industry-specific solutions rather than only chasing the largest general models.",
+        "### The takeaway",
+        "The next AI leaders will not necessarily be those who train the biggest models. They will be the ones who successfully combine powerful models, computing infrastructure, autonomous agents, robotics and real-world business applications into reliable systems.",
+        "For builders and organisations, that means shifting attention from demos to durable platforms: evaluation, security, observability, cost control and the human workflows that AI is meant to improve."
+      ]
+    },
+    {
+      "slug": "global-ai-race-beyond-usa-china",
+      "title": "The Global AI Race: Is It Just the USA and China?",
+      "excerpt": "The US and China lead across the AI stack — but other countries still have leverage in chips, automation and applied AI. You do not need the next OpenAI to benefit.",
+      "date": "2026-02-26",
+      "readingTime": "6 min read",
+      "tags": ["AI", "Geopolitics", "Strategy"],
+      "featured": true,
+      "cover": {
+        "src": "assets/image/blog/blog2.jpg",
+        "alt": "Global map style graphic representing international AI competition"
+      },
+      "body": [
+        "The United States and China are emerging as the two dominant AI superpowers — and for good reason.",
+        "**United States:** Leading in frontier LLMs, AI research, computing infrastructure and major companies such as OpenAI, Anthropic and Google.",
+        "**China:** Advancing rapidly in LLMs, industrial robotics, electric vehicles, batteries, drones and large-scale manufacturing.",
+        "But the AI race is not only about building smarter models. It is about controlling the ecosystem around them: AI chips, infrastructure, robotics, manufacturing and real-world applications.",
+        "### What about the rest of the world?",
+        "Other countries hold critical pieces of the stack even when they are not racing for the largest general models:",
+        "- **Taiwan** — advanced semiconductor manufacturing.",
+        "- **Netherlands** — critical chipmaking technology through ASML.",
+        "- **South Korea** — semiconductors and robotics.",
+        "- **Japan and Germany** — industrial automation and robotics.",
+        "- **France and the United Kingdom** — AI research and innovation.",
+        "### Have other countries lost the AI race?",
+        "Not entirely. Very few can compete with the US and China across the entire AI technology stack. That does not mean the opportunity has closed.",
+        "You do not need to build the next OpenAI to benefit from the AI revolution. Countries and companies can create enormous value by applying AI to their industries, businesses and economies — in healthcare, logistics, government services, finance, education and manufacturing.",
+        "The practical question for most organisations is not “Can we train a frontier model?” It is “Where can applied AI improve decisions, reduce waste and create durable advantage with the stack we can access today?”"
+      ]
+    },
+    {
+      "slug": "ai-is-learning-to-code-are-we-learning-to-work-with-ai",
+      "title": "AI Is Learning How We Code. But Are We Learning How to Work With AI?",
+      "excerpt": "AI is moving past line suggestions into build, test, debug and ship. The bigger shift is how teams solve problems and deliver value — not just how fast they type.",
+      "date": "2026-01-30",
+      "readingTime": "5 min read",
+      "tags": ["AI", "Engineering", "Careers"],
+      "featured": true,
+      "cover": {
+        "src": "assets/image/blog/blog3.jpg",
+        "alt": "Developer working alongside AI coding tools on a dark interface"
+      },
+      "body": [
+        "We are moving beyond AI simply suggesting lines of code. It is now helping developers build, test, debug and ship software faster — across editors, pull requests, incident response and documentation.",
+        "From a business and technology perspective, the bigger shift is not only writing code faster. It is how teams solve problems, make decisions and deliver real value.",
+        "### What is actually changing",
+        "AI coding tools compress the distance between intent and a first working draft. That raises the value of clear requirements, strong review habits, architecture judgment and production ownership. Speed without those fundamentals just produces broken systems faster.",
+        "The teams getting leverage treat AI as a force multiplier inside a disciplined engineering process: version control, tests, security review, observability and accountable release practices.",
+        "### The developer role is evolving",
+        "The role of developers is not disappearing. It is evolving — and so are the skills that make someone valuable. Specifying problems well, validating AI output, integrating systems, and owning reliability in production matter more than memorising every API surface.",
+        "The quiet advantage goes to engineers who can work with AI without surrendering standards: people who ask better questions, catch subtle failures and keep the customer outcome in view."
+      ]
+    },
+    {
+      "slug": "simulation-hypothesis-and-the-nature-of-reality",
+      "title": "Have You Ever Wondered Whether What We Call Reality Is Truly the Base Reality?",
+      "excerpt": "From atoms to quantum observation to the simulation hypothesis — why the deepest questions about existence remain unsettled, and why that mystery still matters.",
+      "date": "2025-12-12",
+      "readingTime": "8 min read",
+      "tags": ["Philosophy", "Science", "Technology"],
+      "featured": false,
+      "cover": {
+        "src": "assets/image/blog/blog4.jpg",
+        "alt": "Abstract cosmic and digital layers suggesting nested realities"
+      },
+      "body": [
+        "Have you ever wondered whether what we call reality is truly the base reality?",
+        "Science tells us that we are made of cells, cells of molecules, molecules of atoms, and atoms of subatomic particles. If we keep asking what lies beneath each layer, we eventually reach questions that science cannot yet fully answer.",
+        "Quantum physics deepens the mystery. The observer effect suggests that observation plays a fundamental role in how reality behaves at the smallest scales. At the deepest level, we still do not fully understand what reality actually is.",
+        "### Why the simulation hypothesis fascinates",
+        "This is why the simulation hypothesis remains compelling. In The Matrix, characters discover that their world is not the final layer of reality — that people, buildings and even the sky are ultimately code, while consciousness exists within a constructed environment.",
+        "Now imagine a video game character becoming conscious. It would naturally believe its game world is the only reality and that time began when its world appeared. Yet we know its entire universe is code running in a reality beyond its own.",
+        "Could our universe be similar? The Big Bang explains how our universe evolved, but it does not necessarily explain what existed before it or beyond it. Just as a game character cannot perceive the world of its creators, perhaps we cannot perceive a deeper layer of reality.",
+        "### Holding the question carefully",
+        "There is no evidence that we live in a simulation. Intellectual honesty requires that clarity. Still, when we consider the mysteries of quantum physics, consciousness and the nature of existence, it is hard not to wonder whether this universe is the final reality — or one layer of something much larger.",
+        "For technologists, the thought experiment is also practical: systems we build create worlds for users. Interfaces, permissions and data models shape what people can see and do. That is a small reminder that “reality,” for most people most of the time, is mediated by design."
+      ]
+    },
+    {
+      "slug": "creative-destruction-and-daily-improvement",
+      "title": "A World of Destruction Is the Best World You Can Live In",
+      "excerpt": "Evolution needs disruption. The healthiest systems — markets, products, careers — improve by challenging themselves a little every day.",
+      "date": "2025-11-08",
+      "readingTime": "4 min read",
+      "tags": ["Mindset", "Growth", "Systems"],
+      "featured": false,
+      "cover": {
+        "src": "assets/image/blog/blog5.jpg",
+        "alt": "Dynamic abstract forms suggesting change, disruption and renewal"
+      },
+      "body": [
+        "A world of destruction is the best world you can live in — when evolution and destruction are not interrupted. It is best for the world to disrupt itself in order to improve by one or two percent every day.",
+        "That idea sounds harsh until you translate it into systems language. Stagnation is not safety. Unexamined processes accumulate debt. Teams that never retire bad habits slowly lose the ability to adapt.",
+        "### Productive disruption",
+        "Creative destruction is not chaos for its own sake. It is the disciplined willingness to replace what no longer serves: an outdated architecture, a brittle workflow, a comfortable assumption about the market.",
+        "In software, that looks like incremental refactors, honest post-mortems, retiring features that confuse users, and measuring outcomes instead of activity. Small, continuous pressure toward better is usually healthier than rare, dramatic rewrites.",
+        "### One or two percent a day",
+        "Compounding improvement is quiet. A one-percent gain in clarity, reliability or customer trust does not trend on social media — but over months it separates durable products from fragile ones.",
+        "The practical invitation is simple: protect the conditions for evolution. Make it safe to challenge weak ideas. Keep feedback loops short. Prefer continuous adjustment over waiting for a crisis to force change."
+      ]
+    },
+    {
+      "slug": "the-world-ahead-2027",
+      "title": "What Could the World Look Like in 2027?",
+      "excerpt": "AI, geopolitics, economies, climate and space are accelerating together. 2027 may be a defining year — and adaptability matters more than prediction.",
+      "date": "2025-10-21",
+      "readingTime": "5 min read",
+      "tags": ["Future", "AI", "Strategy"],
+      "featured": false,
+      "cover": {
+        "src": "assets/image/blog/blog6.jpg",
+        "alt": "Futuristic skyline suggesting technology and global change toward 2027"
+      },
+      "body": [
+        "What could the world look like in 2027? The future is arriving faster than many of us expected.",
+        "Artificial intelligence is transforming industries. Global politics are becoming increasingly unpredictable. Economies face new pressures. Climate challenges are intensifying. Humanity is moving closer to a new era of space exploration.",
+        "2027 could be a defining year for technology, business, international relations and everyday life.",
+        "### Why this moment feels different",
+        "These forces are not unfolding in isolation. AI changes labour and defence. Geopolitics reshapes supply chains for chips and energy. Climate risk affects insurance, agriculture and migration. Space and dual-use technologies blur civilian and strategic domains.",
+        "One thing is becoming increasingly clear: the world is changing, and staying informed, adaptable and prepared matters more than ever. The future does not wait for us to catch up.",
+        "### Looking ahead with discipline",
+        "Prediction is fragile; preparation is not. Organisations that invest in learning, resilient infrastructure and clear decision rights will navigate surprise better than those optimised only for yesterday’s stability.",
+        "An interesting perspective on major trends expected to shape the years ahead is The Economist’s “The World Ahead” series — useful not as prophecy, but as a structured prompt to stress-test strategy against plausible futures.",
+        "Source framing: The World Ahead 2027 · The Economist."
+      ]
+    }
+  ]
 }

@@ -7,23 +7,23 @@
   },
   "design": {
     "colors": {
-      "bg": "#0A0B0D",
-      "bgElevated": "#111317",
-      "bgSoft": "#171A1F",
-      "surface": "#1C1F25",
-      "border": "rgba(255, 255, 255, 0.08)",
-      "text": "#ECE7DF",
-      "textMuted": "#9C978E",
-      "brass": "#C9A45C",
-      "brassBright": "#E2C17F",
-      "sage": "#7FB3A0",
+      "bg": "#080808",
+      "bgElevated": "#121212",
+      "bgSoft": "#1A1A1A",
+      "surface": "#1F1F1F",
+      "border": "rgba(255, 255, 255, 0.09)",
+      "text": "#FFFFFF",
+      "textMuted": "#B0ABA3",
+      "brass": "#FFB646",
+      "brassBright": "#FFE9D9",
+      "sage": "#30D56E",
       "white": "#FFFFFF",
-      "focus": "#E2C17F",
-      "danger": "#E07A6B"
+      "focus": "#FFB646",
+      "danger": "#FF6B5A"
     },
     "typography": {
-      "heading": "Bricolage Grotesque",
-      "body": "Manrope",
+      "heading": "Teko",
+      "body": "Kanit",
       "mono": "JetBrains Mono"
     }
   },
@@ -33,7 +33,7 @@
     "detailDialogs": true,
     "scrollReveal": true,
     "counters": true,
-    "welcomePopup": false,
+    "welcomePopup": true,
     "copyEmail": true,
     "contactComposer": true,
     "backToTop": true,
@@ -69,8 +69,8 @@
     "scope": "./",
     "display": "standalone",
     "orientation": "any",
-    "themeColor": "#0A0B0D",
-    "backgroundColor": "#0A0B0D",
+    "themeColor": "#080808",
+    "backgroundColor": "#080808",
     "categories": ["business", "productivity"],
     "cacheNamespace": "attaatariq",
     "install": {
@@ -98,7 +98,7 @@
       "icon512": { "src": "assets/image/icons/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
       "maskable192": { "src": "assets/image/icons/imsk-192.png", "type": "image/png", "sizes": "192x192", "purpose": "maskable" },
       "maskable512": { "src": "assets/image/icons/imsk-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" },
-      "maskIcon": { "src": "assets/image/icons/mask-icon.svg", "color": "#C9A45C" }
+      "maskIcon": { "src": "assets/image/icons/mask-icon.svg", "color": "#FFB646" }
     },
     "social": {
       "src": "assets/image/covers/og-image.jpg",
@@ -108,8 +108,8 @@
       "alt": "Atta Ullah Tariq — Senior Full Stack Software Engineer"
     },
     "fonts": [
-      { "family": "Bricolage Grotesque", "src": "assets/fonts/bricolage-grotesque-var.woff2", "weight": "200 800" },
-      { "family": "Manrope", "src": "assets/fonts/manrope-var.woff2", "weight": "200 800" },
+      { "family": "Teko", "src": "https://fonts.googleapis.com/css2?family=Teko:wght@400;500;600;700&display=swap", "weight": "400 700" },
+      { "family": "Kanit", "src": "https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap", "weight": "300 700" },
       { "family": "JetBrains Mono", "src": "assets/fonts/jetbrains-mono-var.woff2", "weight": "100 800" }
     ]
   }

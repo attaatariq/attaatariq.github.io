@@ -20,7 +20,7 @@
   width: 900px;
   height: 900px;
   transform: translate(-50%, -60%);
-  background: radial-gradient(circle, rgba(201, 164, 92, 0.12), transparent 60%);
+  background: radial-gradient(circle, rgba(255, 182, 70, 0.12), transparent 60%);
   pointer-events: none;
 }
 
@@ -53,7 +53,7 @@
   line-height: 0.85;
   letter-spacing: -0.06em;
   color: transparent;
-  background: linear-gradient(180deg, var(--c-brass-bright), rgba(201, 164, 92, 0.08) 85%);
+  background: linear-gradient(180deg, var(--c-brass-bright), rgba(255, 182, 70, 0.08) 85%);
   -webkit-background-clip: text;
   background-clip: text;
 }

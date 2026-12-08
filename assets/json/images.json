@@ -946,45 +946,108 @@
         }
       ]
     },
-    "assets/image/work/Shield2.jpg": {
-      "width": 6000,
-      "height": 6000,
+    "assets/image/work/Shield2.png": {
+      "width": 1360,
+      "height": 770,
       "variants": [
         {
           "src": "assets/image/work/optimized/Shield2-640.webp",
           "width": 640,
-          "height": 640
+          "height": 362
         },
         {
           "src": "assets/image/work/optimized/Shield2-1200.webp",
           "width": 1200,
-          "height": 1200
+          "height": 679
         },
         {
-          "src": "assets/image/work/optimized/Shield2-1920.webp",
+          "src": "assets/image/work/optimized/Shield2-1360.webp",
+          "width": 1360,
+          "height": 770
+        }
+      ]
+    },
+    "assets/image/work/Shield3.jpg": {
+      "width": 4160,
+      "height": 2773,
+      "variants": [
+        {
+          "src": "assets/image/work/optimized/Shield3-640.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "assets/image/work/optimized/Shield3-1200.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "assets/image/work/optimized/Shield3-1920.webp",
           "width": 1920,
-          "height": 1920
+          "height": 1280
+        }
+      ]
+    },
+    "assets/image/work/Shield4.jpg": {
+      "width": 4160,
+      "height": 2773,
+      "variants": [
+        {
+          "src": "assets/image/work/optimized/Shield4-640.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "assets/image/work/optimized/Shield4-1200.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "src": "assets/image/work/optimized/Shield4-1920.webp",
+          "width": 1920,
+          "height": 1280
+        }
+      ]
+    },
+    "assets/image/work/Shield5.jpg": {
+      "width": 1280,
+      "height": 720,
+      "variants": [
+        {
+          "src": "assets/image/work/optimized/Shield5-640.webp",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "src": "assets/image/work/optimized/Shield5-1200.webp",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "src": "assets/image/work/optimized/Shield5-1280.webp",
+          "width": 1280,
+          "height": 720
         }
       ]
     },
     "assets/image/covers/about.png": {
-      "width": 1672,
-      "height": 941,
+      "width": 1151,
+      "height": 1234,
       "variants": [
         {
           "src": "assets/image/covers/optimized/about-480.webp",
           "width": 480,
-          "height": 270
+          "height": 515
         },
         {
           "src": "assets/image/covers/optimized/about-800.webp",
           "width": 800,
-          "height": 450
+          "height": 858
         },
         {
-          "src": "assets/image/covers/optimized/about-1200.webp",
-          "width": 1200,
-          "height": 675
+          "src": "assets/image/covers/optimized/about-1151.webp",
+          "width": 1151,
+          "height": 1234
         }
       ]
     },
@@ -1044,6 +1107,92 @@
           "src": "assets/image/covers/optimized/signature-500.webp",
           "width": 500,
           "height": 533
+        }
+      ]
+    },
+    "assets/image/blog/blog1.jpg": {
+      "width": 960,
+      "height": 540,
+      "variants": [
+        {
+          "src": "assets/image/blog/optimized/blog1-640.webp",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "src": "assets/image/blog/optimized/blog1-960.webp",
+          "width": 960,
+          "height": 540
+        }
+      ]
+    },
+    "assets/image/blog/blog2.jpg": {
+      "width": 1672,
+      "height": 941,
+      "variants": [
+        {
+          "src": "assets/image/blog/optimized/blog2-640.webp",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "src": "assets/image/blog/optimized/blog2-1200.webp",
+          "width": 1200,
+          "height": 675
+        }
+      ]
+    },
+    "assets/image/blog/blog3.jpg": {
+      "width": 516,
+      "height": 565,
+      "variants": [
+        {
+          "src": "assets/image/blog/optimized/blog3-516.webp",
+          "width": 516,
+          "height": 565
+        }
+      ]
+    },
+    "assets/image/blog/blog4.jpg": {
+      "width": 516,
+      "height": 565,
+      "variants": [
+        {
+          "src": "assets/image/blog/optimized/blog4-516.webp",
+          "width": 516,
+          "height": 565
+        }
+      ]
+    },
+    "assets/image/blog/blog5.jpg": {
+      "width": 810,
+      "height": 540,
+      "variants": [
+        {
+          "src": "assets/image/blog/optimized/blog5-640.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "assets/image/blog/optimized/blog5-810.webp",
+          "width": 810,
+          "height": 540
+        }
+      ]
+    },
+    "assets/image/blog/blog6.jpg": {
+      "width": 1080,
+      "height": 1442,
+      "variants": [
+        {
+          "src": "assets/image/blog/optimized/blog6-640.webp",
+          "width": 640,
+          "height": 855
+        },
+        {
+          "src": "assets/image/blog/optimized/blog6-1080.webp",
+          "width": 1080,
+          "height": 1442
         }
       ]
     },

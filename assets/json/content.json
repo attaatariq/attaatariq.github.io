@@ -308,11 +308,32 @@
         "caption": "Receiving the Shield of Honour from Federal Minister Chaudhry Salik Hussain at the WWF MIS inauguration."
       },
       {
-        "src": "assets/image/work/Shield2.jpg",
-        "alt": "Collage from the WWF MIS inauguration: the shield presentation, a speaker presenting the MIS governance layer, and the audience in the hall",
-        "caption": "Moments from the inauguration of the MIS of Workers Welfare Fund."
+        "src": "assets/image/work/Shield2.png",
+        "alt": "Presenting the Management Information System at the WWF MIS inauguration to the audience, media and higher authorities",
+        "caption": "Presenting the Management Information System at inauguration to the audience, media and higher authorities."
+      },
+      {
+        "src": "assets/image/work/Shield3.jpg",
+        "alt": "Higher authorities and the audience listening to the MIS presentation",
+        "caption": "Higher authorities and the audience listening to the presentation and technicalities of the system."
+      },
+      {
+        "src": "assets/image/work/Shield4.jpg",
+        "alt": "Federal Minister Chaudhry Salik Hussain inaugurating the WWF MIS with other officials",
+        "caption": "Federal Minister Chaudhry Salik Hussain inaugurating the system along with other officials."
+      },
+      {
+        "src": "assets/image/work/Shield5.jpg",
+        "alt": "Attendees standing for the national anthem at the WWF MIS inauguration",
+        "caption": "Standing in honour of the national anthem."
       }
     ]
+  },
+  "impact": {
+    "eyebrow": "Impact",
+    "title": "Project Highlights & Achievements",
+    "intro": "Voices from leaders who saw the Workers Welfare Fund MIS move from design into national production.",
+    "stat": { "value": "8+", "label": "Years of professional software engineering" }
   },
   "education": {
     "eyebrow": "Education",
@@ -325,7 +346,38 @@
     ],
     "references": "References available upon request."
   },
-  "testimonials": [],
+  "testimonials": [
+    {
+      "id": "zulfiqar-ahmad",
+      "name": "Zulfiqar Ahmad",
+      "label": "National Digital Transformation",
+      "title": "WWF MIS at National Scale",
+      "subtitle": "Secretary, Workers Welfare Fund",
+      "org": "Government of Pakistan",
+      "text": "Atta brought clarity and discipline to a national-scale Management Information System. From architecture through live operations, delivery stayed steady, secure and aligned with how WWF actually works — so welfare programmes could run on software teams trust in production, not on temporary demos.",
+      "image": "assets/image/impact/Secretary-WWF.png"
+    },
+    {
+      "id": "faiza-shabbir",
+      "name": "Faiza Shabbir",
+      "label": "Secure Government Systems",
+      "title": "Integration You Can Operate",
+      "subtitle": "Director IT, Workers Welfare Fund",
+      "org": "Workers Welfare Fund",
+      "text": "Connecting a new MIS to existing government infrastructure is rarely simple. His approach to technical connectivity, NADRA-related identity flows, RBAC and day-to-day reliability made the platform something IT and operations teams could run with confidence — with clear roles, fewer surprises and support that matched real workloads.",
+      "image": "assets/image/impact/Director-IT.png"
+    },
+    {
+      "id": "sher-alam-khan",
+      "name": "Sher Alam Khan",
+      "label": "Welfare Operations",
+      "title": "From Digitisation to Outcomes",
+      "subtitle": "Secretary, Workers Welfare Board",
+      "org": "WWB",
+      "text": "The MIS improved how we coordinate welfare operations across the board. Clear workflows, accountable roles and responsive support turned a complex digitisation effort into practical outcomes — faster coordination, better visibility and systems that serve officers and beneficiaries instead of adding process for its own sake.",
+      "image": "assets/image/impact/Secretary-WWB.png"
+    }
+  ],
   "work": {
     "eyebrow": "Selected work",
     "title": "Systems in production, not just on paper.",
@@ -358,8 +410,15 @@
     { "id": "github", "label": "GitHub", "handle": "attaatariq", "url": "https://github.com/attaatariq" },
     { "id": "x", "label": "X", "handle": "@attaatariq", "url": "https://www.x.com/attaatariq" },
     { "id": "facebook", "label": "Facebook", "handle": "attaatariq", "url": "https://www.facebook.com/attaatariq" },
-    { "id": "instagram", "label": "Instagram", "handle": "attaa.tariq", "url": "https://www.instagram.com/attaa.tariq" }
+    { "id": "instagram", "label": "Instagram", "handle": "attaa.tariq", "url": "https://www.instagram.com/attaa.tariq" },
+    { "id": "whatsapp", "label": "WhatsApp", "handle": "+92 333 665 8622", "url": "https://wa.me/923336658622" }
   ],
+  "hire": {
+    "eyebrow": "Open to opportunities",
+    "title": "Available for freelance & full-time",
+    "text": "Building enterprise, government and SaaS platforms from Islamabad — ready for international collaboration.",
+    "ctaPrimary": { "label": "Let's talk", "href": "#contact" }
+  },
   "footer": {
     "tagline": "Senior Full Stack Software Engineer building enterprise, government and SaaS platforms from Islamabad, for the world.",
     "developedBy": "Developed by",

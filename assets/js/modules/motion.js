@@ -1,7 +1,7 @@
 // Motion and micro-interactions: scroll reveals, counters, parallax,
 // pointer spotlight, card tilt, magnetic buttons and the hero word rotator.
 // Everything here is skipped when the visitor prefers reduced motion.
-import { qsa, prefersReducedMotion, finePointer } from './dom.js?v=2.0.7';
+import { qsa, prefersReducedMotion, finePointer } from './dom.js?v=2.0.8';
 
 let revealObserver;
 

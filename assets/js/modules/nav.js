@@ -1,7 +1,7 @@
 // Site chrome: header, mobile menu, footer, active-section tracking,
 // scroll progress and back-to-top.
-import { ROOT, esc, qs, qsa, resolve, sectionHref, externalAttrs } from './dom.js?v=2.0.8';
-import { icon } from './icons.js?v=2.0.8';
+import { ROOT, esc, qs, qsa, resolve, sectionHref, externalAttrs } from './dom.js?v=2.0.10';
+import { icon } from './icons.js?v=2.0.10';
 
 function cvLink(profile, className, label = profile.cvLabel) {
   return `<a class="${className}" href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}" data-cv>${icon('download', 'icon--download')}<span>${esc(label)}</span></a>`;
@@ -31,7 +31,7 @@ export function renderHeader(content, page) {
         ${pages}
       </nav>
       <div class="header-actions">
-        ${cvLink(profile, 'btn btn--primary btn--sm header-cv', 'CV')}
+        ${cvLink(profile, 'btn btn--primary btn--sm header-cv', 'Download CV')}
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
           <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>

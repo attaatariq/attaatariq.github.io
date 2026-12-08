@@ -1,52 +1,101 @@
 /* Design tokens: color, type, spacing, radii, elevation and motion. */
 
 @font-face {
+  font-family: "Teko";
+  src: url("../fonts/teko-var.woff2") format("woff2-variations"),
+       url("../fonts/teko-var.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: optional;
+}
+
+@font-face {
+  font-family: "Kanit";
+  src: url("../fonts/kanit-300.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: optional;
+}
+
+@font-face {
+  font-family: "Kanit";
+  src: url("../fonts/kanit-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: optional;
+}
+
+@font-face {
+  font-family: "Kanit";
+  src: url("../fonts/kanit-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: optional;
+}
+
+@font-face {
+  font-family: "Kanit";
+  src: url("../fonts/kanit-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: optional;
+}
+
+@font-face {
+  font-family: "Kanit";
+  src: url("../fonts/kanit-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: optional;
+}
+
+@font-face {
   font-family: "JetBrains Mono";
-  src: url("../fonts/jetbrains-mono-var.woff2") format("woff2-variations"),
-       url("../fonts/jetbrains-mono-var.woff2") format("woff2");
+  src: url("../fonts/jet-brains.woff2") format("woff2-variations"),
+       url("../fonts/jet-brains.woff2") format("woff2");
   font-weight: 100 800;
   font-style: normal;
-  font-display: swap;
+  font-display: optional;
 }
 
 :root {
   color-scheme: dark;
 
-  /* Surfaces — theme dark neutrals */
-  --c-bg: #080808;
-  --c-bg-elevated: #121212;
-  --c-bg-soft: #1a1a1a;
-  --c-surface: #1f1f1f;
-  --c-surface-2: #313030;
-  --c-border: rgba(255, 255, 255, 0.09);
-  --c-border-strong: rgba(255, 255, 255, 0.16);
+  /* Surfaces — aliases into colors.css --tint-* */
+  --c-bg: var(--tint-4);
+  --c-bg-elevated: var(--tint-11);
+  --c-bg-soft: var(--tint-18);
+  --c-surface: var(--tint-19);
+  --c-surface-2: var(--tint-21);
+  --c-border: var(--tint-27-a09);
+  --c-border-strong: var(--tint-27-a16);
 
-  /* Text — higher contrast */
-  --c-text: #ffffff;
-  --c-text-soft: #e8e4de;
-  --c-text-muted: #b0aba3;
-  --c-text-faint: #7a7570;
+  /* Text */
+  --c-text: var(--tint-27);
+  --c-text-soft: var(--tint-24);
+  --c-text-muted: var(--tint-23);
+  --c-text-faint: var(--tint-22);
 
-  /* Accents — theme amber / orange (token names kept for cascade) */
-  --c-brass: #ffb646;
-  --c-brass-bright: #ffe9d9;
-  --c-brass-deep: #ff5a1a;
-  --c-brass-hot: #f75700;
-  --c-brass-a10: rgba(255, 182, 70, 0.12);
-  --c-brass-a20: rgba(255, 182, 70, 0.22);
-  --c-brass-a35: rgba(255, 182, 70, 0.4);
-  --c-sage: #30d56e;
-  --c-sage-a15: rgba(48, 213, 110, 0.15);
-  --c-danger: #ff6b5a;
-  --c-focus: #ffb646;
-  --c-whatsapp: #30d56e;
+  /* Accents */
+  --c-brass: var(--tint-31);
+  --c-brass-bright: var(--tint-30);
+  --c-brass-deep: var(--tint-32);
+  --c-brass-hot: var(--tint-33);
+  --c-brass-a10: var(--tint-31-a12);
+  --c-brass-a20: var(--tint-31-a22);
+  --c-brass-a35: var(--tint-31-a40);
+  --c-sage: var(--tint-40);
+  --c-sage-a15: var(--tint-40-a15);
+  --c-danger: var(--tint-41);
+  --c-focus: var(--tint-31);
+  --c-whatsapp: var(--tint-40);
 
   /* Gradients */
   --g-brand: linear-gradient(90deg, var(--c-brass-hot) 0%, var(--c-brass) 100%);
   --g-brand-soft: linear-gradient(90deg, var(--c-brass-bright) 0%, var(--c-brass) 100%);
   --g-cta: linear-gradient(90deg, var(--c-brass), var(--c-brass-deep), var(--c-brass));
 
-  /* Typography — Teko display, Kanit body (loaded via Google Fonts in HTML) */
+  /* Typography — Teko display, Kanit body, JetBrains Mono (self-hosted) */
   --f-display: "Teko", "Segoe UI", system-ui, sans-serif;
   --f-body: "Kanit", "Segoe UI", system-ui, sans-serif;
   --f-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
@@ -92,9 +141,9 @@
   --r-pill: 999px;
 
   /* Elevation */
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
-  --shadow-lg: 0 30px 80px -24px rgba(0, 0, 0, 0.75);
+  --shadow-sm: 0 1px 2px var(--tint-1-a40);
+  --shadow-md: 0 10px 30px -12px var(--tint-1-a60);
+  --shadow-lg: 0 30px 80px -24px var(--tint-1-a75);
   --ring: 0 0 0 1px var(--c-border);
   --ring-brass: 0 0 0 1px var(--c-brass-a35);
 

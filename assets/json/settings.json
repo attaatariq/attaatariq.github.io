@@ -108,9 +108,9 @@
       "alt": "Atta Ullah Tariq — Senior Full Stack Software Engineer"
     },
     "fonts": [
-      { "family": "Teko", "src": "https://fonts.googleapis.com/css2?family=Teko:wght@400;500;600;700&display=swap", "weight": "400 700" },
-      { "family": "Kanit", "src": "https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap", "weight": "300 700" },
-      { "family": "JetBrains Mono", "src": "assets/fonts/jetbrains-mono-var.woff2", "weight": "100 800" }
+      { "family": "Teko", "src": "assets/fonts/teko-var.woff2", "weight": "400 700" },
+      { "family": "Kanit", "src": "assets/fonts/kanit-300.woff2", "weight": "300 700" },
+      { "family": "JetBrains Mono", "src": "assets/fonts/jet-brains.woff2", "weight": "100 800" }
     ]
   }
 }

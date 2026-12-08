@@ -1,8 +1,8 @@
 // Image gallery (scroll-snap slider with thumbnails, swipe and keyboard)
 // plus a fullscreen lightbox that reuses the same slider.
-import { esc, img, initials } from './dom.js?v=2.0.8';
-import { icon } from './icons.js?v=2.0.8';
-import { createDialog } from './dialog.js?v=2.0.8';
+import { esc, img, initials } from './dom.js?v=2.0.10';
+import { icon } from './icons.js?v=2.0.10';
+import { createDialog } from './dialog.js?v=2.0.10';
 
 let seq = 0;
 

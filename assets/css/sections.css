@@ -20,7 +20,7 @@
   right: -300px;
   top: -320px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 182, 70, 0.18), transparent 62%);
+  background: radial-gradient(circle, var(--tint-31-a18), transparent 62%);
   pointer-events: none;
 }
 
@@ -30,7 +30,7 @@
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: radial-gradient(560px circle at var(--mx, 72%) var(--my, 28%), rgba(255, 182, 70, 0.16), transparent 70%);
+  background: radial-gradient(560px circle at var(--mx, 72%) var(--my, 28%), var(--tint-31-a16), transparent 70%);
   opacity: 0.55;
   transition: opacity var(--t-base) var(--ease-out);
 }
@@ -267,7 +267,7 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 40px 60px rgba(0, 0, 0, 0.55));
+  filter: drop-shadow(0 40px 60px var(--tint-1-a55));
 }
 
 .hero-orbit {
@@ -291,7 +291,7 @@
 
 .hero-orbit__ring > circle:first-child {
   fill: none;
-  stroke: rgba(255, 182, 70, 0.34);
+  stroke: var(--tint-31-a34);
   stroke-width: 1;
   stroke-dasharray: 2 9;
   stroke-linecap: round;
@@ -326,7 +326,7 @@
   gap: 0.7rem;
   padding: 0.7rem 0.95rem;
   border-radius: var(--r-md);
-  background: rgba(17, 19, 23, 0.86);
+  background: var(--tint-10-a86);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   box-shadow: inset 0 0 0 1px var(--c-border-strong), var(--shadow-md);
@@ -464,7 +464,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 55%, rgba(10, 11, 13, 0.75));
+  background: linear-gradient(180deg, transparent 55%, var(--tint-5-a75));
 }
 
 .about__badge {
@@ -533,9 +533,9 @@
   padding: var(--s-5);
   border-radius: var(--r-lg);
   background:
-    linear-gradient(135deg, rgba(127, 179, 160, 0.08), transparent 60%),
+    linear-gradient(135deg, var(--tint-44-a08), transparent 60%),
     var(--c-bg-elevated);
-  box-shadow: inset 0 0 0 1px rgba(127, 179, 160, 0.2);
+  box-shadow: inset 0 0 0 1px var(--tint-44-a20);
 }
 
 .ai-note h3 {
@@ -623,7 +623,7 @@
 
 .expertise__tab:hover {
   color: var(--c-text);
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--tint-27-a02);
 }
 
 .expertise__tab[aria-selected="true"] {
@@ -683,7 +683,7 @@
   font-weight: 800;
   line-height: 1;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(255, 182, 70, 0.18);
+  -webkit-text-stroke: 1px var(--tint-31-a18);
   pointer-events: none;
 }
 
@@ -771,7 +771,7 @@
   height: 46px;
   margin-bottom: var(--s-2);
   border-radius: 13px;
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--tint-27-a03);
   box-shadow: inset 0 0 0 1px var(--c-border-strong);
   color: var(--c-brass-bright);
   transition: transform var(--t-base) var(--ease-spring), background-color var(--t-base), box-shadow var(--t-base);
@@ -1248,7 +1248,7 @@
   gap: 0.45rem;
   padding: 0.4rem 0.75rem;
   border-radius: var(--r-pill);
-  background: rgba(10, 11, 13, 0.82);
+  background: var(--tint-5-a82);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   box-shadow: inset 0 0 0 1px var(--c-brass-a35);
@@ -1272,7 +1272,7 @@
   gap: 0.35rem;
   padding: 0.3rem 0.6rem;
   border-radius: var(--r-pill);
-  background: rgba(10, 11, 13, 0.8);
+  background: var(--tint-5-a80);
   font-family: var(--f-mono);
   font-size: 0.68rem;
   color: var(--c-text-soft);
@@ -1295,8 +1295,8 @@
   isolation: isolate;
   overflow: hidden;
   background:
-    radial-gradient(circle at 85% 0%, rgba(255, 182, 70, 0.14), rgba(255, 90, 26, 0.06) 40%, transparent 75%),
-    linear-gradient(180deg, var(--c-bg), #0d0e11 50%, var(--c-bg));
+    radial-gradient(circle at 85% 0%, var(--tint-31-a14), var(--tint-32-a06) 40%, transparent 75%),
+    linear-gradient(180deg, var(--c-bg), var(--tint-8) 50%, var(--c-bg));
 }
 
 .recognition__grid {
@@ -1651,8 +1651,8 @@ a.contact-item__value:hover {
   padding: clamp(2.5rem, 2rem + 4vw, 5rem) clamp(1.25rem, 1rem + 3vw, 3rem);
   border-radius: var(--r-xl);
   background:
-    radial-gradient(circle at 20% 20%, rgba(255, 182, 70, 0.14), transparent 45%),
-    radial-gradient(circle at 80% 80%, rgba(255, 90, 26, 0.1), transparent 50%),
+    radial-gradient(circle at 20% 20%, var(--tint-31-a14), transparent 45%),
+    radial-gradient(circle at 80% 80%, var(--tint-32-a10), transparent 50%),
     linear-gradient(160deg, var(--c-bg-soft), var(--c-bg-elevated));
   box-shadow: inset 0 0 0 1px var(--c-brass-a20), var(--shadow-lg);
   overflow: hidden;
@@ -1668,7 +1668,7 @@ a.contact-item__value:hover {
   pointer-events: none;
   opacity: 0.9;
   animation: float 5.5s var(--ease-in-out) infinite;
-  filter: drop-shadow(0 20px 40px rgba(255, 90, 26, 0.25));
+  filter: drop-shadow(0 20px 40px var(--tint-32-a25));
 }
 
 .hire__sparkle {
@@ -1775,7 +1775,7 @@ a.contact-item__value:hover {
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.45);
+  background: var(--tint-27-a45);
   cursor: pointer;
   transition: transform var(--t-fast), background-color var(--t-fast);
 }
@@ -1815,7 +1815,7 @@ a.contact-item__value:hover {
   align-items: center;
   padding: 0.45rem 1rem;
   border-radius: var(--r-pill);
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--tint-27-a04);
   box-shadow: inset 0 0 0 1px var(--c-border-strong);
   font-family: var(--f-display);
   font-size: 0.95rem;
@@ -1849,7 +1849,7 @@ a.contact-item__value:hover {
   background:
     radial-gradient(circle at center, transparent 58%, var(--c-brass-a20) 59%, transparent 70%),
     var(--c-bg-soft);
-  box-shadow: inset 0 0 0 2px var(--c-brass), 0 0 0 8px rgba(255, 182, 70, 0.08);
+  box-shadow: inset 0 0 0 2px var(--c-brass), 0 0 0 8px var(--tint-31-a08);
   flex-shrink: 0;
 }
 
@@ -1887,8 +1887,8 @@ a.contact-item__value:hover {
   align-items: stretch;
   padding: clamp(1rem, 0.7rem + 1.4vw, 1.6rem);
   border-radius: var(--r-xl);
-  background: linear-gradient(155deg, #222222, #151515 55%, #101010);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06), var(--shadow-lg);
+  background: linear-gradient(155deg, var(--tint-20), var(--tint-14) 55%, var(--tint-9));
+  box-shadow: inset 0 0 0 1px var(--tint-27-a06), var(--shadow-lg);
   opacity: 0;
   transform: translateX(32px);
   pointer-events: none;
@@ -1947,8 +1947,8 @@ a.contact-item__value:hover {
   letter-spacing: 0.03em;
   text-align: center;
   text-transform: uppercase;
-  color: #14110a;
-  box-shadow: 0 10px 24px -12px rgba(247, 87, 0, 0.65);
+  color: var(--tint-13);
+  box-shadow: 0 10px 24px -12px var(--tint-33-a65);
 }
 
 .impact-card__content {
@@ -1981,7 +1981,7 @@ a.contact-item__value:hover {
   width: 100%;
   margin: 0.35rem 0 0.15rem;
   border: 0;
-  border-top: 1px dotted rgba(255, 255, 255, 0.18);
+  border-top: 1px dotted var(--tint-27-a18);
 }
 
 .impact-card__text {
@@ -2037,7 +2037,7 @@ a.contact-item__value:hover {
   padding: 0;
   border: 0;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.14);
+  background: var(--tint-27-a14);
   cursor: pointer;
   transition: background-color var(--t-fast), transform var(--t-fast);
 }

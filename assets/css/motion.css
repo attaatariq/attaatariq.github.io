@@ -164,7 +164,7 @@
   }
 
   .hero__spotlight {
-    background: radial-gradient(560px circle at 72% 28%, rgba(255, 182, 70, 0.1), transparent 70%);
+    background: radial-gradient(560px circle at 72% 28%, var(--tint-31-a10), transparent 70%);
     opacity: 0.7;
   }
 

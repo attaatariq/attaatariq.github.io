@@ -9,17 +9,20 @@
       "home": {
         "path": "",
         "title": "Atta Ullah Tariq | Senior Full Stack Software Engineer",
-        "description": "Senior Full Stack Software Engineer with 8+ years building enterprise, government, SaaS and fintech platforms with PHP (Laravel, CodeIgniter), NestJS, Next.js, DevOps and AI integration."
+        "description": "Senior Full Stack Software Engineer with 8+ years building enterprise, government, SaaS and fintech platforms with PHP (Laravel, CodeIgniter), NestJS, Next.js, DevOps and AI integration.",
+        "keywords": "Atta Ullah Tariq, Senior Full Stack Software Engineer, PHP, Laravel, CodeIgniter, NestJS, Next.js, DevOps, AI integration, Islamabad, SaaS, government MIS, backend architecture"
       },
       "projects": {
         "path": "projects/",
         "title": "Projects & Work | Atta Ullah Tariq",
-        "description": "Selected work by Atta Ullah Tariq: national government MIS, SaaS, fintech, accessibility, e-commerce, events and logistics platforms, with screenshots, stacks and responsibilities."
+        "description": "Selected work by Atta Ullah Tariq: national government MIS, SaaS, fintech, accessibility, e-commerce, events and logistics platforms, with screenshots, stacks and responsibilities.",
+        "keywords": "Atta Ullah Tariq projects, portfolio, Workers Welfare Fund MIS, SaaS, fintech, ADA compliance, Laravel, NestJS, production software, government systems"
       },
       "blog": {
         "path": "blog/",
         "title": "Blog & Writing | Atta Ullah Tariq",
-        "description": "Articles and engineering notes by Atta Ullah Tariq on full-stack development, backend architecture, DevOps and AI integration."
+        "description": "Articles and engineering notes by Atta Ullah Tariq on full-stack development, backend architecture, DevOps and AI integration.",
+        "keywords": "Atta Ullah Tariq blog, software engineering articles, backend architecture, DevOps, AI integration, full-stack development, engineering notes"
       }
     }
   },

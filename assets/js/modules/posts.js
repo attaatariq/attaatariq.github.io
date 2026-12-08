@@ -1,7 +1,7 @@
 // Blog post card shared by the home page teaser and the blog page.
-import { esc, html, img, resolve, formatDate, externalAttrs, qs } from './dom.js?v=2.0.5';
-import { createDialog } from './dialog.js?v=2.0.5';
-import { icon } from './icons.js?v=2.0.5';
+import { esc, html, img, resolve, formatDate, externalAttrs, qs } from './dom.js?v=2.0.6';
+import { createDialog } from './dialog.js?v=2.0.6';
+import { icon } from './icons.js?v=2.0.6';
 
 let articleDialog;
 

@@ -1299,7 +1299,31 @@
     linear-gradient(180deg, var(--c-bg), var(--tint-8) 50%, var(--c-bg));
 }
 
+.recognition__shape {
+  position: absolute;
+  top: clamp(-1.5rem, -1vw, -0.5rem);
+  right: clamp(-1rem, -0.5vw, 0.5rem);
+  z-index: 0;
+  width: min(28vw, 220px);
+  height: auto;
+  pointer-events: none;
+  opacity: 0.85;
+  animation: float 6.5s var(--ease-in-out) infinite;
+  filter: drop-shadow(0 16px 32px var(--tint-32-a25));
+}
+
+@media (max-width: 719px) {
+  .recognition__shape {
+    width: min(42vw, 150px);
+    top: -0.75rem;
+    right: -0.75rem;
+    opacity: 0.55;
+  }
+}
+
 .recognition__grid {
+  position: relative;
+  z-index: 1;
   display: grid;
   gap: clamp(2.5rem, 1rem + 4vw, 4.5rem);
   align-items: center;

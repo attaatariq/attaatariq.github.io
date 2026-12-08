@@ -381,8 +381,10 @@ function renderRecognition(content, projects) {
   const project = projects.projects.find((p) => p.slug === recognition.project);
   const [main, ...carousel] = recognition.images;
   const slides = carousel.length ? carousel : [];
+  const shape = resolve('assets/image/shape/shape-2.png');
 
   render('#recognition-content', html`
+    <img class="recognition__shape" src="${esc(shape)}" alt="" width="220" height="220" decoding="async" aria-hidden="true">
     <div class="container recognition__grid">
       <div class="recognition__photos" data-reveal="scale">
         <button type="button" class="recognition__photo" data-rec="0" aria-label="View photo: ${esc(main.caption)}">

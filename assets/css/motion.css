@@ -169,7 +169,8 @@
   }
 
   .hire__shape,
-  .hire__sparkle {
+  .hire__sparkle,
+  .recognition__shape {
     animation: none !important;
   }
 

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "2.0.0",
   "productionURL": "https://attaatariq.github.io/",
   "deployment": {
     "basePath": "./",
@@ -7,34 +7,33 @@
   },
   "design": {
     "colors": {
-      "bg": "Here",
-      "bgElevated": "Here",
-      "bgSoft": "Here",
-      "surface": "Here",
-      "border": "Here",
-      "text": "Here",
-      "textMuted": "Here",
-      "navy": "Here",
-      "royal": "Here",
-      "cyan": "Here",
-      "gold": "Here",
-      "white": "Here",
-      "focus": "Here",
-      "danger": "Here"
+      "bg": "#0A0B0D",
+      "bgElevated": "#111317",
+      "bgSoft": "#171A1F",
+      "surface": "#1C1F25",
+      "border": "rgba(255, 255, 255, 0.08)",
+      "text": "#ECE7DF",
+      "textMuted": "#9C978E",
+      "brass": "#C9A45C",
+      "brassBright": "#E2C17F",
+      "sage": "#7FB3A0",
+      "white": "#FFFFFF",
+      "focus": "#E2C17F",
+      "danger": "#E07A6B"
     },
     "typography": {
-      "heading": "Here",
-      "body": "Here",
-      "mono": "Here"
+      "heading": "Bricolage Grotesque",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
     }
   },
   "features": {
-    "portfolioFilters": true,
-    "toolFilters": true,
+    "projectFilters": true,
+    "skillsExplorer": true,
     "detailDialogs": true,
     "scrollReveal": true,
-    "academicCounters": true,
-    "welcomePopup": true,
+    "counters": true,
+    "welcomePopup": false,
     "copyEmail": true,
     "contactComposer": true,
     "backToTop": true,
@@ -43,26 +42,13 @@
     "tilt": true,
     "cursorSpotlight": true,
     "scrollProgress": true,
-    "verifiedMetrics": false,
     "telemetry": false
-  },
-  "verifiedMetrics": {
-    "enabled": false
-  },
-  "welcomePopup": {
-    "enabled": true,
-    "display": "first-visit",
-    "delayMs": 3000,
-    "storageKey": "aneesa-shell:v1",
-    "dismissible": true,
-    "modal": true,
-    "stealFocus": true,
-    "storageFailureBehavior": "session-only"
   },
   "motion": {
     "respectReducedMotion": true,
     "revealDurationMs": 700,
-    "counterDurationMs": 1500
+    "counterDurationMs": 1600,
+    "rotateIntervalMs": 2800
   },
   "contact": {
     "mode": "mailto",
@@ -74,23 +60,22 @@
   },
   "pwa": {
     "enabled": true,
-    "id": ".",
-    "name": "Atta Ullah Tariq — Here",
-    "shortName": "Atta Ullah Tariq",
-    "description": "Here",
+    "id": "./",
+    "name": "Atta Ullah Tariq — Senior Full Stack Software Engineer",
+    "shortName": "Atta Tariq",
+    "description": "Portfolio of Atta Ullah Tariq, Senior Full Stack Software Engineer: enterprise, government, SaaS and fintech platforms, DevOps and AI integration.",
     "lang": "en",
-    "startURL": ".",
-    "scope": ".",
+    "startURL": "./",
+    "scope": "./",
     "display": "standalone",
     "orientation": "any",
-    "themeColor": "Here",
-    "backgroundColor": "Here",
-    "cacheNamespace": "attaa-preface",
-    "scopeCacheByDeployment": true,
+    "themeColor": "#0A0B0D",
+    "backgroundColor": "#0A0B0D",
+    "categories": ["business", "productivity"],
+    "cacheNamespace": "attaatariq",
     "install": {
       "enabled": true,
-      "autoPrompt": false,
-      "requireSupportedBrowser": true
+      "autoPrompt": false
     },
     "update": {
       "enabled": true,
@@ -100,79 +85,32 @@
     "offline": {
       "enabled": true,
       "cacheOriginalImages": false,
-      "maxPrecacheBytes": 2500000
-    },
-    "telemetry": false
+      "runtimeImageLimit": 120
+    }
   },
   "assets": {
-    "images": {
-      "hero": {
-        "src": "assets/image/covers/hero-800.jpg",
-        "width": 800,
-        "height": 1000,
-        "alt": "Atta Ullah Tariq in a ...",
-        "aspectRatio": "4 / 5",
-        "objectPosition": "50% 50%",
-        "sources": {
-          "webp": [
-            { "src": "assets/image/covers/hero-480.webp", "width": 480, "height": 600 },
-            { "src": "assets/image/covers/hero-800.webp", "width": 800, "height": 1000 },
-            { "src": "assets/image/covers/hero-1200.webp", "width": 1200, "height": 1500 }
-          ],
-          "jpeg": [
-            { "src": "assets/image/covers/hero-480.jpg", "width": 480, "height": 600 },
-            { "src": "assets/image/covers/hero-800.jpg", "width": 800, "height": 1000 },
-            { "src": "assets/image/covers/hero-1200.jpg", "width": 1200, "height": 1500 }
-          ]
-        }
-      },
-      "about": {
-        "src": "assets/image/covers/about-800.jpg",
-        "width": 800,
-        "height": 1000,
-        "alt": "Atta Ullah Tariq in a ...",
-        "aspectRatio": "4 / 5",
-        "objectPosition": "50% 50%",
-        "sources": {
-          "webp": [
-            { "src": "assets/image/covers/about-480.webp", "width": 480, "height": 600 },
-            { "src": "assets/image/covers/about-800.webp", "width": 800, "height": 1000 },
-            { "src": "assets/image/covers/about-1200.webp", "width": 1200, "height": 1500 }
-          ],
-          "jpeg": [
-            { "src": "assets/image/covers/about-480.jpg", "width": 480, "height": 600 },
-            { "src": "assets/image/covers/about-800.jpg", "width": 800, "height": 1000 },
-            { "src": "assets/image/covers/about-1200.jpg", "width": 1200, "height": 1500 }
-          ]
-        }
-      },
-      "social": {
-        "src": "assets/image/covers/og-image.jpg",
-        "width": 1200,
-        "height": 630,
-        "type": "image/jpeg",
-        "alt": "Atta Ullah Tariq — Here | Here | Here ..."
-      }
-    },
-    "fonts": {
-      "outfit": {
-        "src": "assets/fonts/Here",
-        "type": "Here",
-        "family": "Here"
-      },
-      "inter": {
-        "src": "assets/fonts/Here",
-        "type": "Here",
-        "family": "Here"
-      }
-    },
     "icons": {
       "favicon": { "src": "assets/image/icons/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+      "faviconIco": { "src": "assets/image/icons/favicon.ico", "type": "image/x-icon", "sizes": "16x16 32x32 48x48" },
+      "favicon32": { "src": "assets/image/icons/favicon-32.png", "type": "image/png", "sizes": "32x32" },
+      "appleTouch": { "src": "assets/image/icons/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" },
       "icon192": { "src": "assets/image/icons/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
       "icon512": { "src": "assets/image/icons/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+      "maskable192": { "src": "assets/image/icons/imsk-192.png", "type": "image/png", "sizes": "192x192", "purpose": "maskable" },
       "maskable512": { "src": "assets/image/icons/imsk-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" },
-      "appleTouch": { "src": "assets/image/icons/favicon.png", "type": "image/png", "sizes": "180x180" },
-      "faviconIco": { "src": "assets/image/icons/favicon.ico", "type": "image/x-icon", "sizes": "48x48" }
-    }
+      "maskIcon": { "src": "assets/image/icons/mask-icon.svg", "color": "#C9A45C" }
+    },
+    "social": {
+      "src": "assets/image/covers/og-image.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "alt": "Atta Ullah Tariq — Senior Full Stack Software Engineer"
+    },
+    "fonts": [
+      { "family": "Bricolage Grotesque", "src": "assets/fonts/bricolage-grotesque-var.woff2", "weight": "200 800" },
+      { "family": "Manrope", "src": "assets/fonts/manrope-var.woff2", "weight": "200 800" },
+      { "family": "JetBrains Mono", "src": "assets/fonts/jetbrains-mono-var.woff2", "weight": "100 800" }
+    ]
   }
 }

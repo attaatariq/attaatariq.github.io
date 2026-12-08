@@ -1,34 +1,96 @@
 {
-  "id": ".",
-  "name": "Atta Ullah Tariq — Full Stack Software Engineer",
-  "short_name": "Atta Ullah Tariq",
-  "description": "Description goes here...",
+  "id": "./",
+  "name": "Atta Ullah Tariq — Senior Full Stack Software Engineer",
+  "short_name": "Atta Tariq",
+  "description": "Portfolio of Atta Ullah Tariq, Senior Full Stack Software Engineer: enterprise, government, SaaS and fintech platforms, DevOps and AI integration.",
   "lang": "en",
   "dir": "ltr",
-  "start_url": ".",
-  "scope": ".",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "any",
-  "theme_color": "Colour code here",
-  "background_color": "Colour code here",
+  "theme_color": "#0A0B0D",
+  "background_color": "#0A0B0D",
+  "categories": [
+    "business",
+    "productivity"
+  ],
   "icons": [
     {
-      "src": "./assets/image/icons/icon-192.png",
+      "src": "assets/image/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./assets/image/icons/icon-512.png",
+      "src": "assets/image/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./assets/image/icons/imsk-512.png",
+      "src": "assets/image/icons/imsk-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/image/icons/imsk-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    },
+    {
+      "src": "assets/image/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Projects",
+      "short_name": "Projects",
+      "description": "Browse the full project portfolio",
+      "url": "projects/",
+      "icons": [
+        {
+          "src": "assets/image/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Blog",
+      "short_name": "Blog",
+      "description": "Engineering writing",
+      "url": "blog/",
+      "icons": [
+        {
+          "src": "assets/image/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "description": "Get in touch",
+      "url": "./#contact",
+      "icons": [
+        {
+          "src": "assets/image/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }

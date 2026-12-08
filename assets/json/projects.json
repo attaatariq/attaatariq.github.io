@@ -1,0 +1,663 @@
+{
+  "schemaVersion": "2.0.0",
+  "_notes": "Each project may list up to four images. Set \"pending\": true on an image whose file has not been added yet; the site shows a branded cover until the file exists. After adding or replacing images, run: node tools/build-images.mjs",
+  "categories": [
+    { "id": "government", "label": "Government" },
+    { "id": "saas", "label": "SaaS" },
+    { "id": "fintech", "label": "FinTech & Payments" },
+    { "id": "ecommerce", "label": "E-Commerce & Marketplaces" },
+    { "id": "events", "label": "Events & Membership" },
+    { "id": "accessibility", "label": "Accessibility" },
+    { "id": "ai", "label": "AI" },
+    { "id": "logistics", "label": "Logistics & Mobility" },
+    { "id": "healthcare", "label": "Healthcare & Lab" },
+    { "id": "marketing", "label": "Marketing & SEO" },
+    { "id": "operations", "label": "Operations & Inventory" },
+    { "id": "education", "label": "Education" },
+    { "id": "nonprofit", "label": "Animal Welfare" },
+    { "id": "web-experience", "label": "Personal Brand Platforms" }
+  ],
+  "groups": [
+    { "id": "key", "label": "Key Enterprise Projects" },
+    { "id": "independent", "label": "Independent Work · Inixio Technologies" },
+    { "id": "ikonic", "label": "IKONIC Dev", "period": "2024 – 2026" },
+    { "id": "sigma", "label": "Sigma Digital Solutions / SpiralClicks", "period": "2021 – 2023" },
+    { "id": "ahbab", "label": "Ahbab Solutions", "period": "2019 – 2021" },
+    { "id": "creatrixe", "label": "Creatrixe Solutions", "period": "2018 – 2019" },
+    { "id": "intellectual-works", "label": "Intellectual Works", "period": "2017 – 2018" }
+  ],
+  "projects": [
+    {
+      "slug": "mis-workers-welfare-fund",
+      "title": "MIS — Workers Welfare Fund",
+      "client": "Workers Welfare Fund, Government of Pakistan",
+      "group": "key",
+      "categories": ["government", "ai", "saas"],
+      "featured": true,
+      "flagship": true,
+      "summary": "A national-level Management Information System digitizing Workers Welfare Fund operations across Pakistan, spanning web, mobile, desktop and API ecosystems.",
+      "links": [{ "label": "mis.wwf.gov.pk", "url": "https://mis.wwf.gov.pk" }],
+      "overview": "Led the development and technical implementation of a national-level Management Information System (MIS) designed to digitize and streamline Workers Welfare Fund operations across Pakistan. The platform encompasses web, mobile, desktop and API ecosystems, supporting welfare grants, financial operations, worker verification, identity management and administrative workflows.",
+      "stack": ["PHP", "CodeIgniter", "MySQL", "Redis", "Flutter", "Electron.js", "JavaScript", "OpenAI API", "Firebase", "Linux", "Nginx", "LEMP Stack", "GitHub Actions", "CI/CD", "NADRA Verification APIs", "Telenor SMS Gateway", "Passkeys", "TOTP", "Google Authenticator", "Microsoft Authenticator"],
+      "responsibilities": [
+        "Led end-to-end development and technical architecture of web applications, mobile apps, desktop clients and RESTful APIs.",
+        "Designed and developed comprehensive grant management modules covering Education, Marriage, Death, Hajj, Estate and other welfare claims.",
+        "Implemented passwordless authentication and multi-factor authentication (MFA) with Passkeys, TOTP and OTP-based verification.",
+        "Integrated Google Authenticator and Microsoft Authenticator for secure time-based one-time password authentication.",
+        "Developed first-time login OTP verification, trusted-device registration, device verification and step-up authentication security.",
+        "Implemented role-based access control (RBAC) supporting 20+ user roles with granular permissions and access management.",
+        "Integrated facial recognition-based worker verification and identity validation mechanisms.",
+        "Integrated NADRA identity verification APIs for secure worker identification and authentication.",
+        "Developed AI-powered complaint management and handling workflows using OpenAI APIs.",
+        "Built interactive administrative dashboards, comprehensive reporting systems and financial management engines.",
+        "Developed cross-platform mobile applications using Flutter and desktop applications using Electron.js.",
+        "Designed and optimized database architecture and application performance using MySQL and Redis.",
+        "Managed Linux server infrastructure and production environments, including Nginx configuration, SSL certificates, SSH hardening, SMTP services and cron jobs.",
+        "Designed and implemented automated CI/CD pipelines using GitHub Actions and GitHub-based deployment workflows.",
+        "Managed the complete deployment lifecycle, including server configuration, application releases, production monitoring, troubleshooting and ongoing system operations."
+      ],
+      "impact": [
+        "Digitized national welfare workflows into a unified government digital ecosystem, transforming manual processes into streamlined digital services used by beneficiaries and government stakeholders across Pakistan.",
+        "The platform is live in production and actively used nationwide, directly supporting real-world welfare operations and public service delivery. I maintain ongoing engagement with stakeholders and users through dedicated WhatsApp channels, receiving daily feedback, appreciation and operational queries, resolving issues in real time and continuously enhancing functionality, reliability, security and user experience."
+      ],
+      "highlights": ["Enterprise Software Engineering", "Security Engineering", "AI Integration", "Full-Stack & Cross-Platform", "DevOps & Infrastructure", "Architecture & Technical Leadership"],
+      "images": [
+        { "src": "assets/image/work/MIS1.jpg", "alt": "Workers Welfare Fund MIS landing page with the WWF headline over a dark green government building illustration", "caption": "Public landing page of the WWF Management Information System." },
+        { "src": "assets/image/work/MIS2.jpg", "alt": "WWF MIS 'Who we are' section with a dashboard shown on a laptop and live counters for companies, workers, schools and grants", "caption": "About section with live platform statistics and the admin dashboard." },
+        { "src": "assets/image/work/MIS3.jpg", "alt": "WWF MIS apps section offering a Windows desktop download, browser access, and Android and iOS apps", "caption": "Desktop (Electron), web, Android and iOS clients from one platform." },
+        { "src": "assets/image/work/MIS4.jpg", "alt": "WWF MIS sign-in screen with CNIC number and password fields", "caption": "Secure CNIC-based sign-in, backed by passkeys, MFA and trusted devices." }
+      ],
+      "recognition": {
+        "title": "Shield of Honour",
+        "text": "Presented by Federal Minister Chaudhry Salik Hussain at the inauguration of the MIS of Workers Welfare Fund, under the Ministry of Overseas Pakistanis and Human Resource Development, Government of Pakistan. With gratitude to Mr. Zulfiqar Ahmad, Secretary WWF, for his exemplary leadership and guidance throughout the project.",
+        "images": [
+          { "src": "assets/image/work/Shield1.jpg", "alt": "Federal Minister Chaudhry Salik Hussain presenting the Shield of Honour to Atta Ullah Tariq on stage", "caption": "Receiving the Shield of Honour from Federal Minister Chaudhry Salik Hussain." },
+          { "src": "assets/image/work/Shield2.jpg", "alt": "Collage from the WWF MIS inauguration: shield presentation, MIS presentation on screen and the audience", "caption": "Moments from the WWF MIS inauguration ceremony." }
+        ]
+      }
+    },
+    {
+      "slug": "sellpoint",
+      "title": "SellPoint",
+      "client": "SellPoint",
+      "group": "key",
+      "categories": ["ecommerce", "fintech"],
+      "featured": true,
+      "summary": "E-commerce and subscription marketplace with payment, messaging and social authentication integrations.",
+      "links": [{ "label": "sellpoint.pk", "url": "https://sellpoint.pk" }],
+      "overview": "E-commerce and subscription platform with payment and communication integrations.",
+      "stack": ["Laravel", "APIs", "Firebase", "Payment Gateways", "Social Auth APIs", "Zong SMS APIs", "WhatsApp Business API", "React Native Mobile Apps"],
+      "responsibilities": [
+        "Integrated the PayFast payment gateway.",
+        "Implemented Firebase Cloud Messaging (FCM).",
+        "Configured SMS systems (Zong API, branded SMS).",
+        "Integrated WhatsApp API automation.",
+        "Implemented social login (Google, Facebook, Twitter).",
+        "Added reCAPTCHA security.",
+        "Built the subscription management system.",
+        "Delivered ongoing features and improvements."
+      ],
+      "impact": ["Enhanced monetization, engagement and authentication systems."],
+      "images": [
+        { "src": "assets/image/work/SellPoint.png", "alt": "SellPoint homepage with a 'Post free ad, sell anything' search banner and category tiles for property, automobiles, mobiles, jobs and fashion", "caption": "Marketplace homepage with search and category browsing." }
+      ]
+    },
+    {
+      "slug": "ada-compliance-checker",
+      "title": "ADA Compliance Checker",
+      "client": "MVP Product",
+      "group": "ikonic",
+      "categories": ["accessibility", "saas"],
+      "featured": true,
+      "summary": "Automated accessibility auditing platform for ADA and WCAG 2.1 compliance, with async scanning and Stripe billing.",
+      "links": [
+        { "label": "Live instance (port 3005)", "url": "http://62.169.17.135:3005" },
+        { "label": "Live instance (port 3006)", "url": "http://62.169.17.135:3006" }
+      ],
+      "overview": "Automated accessibility auditing platform for ADA/WCAG 2.1 compliance.",
+      "stack": ["NestJS", "Next.js", "PostgreSQL", "Redis", "Bull Queue", "Puppeteer", "axe-core", "Stripe"],
+      "responsibilities": [
+        "Built backend APIs for the accessibility scanning engine.",
+        "Implemented Puppeteer and axe-core for automated WCAG testing.",
+        "Designed asynchronous job processing with Bull and Redis.",
+        "Developed a scalable PostgreSQL schema for scan reports.",
+        "Integrated Stripe billing and subscriptions.",
+        "Supported frontend integration and MVP architecture."
+      ],
+      "impact": ["Delivered a scalable accessibility auditing engine for automated compliance reporting."],
+      "images": [
+        { "src": "assets/image/work/ADA1.jpg", "alt": "ADA Compliance landing page inviting visitors to scan their website for ADA law violations", "caption": "Landing page with instant website scanning." },
+        { "src": "assets/image/work/ADA2.jpg", "alt": "Scan in progress dialog analysing pages for WCAG, ADA, EAA, Section 508 and AODA compliance", "caption": "Asynchronous scan running on the Bull and Redis queue." },
+        { "src": "assets/image/work/ADA3.jpg", "alt": "ADA Compliance dashboard showing a 17% audit score, issue counts by severity and a site preview", "caption": "Audit dashboard with scores and issues by severity." },
+        { "src": "assets/image/work/ADA4.jpg", "alt": "Modal offering a personalized expert fix plan for detected ADA issues", "caption": "Lead capture for expert remediation." }
+      ]
+    },
+    {
+      "slug": "revenue-reverb",
+      "title": "Revenue Reverb",
+      "client": "Revenue Reverb",
+      "group": "ikonic",
+      "categories": ["saas", "marketing"],
+      "featured": true,
+      "summary": "Enterprise multi-repository system (admin portal, widgets and APIs) for SPIFF incentive programs, revenue tracking and reporting.",
+      "links": [{ "label": "revenuereverb.com", "url": "https://www.revenuereverb.com" }],
+      "overview": "Enterprise multi-repository system with an admin portal, widget system and APIs for revenue tracking and reporting.",
+      "stack": ["CodeIgniter", "CakePHP", "AWS S3", "Honeybadger", "MySQL", "Bootstrap", "JavaScript", "jQuery"],
+      "responsibilities": [
+        "Maintained the Admin Portal, Widgets system and API services.",
+        "Developed new business modules and improved UI/UX.",
+        "Built an Excel-based bulk import system (associates, sales, redemptions, products).",
+        "Integrated AWS S3 for secure file storage.",
+        "Implemented Honeybadger centralized error tracking.",
+        "Managed production support and system maintenance."
+      ],
+      "impact": ["Improved system observability, stability and large-scale data processing capability."],
+      "images": [
+        { "src": "assets/image/work/RevenueR1.jpg", "alt": "Revenue Reverb marketing site introducing the ReVerb SPIFF dealer program platform", "caption": "Public site for the SPIFF sales incentive platform." },
+        { "src": "assets/image/work/RevenueR2.jpg", "alt": "Revenue Reverb admin sales table with sale IDs, associates, reward details and approval status", "caption": "Admin portal: sales management with export tools." },
+        { "src": "assets/image/work/RevenueR3.jpg", "alt": "Create Campaign wizard step one with campaign settings, incentives, payouts, rewards and destinations", "caption": "Multi-step campaign builder." },
+        { "src": "assets/image/work/RevenueR4.jpg", "alt": "Associate rewards portal showing points balance and a redemptions and transactions table", "caption": "Associate portal with redemptions and transactions." }
+      ]
+    },
+    {
+      "slug": "aspca-doobert",
+      "title": "ASPCA Doobert Platform",
+      "client": "Doobert × ASPCA",
+      "group": "ikonic",
+      "categories": ["nonprofit", "logistics"],
+      "featured": true,
+      "summary": "Animal rescue, transport and shelter coordination platform integrated with ASPCA, Salesforce and ShelterBuddy systems.",
+      "links": [{ "label": "aspca.doobert.com", "url": "https://aspca.doobert.com" }],
+      "overview": "Animal rescue, transport and shelter coordination platform integrated with ASPCA systems.",
+      "stack": ["Laravel", "Salesforce API Integrations", "ShelterBuddy API Integrations", "MySQL"],
+      "responsibilities": [
+        "Integrated Salesforce APIs for transport workflows.",
+        "Supported multiple transport types (Relo, Flight Facilitated, Grant Facilitated, Vehicle & Driver).",
+        "Managed animal medical and intake data (HW, FIV, FeLV).",
+        "Integrated the ShelterBuddy API for real-time shelter data sync.",
+        "Delivered ongoing enhancements and production support."
+      ],
+      "impact": ["Enabled real-time synchronization between shelters, transport systems and ASPCA operations."],
+      "images": [
+        { "src": "assets/image/work/ASPCA1.jpg", "alt": "ASPCA homepage hero reading 'We go there for animals' with a rescuer and a dog", "caption": "ASPCA, the partner organization behind the transport workflows." },
+        { "src": "assets/image/work/ASPCA2.jpg", "alt": "ASPCA Pro portal with training, grants, tools and research navigation", "caption": "ASPCA Pro ecosystem." },
+        { "src": "assets/image/work/ASPCA3.jpg", "alt": "Salesforce sandbox login page used for the transport workflow integration", "caption": "Salesforce integration for transport workflows." },
+        { "src": "assets/image/work/ASPCA4.jpg", "alt": "ShelterBuddy person records list with search and advanced filters", "caption": "ShelterBuddy data synced in real time." }
+      ]
+    },
+    {
+      "slug": "own-your-finances",
+      "title": "Own Your Finances",
+      "client": "Own Your Finances",
+      "group": "ikonic",
+      "categories": ["fintech"],
+      "featured": false,
+      "summary": "Personal finance platform with banking connectivity, KYC, virtual accounts and financial lifecycle management.",
+      "links": [{ "label": "ownyourfinances.com", "url": "https://ownyourfinances.com" }],
+      "overview": "Personal finance platform with banking connectivity and financial lifecycle management.",
+      "stack": ["WordPress (API backend)", "Plaid", "Bond (Atelio)", "REST APIs", "React Native Mobile Apps", "MySQL"],
+      "responsibilities": [
+        "Developed WordPress-based backend APIs for mobile applications.",
+        "Integrated Plaid for banking data aggregation.",
+        "Integrated Bond (Atelio) for KYC, virtual accounts, ACH and cards.",
+        "Collaborated with the mobile team on API stability and integration."
+      ],
+      "impact": ["Enabled secure fintech infrastructure with banking automation and KYC workflows."],
+      "images": [
+        { "src": "assets/image/work/OYF1.jpg", "alt": "Own Your Finances homepage with a phone showing the balance, connected accounts and bill schedules", "caption": "Product homepage and mobile app preview." },
+        { "src": "assets/image/work/OYF2.jpg", "alt": "Feature sections for managing savings with virtual accounts and setting financial goals", "caption": "Virtual savings accounts and goals." },
+        { "src": "assets/image/work/OYF3.jpg", "alt": "Financial trends newsletter signup and a planner promotion banner", "caption": "Newsletter and planner offering." }
+      ]
+    },
+    {
+      "slug": "americas-mailbox",
+      "title": "Americas Mailbox Platform",
+      "client": "Americas Mailbox",
+      "group": "ikonic",
+      "categories": ["saas", "logistics"],
+      "featured": true,
+      "summary": "Large-scale SaaS platform for mailbox services: parcels, shipping, billing and admin workflows on a GraphQL monorepo.",
+      "links": [
+        { "label": "americasmailbox.com", "url": "https://americasmailbox.com" },
+        { "label": "API", "url": "https://api.americasmailbox.com" },
+        { "label": "Dashboard", "url": "https://dashboard.americasmailbox.com" }
+      ],
+      "overview": "Large-scale SaaS platform for mailbox services including parcels, shipping, billing and admin workflows.",
+      "stack": ["PHP 8.4", "Mezzio (Laminas)", "Doctrine", "GraphQL", "React", "Nx Monorepo", "Apollo Client", "MySQL"],
+      "responsibilities": [
+        "Improved UI/UX across multiple applications.",
+        "Worked on admin, member and onboarding portals.",
+        "Integrated GraphQL APIs across frontend systems.",
+        "Contributed to PHP domain logic and shared modules.",
+        "Enhanced parcel, shipping, billing and account workflows."
+      ],
+      "impact": ["Supported the evolution of a modular enterprise SaaS platform architecture."],
+      "images": [
+        { "src": "assets/image/work/Americas.png", "alt": "Americas Mailbox homepage with the company sign, membership navigation and a support chat menu", "caption": "Public site for the mailbox, residency and vehicle registration services." }
+      ]
+    },
+    {
+      "slug": "lineskip",
+      "title": "Lineskip App",
+      "client": "Lineskip",
+      "group": "ikonic",
+      "categories": ["saas", "ecommerce", "fintech"],
+      "featured": false,
+      "summary": "Multi-tenant queue management and merchant ordering platform for restaurant brands, with Apple Pay and Google Pay.",
+      "links": [{ "label": "lineskipapp.com", "url": "https://lineskipapp.com" }],
+      "overview": "Multi-tenant queue management and merchant ordering platform for restaurant brands.",
+      "stack": ["CodeIgniter", "Bootstrap", "JavaScript", "jQuery", "MySQL", "Google Pay", "Apple Pay"],
+      "responsibilities": [
+        "Improved UI/UX across multiple merchant brands (Anthony's STC, Empire Pizza, PizzaPlus, ICHI).",
+        "Enhanced the merchant portal and customer-facing ordering systems.",
+        "Built and improved frontend modules focused on usability and performance.",
+        "Integrated Apple Pay and Google Pay payment systems.",
+        "Fixed production issues and delivered continuous feature updates.",
+        "Optimized JavaScript workflows and frontend logic."
+      ],
+      "impact": ["Improved the ordering experience and strengthened payment reliability across a multi-brand ecosystem."],
+      "images": [
+        { "src": "assets/image/work/Lineskip1.jpg", "alt": "Lineskip homepage promoting a free enterprise restaurant system with a mobile ordering app", "caption": "Enterprise restaurant platform homepage." },
+        { "src": "assets/image/work/Lineskip2.jpg", "alt": "Lineskip software and apps overview: order queue app, online management system and iOS and Android ordering apps", "caption": "Ordering, queue and management apps." },
+        { "src": "assets/image/work/Lineskip3.jpg", "alt": "Pizza Plus store locator with pickup selection and store cards", "caption": "Merchant brand storefront: Pizza Plus locations." },
+        { "src": "assets/image/work/Lineskip4.jpg", "alt": "Pizza Plus online menu with pickup and delivery options and pizza categories", "caption": "Customer ordering menu with pickup and delivery." }
+      ]
+    },
+    {
+      "slug": "championship-life-ai",
+      "title": "Championship Life AI",
+      "client": "Championship Life AI",
+      "group": "ikonic",
+      "categories": ["ai", "education"],
+      "featured": false,
+      "summary": "Gamified AI-based life coaching system built on WordPress, with a custom 'Game of Life' engine.",
+      "links": [{ "label": "championshiplifeai.com", "url": "https://championshiplifeai.com" }],
+      "overview": "Gamified AI-based life coaching system built on WordPress.",
+      "stack": ["WordPress (Custom Plugin Development)", "MySQL"],
+      "responsibilities": [
+        "Developed a custom plugin for the 'Game of Life' system logic.",
+        "Designed levels, chapters and progression architecture.",
+        "Built scoring, rewards, questionnaires and the engagement system.",
+        "Implemented full backend logic and admin workflows."
+      ],
+      "impact": ["Converted an abstract gamification concept into a structured working system."],
+      "images": [
+        { "src": "assets/image/work/Champ1.jpg", "alt": "Championship Life AI welcome screen inviting the user to begin their journey", "caption": "Onboarding welcome screen." },
+        { "src": "assets/image/work/Champ2.jpg", "alt": "Member dashboard with Game of Life, Charlie AI chatbot and community feature cards", "caption": "Member dashboard with the Game of Life and AI coach." },
+        { "src": "assets/image/work/Champ3.jpg", "alt": "Game of Life title screen with an illustrated mountain landscape and a play button", "caption": "Game of Life entry screen." },
+        { "src": "assets/image/work/Champ4.jpg", "alt": "Game of Life account setup with name, age and avatar selection", "caption": "Player profile and avatar setup." }
+      ]
+    },
+    {
+      "slug": "aviation-professional-club",
+      "title": "Aviation Professional Club",
+      "client": "APC",
+      "group": "sigma",
+      "categories": ["events", "saas"],
+      "featured": false,
+      "summary": "Platform giving pilots exclusive access to fitness clubs, deals and dining benefits across multiple countries.",
+      "links": [{ "label": "apc.ae", "url": "https://apc.ae" }],
+      "overview": "Platform providing pilots exclusive access to fitness clubs, deals and dining benefits across multiple countries.",
+      "stack": ["CodeIgniter", "Laravel", "AngularJS", "Bootstrap", "JavaScript", "jQuery", "MySQL"],
+      "responsibilities": [
+        "Maintained the CMS, mobile APIs and Outstation applications.",
+        "Enhanced the system across multiple applications.",
+        "Supported continuous platform evolution and feature expansion."
+      ],
+      "impact": [],
+      "images": [
+        { "src": "assets/image/work/APC.png", "alt": "Aviation Professionals Club homepage with a pilot and family and partner brand logos", "caption": "Membership platform homepage with partner brands." }
+      ]
+    },
+    {
+      "slug": "premier-online",
+      "title": "Premier Online Platform",
+      "client": "Premier Online",
+      "group": "sigma",
+      "categories": ["events"],
+      "featured": false,
+      "summary": "Global event management platform connecting organizers and participants across multiple countries.",
+      "links": [{ "label": "premieronline.com", "url": "https://www.premieronline.com" }],
+      "overview": "Global event management platform connecting organizers and participants.",
+      "stack": ["Custom PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [
+        "Maintained and enhanced the event management platform.",
+        "Supported the multi-country event engagement system.",
+        "Delivered continuous improvements and bug fixes."
+      ],
+      "impact": [],
+      "images": [
+        { "src": "assets/image/work/PremierOnline.png", "alt": "Premier Online homepage featuring an obstacle run event with sponsor logos and an event search bar", "caption": "Event discovery and registration homepage." }
+      ]
+    },
+    {
+      "slug": "premier-online-raceday",
+      "title": "Premier Online RaceDay App",
+      "client": "Premier Online",
+      "group": "sigma",
+      "categories": ["events"],
+      "featured": false,
+      "summary": "Kiosk-based, role-driven race event management system for live race-day operations.",
+      "links": [{ "label": "raceday.premieronline.com", "url": "https://raceday.premieronline.com" }],
+      "overview": "Kiosk-based race event management system, taken from problem definition to production-ready deployment with live operational workflows and role-based controls.",
+      "stack": ["CodeIgniter", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [
+        "Developed a role-based kiosk application for live event management.",
+        "Enabled registration handling, category changes and BIB/chip assignments.",
+        "Supported real-time race-day operations."
+      ],
+      "impact": [],
+      "images": [
+        { "src": "assets/image/work/PrRaceDay.png", "alt": "Premier Online RaceDay sign-in page reading 'Manage your events' beside a runner", "caption": "RaceDay kiosk sign-in." }
+      ]
+    },
+    {
+      "slug": "dr-reefs-quarantined-fish",
+      "title": "Dr. Reefs Quarantined Fish",
+      "client": "US-based e-commerce",
+      "group": "ahbab",
+      "categories": ["ecommerce", "operations"],
+      "featured": false,
+      "summary": "US-based e-commerce platform for scheduled quarantined seafood supply with order, delivery and sales automation.",
+      "links": [],
+      "overview": "Led development and maintenance of a US-based e-commerce platform for scheduled quarantined seafood supply. The system managed the product catalog, order processing, delivery workflows, sales tracking and operational reporting for end-to-end business automation.",
+      "stack": ["CodeIgniter", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/DrReefs1.jpg", "alt": "Dr. Reefs Quarantined Fish e-commerce platform", "pending": true }]
+    },
+    {
+      "slug": "kalam4-laboratory-management",
+      "title": "Laboratory Management System",
+      "client": "Kalam 4 Solutions",
+      "group": "ahbab",
+      "categories": ["healthcare", "saas"],
+      "featured": false,
+      "summary": "Multi-tenant laboratory management system with role-based control over sample testing, equipment and lab operations.",
+      "links": [],
+      "overview": "Developed a multi-tenant laboratory management system enabling multiple organizations to operate within a unified platform. Implemented role-based access control for managing sample testing workflows, equipment allocation and lab operations.",
+      "stack": ["CodeIgniter", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/Kalam4LMS1.jpg", "alt": "Kalam 4 Solutions laboratory management system", "pending": true }]
+    },
+    {
+      "slug": "4-breeders",
+      "title": "4-Breeders",
+      "client": "Multi-platform marketplace",
+      "group": "ahbab",
+      "categories": ["ecommerce", "marketing"],
+      "featured": false,
+      "summary": "Multilingual marketplace and advertisement system across web, Android and iOS, localized into 7 languages.",
+      "links": [],
+      "overview": "Built and managed a multilingual web platform along with Android and iOS applications for managing companies, breeders and advertisements. Integrated the Google Translate API to support content localization across 7 languages for global accessibility.",
+      "stack": ["CodeIgniter", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL", "Google Translate API"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/4Breeders1.jpg", "alt": "4-Breeders multilingual marketplace and advertisement platform", "pending": true }]
+    },
+    {
+      "slug": "cartisement",
+      "title": "Cartisement",
+      "client": "Vehicle-based advertising",
+      "group": "ahbab",
+      "categories": ["marketing", "logistics"],
+      "featured": false,
+      "summary": "Cross-platform outdoor advertising system using vehicles, with Google Maps route tracking and geofenced campaign validation.",
+      "links": [],
+      "overview": "Developed a cross-platform system (web, Android, iOS) for managing outdoor advertising via vehicles. Integrated Google Maps APIs for route tracking, geolocation and in-area/out-of-area campaign validation.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL", "Google Maps APIs"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/Cartisement1.jpg", "alt": "Cartisement vehicle-based advertisement platform", "pending": true }]
+    },
+    {
+      "slug": "walk-the-startup",
+      "title": "Walk the Startup",
+      "client": "Operations & event management",
+      "group": "ahbab",
+      "categories": ["operations", "events"],
+      "featured": false,
+      "summary": "Multi-platform solution for managing teams, sales operations, events and challenges with geography-based task allocation.",
+      "links": [],
+      "overview": "Designed and delivered a multi-platform solution for managing teams, sales operations, events and challenges. Enabled task allocation by geography and team structure with real-time tracking of execution.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/WalkTheStartup1.jpg", "alt": "Walk the Startup operations and event management platform", "pending": true }]
+    },
+    {
+      "slug": "umrah-mubarak-raffle",
+      "title": "Umrah Mubarak Raffle System",
+      "client": "Raffle platform",
+      "group": "ahbab",
+      "categories": ["events"],
+      "featured": false,
+      "summary": "Raffle participation system for individual and group registrations with monthly automated ballots for Umrah travel rewards.",
+      "links": [],
+      "overview": "Built a raffle-based participation system supporting individual and group registrations with monthly automated ballot processing for Umrah travel rewards.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/UmrahRaffle1.jpg", "alt": "Umrah Mubarak raffle system", "pending": true }]
+    },
+    {
+      "slug": "real-estate-management",
+      "title": "Real Estate Management System",
+      "client": "Real estate",
+      "group": "ahbab",
+      "categories": ["operations"],
+      "featured": false,
+      "summary": "Centralized platform for real estate projects, property listings and sales operations across the project lifecycle.",
+      "links": [],
+      "overview": "Developed a centralized platform for managing real estate projects, property listings and sales operations, enabling structured control over the project lifecycle and asset management.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/RealEstate1.jpg", "alt": "Real estate management system", "pending": true }]
+    },
+    {
+      "slug": "lugus-magnus-cross-marketing",
+      "title": "Lugus Magnus Cross-Marketing Dashboard",
+      "client": "Creatrixe Solutions Limited",
+      "group": "creatrixe",
+      "categories": ["marketing"],
+      "featured": false,
+      "summary": "Centralized dashboard and mobile APIs controlling in-game ads and interstitial campaigns across Play Store and App Store games.",
+      "links": [],
+      "overview": "Developed a centralized dashboard and API ecosystem for managing in-game advertisements and interstitial campaigns across mobile games published on the Google Play Store and Apple App Store. Enabled cross-platform ad control, performance tracking and campaign management for Creatrixe Solutions Limited.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/LugusMagnus1.jpg", "alt": "Lugus Magnus cross-marketing dashboard", "pending": true }]
+    },
+    {
+      "slug": "cykiq",
+      "title": "CYKIQ Smart Bicycle-Sharing",
+      "client": "NUST Islamabad",
+      "group": "creatrixe",
+      "categories": ["logistics", "education"],
+      "featured": false,
+      "summary": "University-based smart bicycle-sharing initiative at NUST, with mobile APIs for rides and real-time bicycle tracking.",
+      "links": [],
+      "overview": "Contributed to the development and operational support of CYKIQ, a university-based smart bicycle-sharing initiative. Built and maintained mobile APIs enabling user interactions, ride management and system integration for real-time bicycle tracking and operations.",
+      "stack": ["CodeIgniter", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [
+        { "src": "assets/image/work/CYKIQ.png", "alt": "Blue CYKIQ smart bicycle against a stone wall with the tagline 'Pedal your way with CYKIQ'", "caption": "The CYKIQ smart bicycle." }
+      ]
+    },
+    {
+      "slug": "worqr",
+      "title": "WorQR",
+      "client": "Locum job marketplace",
+      "group": "creatrixe",
+      "categories": ["healthcare"],
+      "featured": false,
+      "summary": "Laravel dashboard and web platform for healthcare locum job postings, scheduling and discovery.",
+      "links": [],
+      "overview": "Developed a Laravel-based dashboard and customized web platform for managing locum job postings, scheduling and job discovery. Improved usability and workflow efficiency for healthcare job matching and broadcast management.",
+      "stack": ["Laravel", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/WorQR1.jpg", "alt": "WorQR locum job marketplace dashboard", "pending": true }]
+    },
+    {
+      "slug": "get-answers",
+      "title": "Get Answers",
+      "client": "Intellectual Works",
+      "group": "intellectual-works",
+      "categories": ["marketing", "education"],
+      "featured": false,
+      "summary": "SEO-focused Q&A platform driving growth through structured question-answer content and certification material indexing.",
+      "links": [],
+      "overview": "Built and managed a marketing-driven Q&A platform designed to support SEO growth through structured question-answer content and certification material indexing.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/GetAnswers1.jpg", "alt": "Get Answers SEO Q&A platform", "pending": true }]
+    },
+    {
+      "slug": "seo-automation-tools",
+      "title": "SEO Automation Tools",
+      "client": "Intellectual Works",
+      "group": "intellectual-works",
+      "categories": ["marketing"],
+      "featured": false,
+      "summary": "Microsoft Word parser and Chrome extension automating content extraction and SEO research.",
+      "links": [],
+      "overview": "Developed a Microsoft Word parsing tool to extract structured content into databases for SEO optimization. Built a Chrome extension to scrape web pages for URLs and content to support SEO research and automation workflows.",
+      "stack": ["JavaScript", "Chrome Extension APIs (Manifest V2)", "HTML", "CSS"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/SEOTools1.jpg", "alt": "SEO automation tools: MS Word parser and Chrome extension", "pending": true }]
+    },
+    {
+      "slug": "web-development-seo",
+      "title": "Web Development & SEO Optimization",
+      "client": "Intellectual Works",
+      "group": "intellectual-works",
+      "categories": ["marketing"],
+      "featured": false,
+      "summary": "WordPress and Core PHP applications with on-page and technical SEO, plus market and competitor analysis.",
+      "links": [],
+      "overview": "Developed WordPress and Core PHP applications while implementing on-page and technical SEO strategies. Conducted market and competitor analysis to improve product visibility, search ranking and digital growth strategy.",
+      "stack": ["WordPress", "Core PHP", "Technical SEO"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/WebSEO1.jpg", "alt": "Web development and SEO optimization projects", "pending": true }]
+    },
+    {
+      "slug": "css-pms-cms",
+      "title": "CSS/PMS Content Management System",
+      "client": "Intellectual Works",
+      "group": "intellectual-works",
+      "categories": ["education"],
+      "featured": false,
+      "summary": "CMS organizing books, notes and past papers for CSS/PMS exam preparation and scholarship applications.",
+      "links": [],
+      "overview": "Developed a CMS platform for organizing academic resources including books, notes and past papers, streamlining content access for CSS/PMS exam preparation and scholarship applications.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/CSSPMS1.jpg", "alt": "CSS/PMS academic content management system", "pending": true }]
+    },
+    {
+      "slug": "inventory-management-system",
+      "title": "Inventory Management System",
+      "client": "Intellectual Works",
+      "group": "intellectual-works",
+      "categories": ["operations"],
+      "featured": false,
+      "summary": "Full-featured inventory system covering stock tracking, order processing, delivery coordination and reporting.",
+      "links": [],
+      "overview": "Designed and developed a full-featured inventory management system covering stock tracking, order processing, delivery coordination and reporting to support end-to-end business operations and decision-making.",
+      "stack": ["Core PHP", "Bootstrap", "JavaScript", "jQuery", "AJAX", "MySQL"],
+      "responsibilities": [],
+      "impact": [],
+      "images": [{ "src": "assets/image/work/Inventory1.jpg", "alt": "Inventory management system", "pending": true }]
+    },
+    {
+      "slug": "hamad-khan-portfolio",
+      "title": "Hamad Khan — Chemistry Educator Portfolio",
+      "client": "Hamad Ullah Khan",
+      "group": "independent",
+      "categories": ["web-experience", "education"],
+      "featured": true,
+      "summary": "Personal brand platform for a chemistry educator, with an interactive Periodic Table, an Organic Chemistry Lab, a dictionary and a student results archive.",
+      "links": [
+        { "label": "hamadgopang.github.io", "url": "https://hamadgopang.github.io" },
+        { "label": "Periodic Table", "url": "https://hamadgopang.github.io/periodic-table/" },
+        { "label": "Organic Chemistry Lab", "url": "https://hamadgopang.github.io/organic-chemistry/" },
+        { "label": "Chemistry Dictionary", "url": "https://hamadgopang.github.io/dictionary/" },
+        { "label": "Student Results", "url": "https://hamadgopang.github.io/results/" }
+      ],
+      "overview": "A portfolio and learning platform for Hamad Ullah Khan, a chemistry teacher with 15 years of experience across 14 institutions in Alipur. Beyond presenting his teaching career, the site gives students interactive tools for learning chemistry, built for both classroom smart boards and home revision.",
+      "stack": ["HTML5", "CSS3", "JavaScript", "JSON-driven content", "PWA (Web App Manifest)", "GitHub Pages"],
+      "responsibilities": [
+        "Interactive Periodic Table: all 118 elements with search by name, symbol or atomic number, colour-coded families, element detail cards, short lessons and a quiz, in English and Urdu.",
+        "Organic Chemistry Lab: live hydrocarbon structures that update with carbon count, homologous series, functional group comparison, step-by-step reaction animations, isomerism, nomenclature, quizzes and flashcards.",
+        "Teacher Mode that enlarges the lab and periodic table for smart boards and projectors.",
+        "Chemistry Dictionary, a multi-year Class 9 and Class 10 student results archive, and a Books & Past Papers section.",
+        "Teaching career timeline covering 14 institutions, teaching methodology, digital skills and contact channels including WhatsApp."
+      ],
+      "impact": ["Turns a teacher's portfolio into a learning resource students can use alongside his classes."],
+      "images": [
+        { "src": "assets/image/work/Preface1.1.png", "alt": "Hamad Khan portfolio hero reading 'Making Chemistry Understandable, Practical & Inspiring' with teaching stats and a portrait", "caption": "Hero with quick links to the periodic table, organic lab, dictionary and results." },
+        { "src": "assets/image/work/Preface1.2.png", "alt": "'About the Educator' section with a classroom portrait and biography", "caption": "About the educator." },
+        { "src": "assets/image/work/Preface1.3.png", "alt": "Interactive Periodic Table Explorer with colour-coded element families and a sodium detail card", "caption": "Interactive Periodic Table with lessons, quiz and English/Urdu." },
+        { "src": "assets/image/work/Preface1.4.png", "alt": "Organic Chemistry Lab reaction animation studio showing substitution of methane with chlorine", "caption": "Organic Chemistry Lab: reaction animation studio." }
+      ]
+    },
+    {
+      "slug": "sabrina-muqadas-portfolio",
+      "title": "Sabrina Muqadas — Growth & BD Portfolio",
+      "client": "Sabrina Muqadas",
+      "group": "independent",
+      "categories": ["web-experience", "marketing"],
+      "featured": true,
+      "summary": "Personal brand platform for a Growth & Business Development Executive, featuring an interactive Growth Lab of in-browser BD calculators and simulators.",
+      "links": [{ "label": "sabrinamuqadas.github.io", "url": "https://sabrinamuqadas.github.io/" }],
+      "overview": "A portfolio for Sabrina Muqadas, a Growth & Business Development Executive building multi-channel pipelines (Upwork, LinkedIn, email and cold calling) for technology companies in the USA, UK, UAE and KSA. Its centrepiece is the Growth Lab: practical BD tools that run entirely in the visitor's browser.",
+      "stack": ["HTML5", "CSS3", "JavaScript (ES modules)", "PWA (Web App Manifest)", "GitHub Pages"],
+      "responsibilities": [
+        "Interactive Growth Lab with a Pipeline & Revenue Calculator, Growth Readiness Assessment, Funnel Simulator, and Outreach ROI & Channel Comparison.",
+        "BD case studies, outreach message examples and a Discovery Call / Strategy Brief, with calculations running fully client-side so nothing is sent unless the visitor submits a brief.",
+        "Interactive 8-stage business development process explorer, from market research to ROI optimization.",
+        "Filterable tool directory, career timeline, markets and industries overview, and CV download."
+      ],
+      "impact": ["Lets prospective employers try her BD methodology hands-on instead of only reading about it."],
+      "images": [
+        { "src": "assets/image/work/Preface2.1.png", "alt": "Sabrina Muqadas portfolio hero reading 'Connecting Businesses to Opportunities' with channel badges around a portrait", "caption": "Hero with rotating roles and outreach channels." },
+        { "src": "assets/image/work/Preface2.2.png", "alt": "About section on business development built on research, outreach and technology fluency, with a career progression panel", "caption": "About section with career progression." },
+        { "src": "assets/image/work/Preface2.3.png", "alt": "Growth Lab tool grid: pipeline calculator, growth readiness, funnel simulator, outreach ROI, case studies and message examples", "caption": "The interactive Growth Lab." },
+        { "src": "assets/image/work/Preface2.4.png", "alt": "Funnel Simulator dialog comparing a baseline and an improved funnel with adjustable conversion rates", "caption": "Growth Lab: Funnel Simulator." }
+      ]
+    },
+    {
+      "slug": "aneesa-tariq-portfolio",
+      "title": "Aneesa Tariq — Freelance Bidding Portfolio",
+      "client": "Aneesa Tariq",
+      "group": "independent",
+      "categories": ["web-experience"],
+      "featured": false,
+      "summary": "Installable personal brand platform for a Freelance Bidding & Project Acquisition Specialist.",
+      "links": [{ "label": "aneesatariq.github.io", "url": "https://aneesatariq.github.io" }],
+      "overview": "A portfolio for Aneesa Tariq, a Freelance Bidding and Project Acquisition Specialist who finds suitable projects, writes customised proposals, handles client communication and coordinates delivery specialists.",
+      "stack": ["HTML5", "CSS3", "JavaScript (ES modules)", "JSON-driven content", "PWA (Web App Manifest)", "GitHub Pages"],
+      "responsibilities": [
+        "Installable PWA with a custom install prompt.",
+        "Animated academic counters, services and a Find · Bid · Secure · Hand off process section.",
+        "Representative engagement scopes, experience timeline and a filterable tools and platforms directory.",
+        "Contact section with CV download and EST-aligned availability."
+      ],
+      "impact": [],
+      "images": [
+        { "src": "assets/image/work/Preface3.1.png", "alt": "Aneesa Tariq portfolio hero reading 'The right project starts with the right bid' with an install prompt card", "caption": "Hero with the PWA install prompt." },
+        { "src": "assets/image/work/Preface3.2.png", "alt": "About section: 'Freelance bidding. Project acquisition. Clear communication.'", "caption": "About section." },
+        { "src": "assets/image/work/Preface3.3.png", "alt": "Tools and platforms section with a filterable grid of Freelancer.com, Upwork, Fiverr, Teams, Slack and more", "caption": "Filterable tools and platforms directory." }
+      ]
+    }
+  ]
+}

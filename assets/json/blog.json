@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "2.0.0",
+  "_schema": {
+    "slug": "unique-url-friendly-id",
+    "title": "Article title",
+    "excerpt": "One or two sentence summary shown on cards.",
+    "date": "YYYY-MM-DD",
+    "readingTime": "6 min read",
+    "tags": ["Laravel", "DevOps"],
+    "featured": false,
+    "cover": { "src": "assets/image/blog/example.jpg", "alt": "Describe the cover image" },
+    "url": "Full URL of the article (e.g. LinkedIn, Medium, dev.to) or a site-relative path",
+    "external": true
+  },
+  "emptyState": {
+    "title": "Articles are on the way.",
+    "text": "I'm preparing write-ups on backend architecture, passwordless security, DevOps pipelines and practical AI integration, drawn from systems I've built and run in production. Until then, the projects page tells those stories through the work itself."
+  },
+  "posts": []
+}

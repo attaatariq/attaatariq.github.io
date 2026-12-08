@@ -1,11 +1,11 @@
 // Home page: renders every section from content.json, projects.json and blog.json.
-import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce } from './dom.js?v=2.0.0';
-import { postCard } from './posts.js?v=2.0.0';
-import { icon } from './icons.js?v=2.0.0';
-import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.0';
-import { openLightbox } from './gallery.js?v=2.0.0';
-import { initRotator } from './motion.js?v=2.0.0';
-import { initComposer } from './contact.js?v=2.0.0';
+import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce } from './dom.js?v=2.0.1';
+import { postCard } from './posts.js?v=2.0.1';
+import { icon } from './icons.js?v=2.0.1';
+import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.1';
+import { openLightbox } from './gallery.js?v=2.0.1';
+import { initRotator } from './motion.js?v=2.0.1';
+import { initComposer } from './contact.js?v=2.0.1';
 
 const sectionHead = ({ eyebrow, title, intro }, extra = '') => html`
   <header class="section-head" data-reveal>
@@ -22,22 +22,26 @@ function statValue(stat, projects, content) {
 }
 
 function renderHero(content, projects, settings) {
-  const { hero, profile } = content;
+  const { hero, profile, socials } = content;
   const [first, ...rest] = profile.name.split(' ');
   const last = rest.pop();
   const middle = rest.join(' ');
+  const root = qs('#hero-content');
 
-  render('#hero-content', html`
+  root.setAttribute('data-spotlight', '');
+  root.setAttribute('data-ambient', '');
+
+  render(root, html`
     <div class="blueprint" aria-hidden="true"></div>
     <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__spotlight" aria-hidden="true"></div>
     <div class="container hero__grid">
       <div class="hero__copy">
         <span class="status-pill" data-enter style="--enter:0"><span class="status-pill__dot" aria-hidden="true"></span>${esc(hero.eyebrow)}</span>
         <div data-enter style="--enter:1">
           <p class="hero__hello"><span>//</span> ${esc(hero.greeting)}</p>
           <h1 class="hero__name">
-            <span class="hero__name-line">${esc(first)} ${esc(middle)}</span>
-            <span class="hero__name-line hero__name-accent">${esc(last)}</span>
+            <span class="hero__name-line">${esc(first)}${middle ? ` ${esc(middle)}` : ''}</span><span class="hero__name-line hero__name-accent"> ${esc(last)}</span>
           </h1>
         </div>
         <p class="hero__role" data-enter style="--enter:2">${esc(hero.title)}</p>
@@ -54,7 +58,10 @@ function renderHero(content, projects, settings) {
           <a class="btn btn--ghost" href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}">${icon('download', 'icon--download')}${esc(profile.cvLabel)}</a>
           <a class="link-arrow" href="${esc(hero.secondaryCta.href)}">${esc(hero.secondaryCta.label)}${icon('arrow-right')}</a>
         </div>
-        <dl class="hero__stats" data-enter style="--enter:6">
+        <ul class="hero__socials socials" data-enter style="--enter:6" aria-label="Social profiles">
+          ${socials.map((s) => `<li><a class="icon-btn" href="${esc(s.url)}"${externalAttrs(s.url)} aria-label="${esc(s.label)} (${esc(s.handle)})" title="${esc(s.label)}">${icon(s.id)}</a></li>`).join('')}
+        </ul>
+        <dl class="hero__stats" data-enter style="--enter:7">
           ${hero.stats.map((s) => {
             const v = statValue(s, projects, content);
             return `<div class="stat"><dt class="visually-hidden">${esc(s.label)}</dt><dd><span class="stat__value"><span data-count="${v}">${v}</span>${s.suffix ? `<sup>${esc(s.suffix)}</sup>` : ''}</span><span class="stat__label" aria-hidden="true">${esc(s.label)}</span></dd></div>`;
@@ -62,9 +69,20 @@ function renderHero(content, projects, settings) {
         </dl>
       </div>
       <div class="hero__visual" data-enter style="--enter:3">
-        <div class="hero__ring" aria-hidden="true"></div>
+        <svg class="hero-orbit" viewBox="0 0 520 520" focusable="false" aria-hidden="true">
+          <g class="hero-orbit__ring hero-orbit__ring--outer">
+            <circle cx="260" cy="260" r="244"></circle>
+            <circle class="hero-orbit__node hero-orbit__node--brass" cx="260" cy="16" r="6"></circle>
+            <circle class="hero-orbit__node hero-orbit__node--sage" cx="475" cy="378" r="5"></circle>
+          </g>
+          <g class="hero-orbit__ring hero-orbit__ring--inner">
+            <circle cx="260" cy="260" r="196"></circle>
+            <circle class="hero-orbit__node hero-orbit__node--bright" cx="64" cy="260" r="6"></circle>
+            <circle class="hero-orbit__node hero-orbit__node--brass" cx="399" cy="399" r="4"></circle>
+          </g>
+        </svg>
         <div class="hero__portrait" data-parallax="0.06">
-          ${img(profile.photo.hero, { alt: profile.photo.heroAlt, sizes: '(min-width: 980px) 470px, 90vw', prefer: 526, eager: true })}
+          ${img(profile.photo.hero, { alt: profile.photo.heroAlt, sizes: '(min-width: 980px) 700px, 90vw', prefer: 526, eager: true })}
         </div>
         <div class="float-card float-card--a" aria-hidden="true">
           <span class="float-card__icon">${icon('award')}</span>

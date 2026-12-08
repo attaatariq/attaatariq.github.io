@@ -1,18 +1,18 @@
 // Application entry point. Each page declares <body data-page="home|projects|blog">;
 // the matching renderer is loaded on demand after the shared JSON content.
-import { VERSION } from './modules/version.js?v=2.0.0';
-import { loadAll } from './modules/data.js?v=2.0.0';
-import { setImageManifest, installImageFallback, qs } from './modules/dom.js?v=2.0.0';
-import { renderHeader, renderFooter } from './modules/nav.js?v=2.0.0';
-import { observeReveals, initCounters, initParallax, initPointerEffects } from './modules/motion.js?v=2.0.0';
-import { initInixio } from './modules/inixio.js?v=2.0.0';
-import { initCopyButtons } from './modules/contact.js?v=2.0.0';
-import { initPWA } from './modules/pwa.js?v=2.0.0';
+import { VERSION } from './modules/version.js?v=2.0.1';
+import { loadAll } from './modules/data.js?v=2.0.1';
+import { setImageManifest, installImageFallback, qs } from './modules/dom.js?v=2.0.1';
+import { renderHeader, renderFooter } from './modules/nav.js?v=2.0.1';
+import { observeReveals, initCounters, initParallax, initPointerEffects, initAmbientMotion } from './modules/motion.js?v=2.0.1';
+import { initInixio } from './modules/inixio.js?v=2.0.1';
+import { initCopyButtons } from './modules/contact.js?v=2.0.1';
+import { initPWA } from './modules/pwa.js?v=2.0.1';
 
 const PAGES = {
-  home: { data: ['projects', 'blog'], load: () => import('./modules/home.js?v=2.0.0').then((m) => m.renderHome) },
-  projects: { data: ['projects'], load: () => import('./modules/projects.js?v=2.0.0').then((m) => m.renderProjects) },
-  blog: { data: ['blog'], load: () => import('./modules/blog.js?v=2.0.0').then((m) => m.renderBlog) }
+  home: { data: ['projects', 'blog'], load: () => import('./modules/home.js?v=2.0.1').then((m) => m.renderHome) },
+  projects: { data: ['projects'], load: () => import('./modules/projects.js?v=2.0.1').then((m) => m.renderProjects) },
+  blog: { data: ['blog'], load: () => import('./modules/blog.js?v=2.0.1').then((m) => m.renderBlog) }
 };
 
 function showLoadError(error) {
@@ -49,6 +49,7 @@ async function boot() {
     initCounters(document, data.settings.motion?.counterDurationMs);
     initParallax();
     initPointerEffects();
+    initAmbientMotion();
     initInixio(data.content.inixioProfile);
     initCopyButtons();
     initPWA(data.settings);

@@ -1,8 +1,8 @@
 // Blog page: JSON-driven post list with tag filtering and an empty state.
-import { esc, html, render, resolve, qs, qsa } from './dom.js?v=2.0.0';
-import { icon } from './icons.js?v=2.0.0';
-import { postCard } from './posts.js?v=2.0.0';
-import { observeReveals } from './motion.js?v=2.0.0';
+import { esc, html, render, resolve, qs, qsa } from './dom.js?v=2.0.1';
+import { icon } from './icons.js?v=2.0.1';
+import { postCard } from './posts.js?v=2.0.1';
+import { observeReveals } from './motion.js?v=2.0.1';
 
 export function renderBlog({ blog }) {
   const posts = [...(blog.posts || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)));

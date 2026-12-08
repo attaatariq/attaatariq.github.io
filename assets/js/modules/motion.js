@@ -1,7 +1,7 @@
 // Motion and micro-interactions: scroll reveals, counters, parallax,
 // pointer spotlight, card tilt, magnetic buttons and the hero word rotator.
 // Everything here is skipped when the visitor prefers reduced motion.
-import { qsa, prefersReducedMotion, finePointer } from './dom.js?v=2.0.0';
+import { qsa, prefersReducedMotion, finePointer } from './dom.js?v=2.0.1';
 
 let revealObserver;
 
@@ -83,7 +83,7 @@ export function initPointerEffects() {
   const reduced = prefersReducedMotion();
 
   document.addEventListener('pointermove', (event) => {
-    const spot = event.target.closest?.('.spotlight');
+    const spot = event.target.closest?.('.spotlight, [data-spotlight]');
     if (spot) {
       const r = spot.getBoundingClientRect();
       spot.style.setProperty('--mx', `${event.clientX - r.left}px`);
@@ -113,6 +113,26 @@ export function initPointerEffects() {
     if (tilt && !tilt.contains(event.relatedTarget)) tilt.style.transform = '';
     const mag = event.target.closest?.('[data-magnetic]');
     if (mag && !mag.contains(event.relatedTarget)) mag.style.transform = '';
+  });
+}
+
+/** Pauses decorative ambient animations while their host is off-screen or the tab is hidden. */
+export function initAmbientMotion(scope = document) {
+  const items = qsa('[data-ambient]', scope);
+  if (!items.length) return;
+
+  const syncHidden = () => document.documentElement.classList.toggle('is-hidden', document.hidden);
+  document.addEventListener('visibilitychange', syncHidden);
+  syncHidden();
+
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => entry.target.classList.toggle('is-offscreen', !entry.isIntersecting));
+  }, { rootMargin: '10% 0px' });
+  items.forEach((el) => {
+    if (el.dataset.ambientBound) return;
+    el.dataset.ambientBound = 'true';
+    io.observe(el);
   });
 }
 

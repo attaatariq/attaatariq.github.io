@@ -102,6 +102,14 @@
   animation-delay: calc(var(--enter, 0) * 90ms + 100ms);
 }
 
+/* Ambient decorative motion pauses off-screen and in background tabs. */
+.is-offscreen .hero-orbit__ring,
+.is-offscreen .float-card,
+.is-hidden .hero-orbit__ring,
+.is-hidden .float-card {
+  animation-play-state: paused !important;
+}
+
 /* Cross-document view transitions (progressive enhancement). */
 @view-transition {
   navigation: auto;
@@ -149,6 +157,15 @@
 
   .marquee__group[aria-hidden="true"] {
     display: none;
+  }
+
+  .hero-orbit__ring {
+    animation: none !important;
+  }
+
+  .hero__spotlight {
+    background: radial-gradient(560px circle at 72% 28%, rgba(201, 164, 92, 0.1), transparent 70%);
+    opacity: 0.7;
   }
 
   ::view-transition-old(root),

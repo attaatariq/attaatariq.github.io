@@ -1,5 +1,5 @@
 // Blog post card shared by the home page teaser and the blog page.
-import { esc, img, resolve, formatDate, externalAttrs } from './dom.js?v=2.0.0';
+import { esc, img, resolve, formatDate, externalAttrs } from './dom.js?v=2.0.1';
 
 export function postCard(post, { headingLevel = 3 } = {}) {
   const url = post.url ? (post.external ? post.url : resolve(post.url)) : '#';

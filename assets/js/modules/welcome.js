@@ -38,7 +38,7 @@ function markup(content) {
         </ul>
         <div class="welcome__actions">
           <a class="btn btn--primary" href="${esc(resolve(hire.ctaPrimary?.href || '#contact'))}" data-welcome-cta>${esc(hire.ctaPrimary?.label || "Let's talk")}${icon('arrow-right', 'icon--arrow')}</a>
-          <a class="btn btn--ghost" href="${esc(resolve('projects/'))}" data-welcome-cta>View projects</a>
+          <a class="btn btn--ghost" href="${esc(resolve('work/'))}" data-welcome-cta>View projects</a>
         </div>
         <p class="welcome__foot">Prefer a quick intro? Reach me anytime on the contact page.</p>
       </div>

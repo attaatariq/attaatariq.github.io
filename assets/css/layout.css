@@ -442,11 +442,24 @@
   height: 33px;
 }
 
-.footer-brand p {
-  max-width: 36ch;
-  margin-top: var(--s-4);
+.footer-brand__headline {
+  max-width: 28ch;
+  margin-top: var(--s-5);
+  font-family: var(--f-display);
+  font-size: clamp(1.15rem, 0.95rem + 0.7vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: var(--c-text);
+}
+
+.footer-brand__tagline {
+  max-width: 46ch;
+  margin-top: var(--s-3);
   color: var(--c-text-muted);
   font-size: var(--fs-sm);
+  text-align: justify;
+  line-height: 1.55;
 }
 
 .footer-col h2 {
@@ -536,22 +549,87 @@
 
 /* Large monogram watermark at the bottom of the footer. */
 .footer-watermark {
+  position: relative;
+  display: grid;
+  place-items: end center;
   overflow: hidden;
-  height: clamp(70px, 14vw, 190px);
+  height: clamp(76px, 15vw, 200px);
+  margin-top: calc(var(--s-2) * -1);
   pointer-events: none;
   user-select: none;
+  mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
 }
 
-.footer-watermark span {
+.footer-watermark__glow,
+.footer-watermark__text {
+  grid-area: 1 / 1;
   display: block;
+  width: 100%;
   font-family: var(--f-display);
   font-weight: 800;
-  font-size: clamp(5rem, 22vw, 18rem);
-  line-height: 0.8;
-  letter-spacing: -0.06em;
+  font-size: clamp(3.6rem, 14vw, 12.5rem);
+  line-height: 0.78;
+  letter-spacing: -0.045em;
   text-align: center;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.footer-watermark__glow {
+  color: var(--c-brass);
+  opacity: 0.22;
+  filter: blur(18px);
+  transform: translateY(6%);
+}
+
+.footer-watermark__text {
   color: transparent;
+  background: linear-gradient(
+    105deg,
+    var(--c-brass-bright) 0%,
+    var(--c-brass) 42%,
+    var(--c-brass-deep) 78%,
+    var(--tint-31-a18) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
   -webkit-text-stroke: 1px var(--tint-31-a18);
+  opacity: 0.55;
+  animation: footer-watermark-shimmer 9s var(--ease-in-out) infinite;
+}
+
+@keyframes footer-watermark-shimmer {
+  0%,
+  100% {
+    opacity: 0.48;
+    filter: brightness(1);
+  }
+  50% {
+    opacity: 0.62;
+    filter: brightness(1.08);
+  }
+}
+
+@media (max-width: 719px) {
+  .footer-watermark {
+    height: clamp(64px, 18vw, 110px);
+  }
+
+  .footer-watermark__glow,
+  .footer-watermark__text {
+    font-size: clamp(2.8rem, 16vw, 5.5rem);
+    letter-spacing: -0.03em;
+  }
+
+  .footer-watermark__glow {
+    filter: blur(12px);
+    opacity: 0.18;
+  }
+
+  .footer-watermark__text {
+    opacity: 0.45;
+  }
 }
 
 /* ---------- Back to top ---------- */

@@ -57,7 +57,7 @@
       "name": "Projects",
       "short_name": "Projects",
       "description": "Browse the full project portfolio",
-      "url": "projects/",
+      "url": "work/",
       "icons": [
         {
           "src": "assets/image/icons/icon-192.png",

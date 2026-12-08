@@ -170,7 +170,8 @@
 
   .hire__shape,
   .hire__sparkle,
-  .recognition__shape {
+  .recognition__shape,
+  .footer-watermark__text {
     animation: none !important;
   }
 

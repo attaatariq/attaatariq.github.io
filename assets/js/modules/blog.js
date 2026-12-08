@@ -17,7 +17,7 @@ export function renderBlog({ blog }) {
         <p>${esc(blog.emptyState.text)}</p>
         <ul class="blog-topics" aria-label="Planned topics">${topics.map((t) => `<li class="tag tag--brass">${esc(t)}</li>`).join('')}</ul>
         <div class="empty-state__actions">
-          <a class="btn btn--primary" href="${esc(resolve('projects/'))}">Explore projects${icon('arrow-right', 'icon--arrow')}</a>
+          <a class="btn btn--primary" href="${esc(resolve('work/'))}">Explore projects${icon('arrow-right', 'icon--arrow')}</a>
           <a class="btn btn--ghost" href="${esc(resolve('#contact'))}">${icon('mail')}Get in touch</a>
         </div>
       </div>`);

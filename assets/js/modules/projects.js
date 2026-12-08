@@ -136,7 +136,7 @@ export function renderProjects({ projects: data }) {
     if (e.target.closest('[data-reset]')) reset();
   });
 
-  // ----- Detail dialog with hash deep links (projects/#slug) -----
+  // ----- Detail dialog with hash deep links (work/#slug) -----
   const bySlug = new Map(all.map((p) => [p.slug, p]));
   let closingFromHash = false;
 

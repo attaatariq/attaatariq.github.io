@@ -120,5 +120,5 @@ export function closeProject() {
 }
 
 export function projectHref(slug) {
-  return `${resolve('projects/')}#${encodeURIComponent(slug)}`;
+  return `${resolve('work/')}#${encodeURIComponent(slug)}`;
 }

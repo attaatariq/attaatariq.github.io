@@ -13,7 +13,7 @@
         "keywords": "Atta Ullah Tariq, Senior Full Stack Software Engineer, PHP, Laravel, CodeIgniter, NestJS, Next.js, DevOps, AI integration, Islamabad, SaaS, government MIS, backend architecture"
       },
       "projects": {
-        "path": "projects/",
+        "path": "work/",
         "title": "Projects & Work | Atta Ullah Tariq",
         "description": "Selected work by Atta Ullah Tariq: national government MIS, SaaS, fintech, accessibility, e-commerce, events and logistics platforms, with screenshots, stacks and responsibilities.",
         "keywords": "Atta Ullah Tariq projects, portfolio, Workers Welfare Fund MIS, SaaS, fintech, ADA compliance, Laravel, NestJS, production software, government systems"
@@ -71,7 +71,7 @@
       { "id": "contact", "label": "Contact" }
     ],
     "pages": [
-      { "id": "projects", "label": "Projects", "href": "projects/" },
+      { "id": "projects", "label": "Projects", "href": "work/" },
       { "id": "blog", "label": "Blog", "href": "blog/" }
     ]
   },
@@ -89,7 +89,7 @@
       "secure identity & MFA"
     ],
     "lead": "I design, build and run production software end to end, from architecture and APIs to CI/CD and live operations. My work powers a nationwide government MIS, multi-tenant SaaS products and fintech integrations.",
-    "primaryCta": { "label": "View my work", "href": "projects/" },
+    "primaryCta": { "label": "View my work", "href": "work/" },
     "secondaryCta": { "label": "Let's talk", "href": "#contact" },
     "stats": [
       { "value": 8, "suffix": "+", "label": "Years building production systems" },
@@ -385,7 +385,7 @@
     "eyebrow": "Selected work",
     "title": "Systems in production, not just on paper.",
     "intro": "A few highlights. The full portfolio, with screenshots, stacks and responsibilities, lives on the projects page.",
-    "cta": { "label": "Explore all projects", "href": "projects/" }
+    "cta": { "label": "Explore all projects", "href": "work/" }
   },
   "blog": {
     "eyebrow": "Writing",
@@ -423,7 +423,9 @@
     "ctaPrimary": { "label": "Let's talk", "href": "#contact" }
   },
   "footer": {
-    "tagline": "Senior Full Stack Software Engineer building enterprise, government and SaaS platforms from Islamabad, for the world.",
+    "headline": "Systems that hold under real load.",
+    "tagline": "Senior full-stack engineer in Islamabad — building and running production software across SaaS, enterprise, fintech and digital platforms for teams worldwide, from architecture and APIs through DevOps, security and day-to-day operations.",
+    "watermark": "Attaa Tariq",
     "developedBy": "Developed by",
     "copyright": "Atta Ullah Tariq. All rights reserved."
   },

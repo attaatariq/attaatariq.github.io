@@ -165,6 +165,11 @@ export function renderFooter(content, page, version) {
   if (!footer) return;
   const { profile, nav, socials, footer: f, inixioProfile } = content;
   const year = new Date().getFullYear();
+  const github = socials.find((s) => s.id === 'github');
+  const connectSocials = socials.filter((s) => s.id !== 'github');
+  const exploreLabels = { blog: 'Notes' };
+  const connectLabels = { x: 'Twitter / X' };
+  const watermark = f.watermark || profile.shortName || profile.name;
 
   footer.className = 'site-footer';
   footer.innerHTML = `
@@ -175,25 +180,26 @@ export function renderFooter(content, page, version) {
             <span class="brand__mark"><img src="${resolve('assets/image/icons/logo-mark.svg')}" alt="" width="28" height="28"></span>
             <span class="brand__text"><span class="brand__name">${esc(profile.name)}</span><span class="brand__role">${esc(profile.role)}</span></span>
           </a>
-          <p>${esc(f.tagline)}</p>
+          <p class="footer-brand__headline">${esc(f.headline)}</p>
+          <p class="footer-brand__tagline">${esc(f.tagline)}</p>
         </div>
         <div class="footer-col">
           <h2>Sections</h2>
-          <ul role="list">${nav.sections.map((s) => `<li><a href="${sectionHref(s.id, page)}">${esc(s.label)}</a></li>`).join('')}</ul>
+          <ul role="list">${nav.sections.filter((s) => s.id !== 'contact').map((s) => `<li><a href="${sectionHref(s.id, page)}">${esc(s.label)}</a></li>`).join('')}</ul>
         </div>
         <div class="footer-col">
           <h2>Explore</h2>
           <ul role="list">
-            ${nav.pages.map((p) => `<li><a href="${esc(resolve(p.href))}">${esc(p.label)}</a></li>`).join('')}
-            <li><a href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}">${esc(profile.cvLabel)}</a></li>
+            ${nav.pages.map((p) => `<li><a href="${esc(resolve(p.href))}">${esc(exploreLabels[p.id] || p.label)}</a></li>`).join('')}
+            ${github ? `<li><a href="${esc(github.url)}"${externalAttrs(github.url)}>${esc(github.label)}</a></li>` : ''}
+            <li><a href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}">Resume</a></li>
             <li><button type="button" class="install-btn" data-install hidden>Install app</button></li>
           </ul>
         </div>
         <div class="footer-col">
           <h2>Connect</h2>
           <ul role="list">
-            <li><a href="mailto:${esc(profile.email)}">${esc(profile.email)}</a></li>
-            ${socials.map((s) => `<li><a href="${esc(s.url)}"${externalAttrs(s.url)}>${esc(s.label)}</a></li>`).join('')}
+            ${connectSocials.map((s) => `<li><a href="${esc(s.url)}"${externalAttrs(s.url)}>${esc(connectLabels[s.id] || s.label)}</a></li>`).join('')}
           </ul>
         </div>
       </div>
@@ -205,5 +211,8 @@ export function renderFooter(content, page, version) {
         </div>
       </div>
     </div>
-    <div class="footer-watermark" aria-hidden="true"><span>${esc(profile.shortName || profile.name)}</span></div>`;
+    <div class="footer-watermark" aria-hidden="true">
+      <span class="footer-watermark__glow">${esc(watermark)}</span>
+      <span class="footer-watermark__text">${esc(watermark)}</span>
+    </div>`;
 }

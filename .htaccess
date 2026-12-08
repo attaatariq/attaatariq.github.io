@@ -1,8 +1,4 @@
-# Prevent directory browsing on Apache (Laragon / shared hosting).
-# GitHub Pages ignores .htaccess; folder index.html files cover that case.
 Options -Indexes
-
-# Branded not-found page (GitHub Pages serves 404.html automatically).
 ErrorDocument 404 /404.html
 
 <IfModule mod_mime.c>
@@ -11,7 +7,6 @@ ErrorDocument 404 /404.html
   AddType image/webp .webp
 </IfModule>
 
-# The service worker and manifest must always be revalidated so updates are detected.
 <IfModule mod_headers.c>
   <FilesMatch "^(sw\.js|manifest\.json)$">
     Header set Cache-Control "no-cache"

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Atta Ullah Tariq">
+  <g>
+  <defs><clipPath id="atc0"><rect x="0" y="11.5" width="64" height="39"/></clipPath></defs>
+  <g clip-path="url(#atc0)" fill="none" stroke-width="5">
+    <path d="M7 53 19.6 14H57" stroke="#C9A45C" stroke-linejoin="miter" stroke-miterlimit="8"/>
+    <path d="M27.5 14 39 53M46 14v39" stroke="#C9A45C"/>
+  </g>
+  <path d="M15.2 37h16.3" stroke="#ECE7DF" stroke-width="4" fill="none"/></g>
+  <text x="76" y="31" fill="#ECE7DF" font-family="'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="-.4">Atta Ullah Tariq</text>
+  <text x="77" y="51" fill="#C9A45C" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.4">SOFTWARE ENGINEER</text>
+</svg>

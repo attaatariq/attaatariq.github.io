@@ -1,34 +1,369 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "2.0.0",
   "meta": {
-    "title": "Atta Ullah Tariq | Here",
-    "description": "Here",
+    "siteName": "Atta Ullah Tariq",
     "language": "en",
-    "locale": "en_US"
+    "locale": "en_US",
+    "twitterHandle": "@attaatariq",
+    "pages": {
+      "home": {
+        "path": "",
+        "title": "Atta Ullah Tariq | Senior Full Stack Software Engineer",
+        "description": "Senior Full Stack Software Engineer with 8+ years building enterprise, government, SaaS and fintech platforms with PHP (Laravel, CodeIgniter), NestJS, Next.js, DevOps and AI integration."
+      },
+      "projects": {
+        "path": "projects/",
+        "title": "Projects & Work | Atta Ullah Tariq",
+        "description": "Selected work by Atta Ullah Tariq: national government MIS, SaaS, fintech, accessibility, e-commerce, events and logistics platforms, with screenshots, stacks and responsibilities."
+      },
+      "blog": {
+        "path": "blog/",
+        "title": "Blog & Writing | Atta Ullah Tariq",
+        "description": "Articles and engineering notes by Atta Ullah Tariq on full-stack development, backend architecture, DevOps and AI integration."
+      }
+    }
   },
   "profile": {
     "name": "Atta Ullah Tariq",
+    "firstName": "Atta",
     "initials": "AT",
-    "role": "Here",
-    "brandRole": "Here",
+    "role": "Senior Full Stack Software Engineer",
+    "brandRole": "Senior Full Stack Software Engineer & DevOps-Enabled Tech Lead",
+    "headline": "Senior Full Stack Software Engineer | Solution Architect | AWS & DevOps | PHP (Laravel, CodeIgniter, CakePHP) | NestJS & Next.js | AI Integration (OpenAI, LLMs) | SaaS & Enterprise Platform Architecture",
     "cv": "assets/resume/Attaa-Tariq-Cv.pdf",
+    "cvFileName": "Atta-Ullah-Tariq-CV.pdf",
     "cvLabel": "Download CV",
     "email": "attaatariq@gmail.com",
+    "phone": "+92 (333) 665 8622",
+    "phoneHref": "+923336658622",
     "location": {
       "city": "Islamabad",
       "country": "Pakistan",
       "label": "Islamabad, Pakistan"
     },
+    "portfolio": "https://attaatariq.github.io",
     "collaboration": "International Collaboration",
     "workingHours": "EST-Aligned Working Hours",
-    "summary": "Here"
+    "badge": "Shield of Honour Recipient",
+    "photo": {
+      "hero": "assets/image/covers/hero.png",
+      "heroAlt": "Portrait of Atta Ullah Tariq in a charcoal blazer and sunglasses, framed as a mosaic of rounded tiles",
+      "portrait": "assets/image/covers/image.jpg",
+      "portraitAlt": "Portrait of Atta Ullah Tariq",
+      "avatar": "assets/image/covers/image-roud.png",
+      "about": "assets/image/covers/about.png",
+      "aboutAlt": "Illustration of Atta Ullah Tariq working on a laptop at a desk with code panels in the background",
+      "signature": "assets/image/covers/signature.png"
+    },
+    "summary": "Software engineer with 8+ years of experience designing, building, deploying and operating enterprise-grade systems across government, fintech, SaaS, logistics, accessibility, e-commerce, education and healthcare."
   },
-  "nav": [
-    // Here
+  "nav": {
+    "sections": [
+      { "id": "about", "label": "About" },
+      { "id": "expertise", "label": "Expertise" },
+      { "id": "experience", "label": "Experience" },
+      { "id": "skills", "label": "Skills" },
+      { "id": "recognition", "label": "Recognition" },
+      { "id": "contact", "label": "Contact" }
+    ],
+    "pages": [
+      { "id": "projects", "label": "Projects", "href": "projects/" },
+      { "id": "blog", "label": "Blog", "href": "blog/" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Islamabad, Pakistan · Available for international collaboration",
+    "greeting": "Hi, I'm",
+    "title": "Senior Full Stack Software Engineer",
+    "rotatingPrefix": "Engineering",
+    "rotating": [
+      "government & enterprise systems",
+      "SaaS platforms & MVPs",
+      "backend architecture",
+      "DevOps & cloud pipelines",
+      "AI-powered automation",
+      "secure identity & MFA"
+    ],
+    "lead": "I design, build and run production software end to end, from architecture and APIs to CI/CD and live operations. My work powers a nationwide government MIS, multi-tenant SaaS products and fintech integrations.",
+    "primaryCta": { "label": "View my work", "href": "projects/" },
+    "secondaryCta": { "label": "Let's talk", "href": "#contact" },
+    "stats": [
+      { "value": 8, "suffix": "+", "label": "Years building production systems" },
+      { "source": "projects", "suffix": "", "label": "Projects delivered & supported" },
+      { "value": 20, "suffix": "+", "label": "User roles secured in a national MIS" },
+      { "source": "domains", "suffix": "", "label": "Industry domains" }
+    ],
+    "marquee": ["PHP", "Laravel", "CodeIgniter", "CakePHP", "NestJS", "Next.js", "React", "Flutter", "Electron.js", "MySQL", "PostgreSQL", "Redis", "GraphQL", "Docker", "AWS", "GitHub Actions", "Nginx", "OpenAI API", "Claude API", "Passkeys & WebAuthn", "Stripe", "WCAG 2.1"]
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Engineering software that holds up in production.",
+    "paragraphs": [
+      "I'm a software engineer with 8+ years of experience designing, building, deploying and operating enterprise-grade software across government, fintech, SaaS, logistics, accessibility, e-commerce, education, healthcare and digital transformation. My work spans full-stack development, backend architecture, API engineering and production infrastructure for web, mobile, desktop and API-driven systems.",
+      "My core expertise is the PHP ecosystem alongside modern JavaScript, relational and NoSQL databases, Redis for caching and queueing, and event-driven backends. I have built enterprise applications, multi-tenant SaaS platforms, MVPs, workflow automation, fintech integrations, accessibility-compliant products and large-scale government platforms, covering both greenfield builds and legacy modernization.",
+      "I implement secure, high-performance architectures with REST, GraphQL, OAuth 2.0, JWT, asynchronous processing and third-party integrations, guided by scalability, modularity, clean architecture and SOLID principles. On the infrastructure side I run Linux production environments (LAMP/LEMP), automate CI/CD with GitHub Actions, containerize with Docker and deploy on AWS, with security hardening and production monitoring built in.",
+      "I own delivery end to end, from requirements analysis and architecture through deployment, performance optimization and operational support, and I integrate AI-powered solutions with OpenAI and LLM technologies to automate and enhance business processes."
+    ],
+    "aiStatement": {
+      "title": "How I use AI",
+      "text": "I am a hands-on full-stack and AI engineer. I use AI tools to accelerate analysis, development, testing and refactoring, but I personally control architecture, security, validation and deployment. I can take a requirement from system design through integration, CI/CD and production support."
+    },
+    "facts": [
+      { "label": "Based in", "value": "Islamabad, Pakistan" },
+      { "label": "Working style", "value": "International collaboration · EST-aligned hours" },
+      { "label": "Education", "value": "MS IT (NUST, coursework) · BS IT (IUB)" },
+      { "label": "Recognition", "value": "Shield of Honour, WWF MIS" }
+    ]
+  },
+  "expertise": {
+    "eyebrow": "Expertise",
+    "title": "Six disciplines, proven on a national-scale system.",
+    "intro": "The Workers Welfare Fund MIS brought every part of my skill set into one live government platform. These are the disciplines it demanded, and the ones I bring to every engagement.",
+    "pillars": [
+      {
+        "id": "enterprise",
+        "number": "01",
+        "title": "Enterprise Software Engineering",
+        "text": "Large-scale government and enterprise information systems with multi-module workflows, financial engines, reporting and dashboards.",
+        "points": ["Welfare grant modules: Education, Marriage, Death, Hajj, Estate and more", "Administrative dashboards and financial management engines", "Legacy modernization and greenfield delivery"]
+      },
+      {
+        "id": "security",
+        "number": "02",
+        "title": "Security Engineering",
+        "text": "Modern identity and access control: passwordless sign-in, multi-factor authentication and identity verification.",
+        "points": ["Passkeys, WebAuthn, TOTP and OTP verification", "Trusted-device registration and step-up authentication", "NADRA identity APIs and facial recognition verification"]
+      },
+      {
+        "id": "ai",
+        "number": "03",
+        "title": "AI Integration",
+        "text": "Practical AI in production: LLM-powered workflows that remove manual effort from real business processes.",
+        "points": ["OpenAI-powered complaint management and handling", "Claude API and LLM integrations, prompt engineering", "AI workflow automation"]
+      },
+      {
+        "id": "cross-platform",
+        "number": "04",
+        "title": "Full-Stack & Cross-Platform",
+        "text": "One backend, many clients: web applications, Flutter mobile apps, Electron desktop clients and RESTful APIs.",
+        "points": ["Flutter apps for Android and iOS", "Electron.js desktop applications", "API design for mobile and partner integrations"]
+      },
+      {
+        "id": "devops",
+        "number": "05",
+        "title": "DevOps & Infrastructure",
+        "text": "I run what I build: Linux servers, Nginx, SSL, SSH hardening, Docker and automated CI/CD pipelines.",
+        "points": ["GitHub Actions CI/CD and deployment workflows", "Linux, Nginx, LEMP, SMTP and cron operations", "Docker, AWS (EC2, S3, IAM, SES) and monitoring"]
+      },
+      {
+        "id": "architecture",
+        "number": "06",
+        "title": "Architecture & Technical Leadership",
+        "text": "Multi-module system design, granular access control and end-to-end ownership from requirements to operations.",
+        "points": ["RBAC for 20+ user roles with granular permissions", "Modular, event-driven and multi-tenant architectures", "Stakeholder engagement and live production support"]
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "What I can build and lead for you.",
+    "items": [
+      { "icon": "layers", "title": "Full-Stack Web & SaaS Development", "text": "Multi-tenant SaaS platforms, MVPs and enterprise portals with Laravel, CodeIgniter, CakePHP, NestJS and Next.js." },
+      { "icon": "api", "title": "Backend & API Architecture", "text": "REST and GraphQL APIs, webhooks, event-driven design and asynchronous processing with Redis and Bull Queue." },
+      { "icon": "building", "title": "Government & Enterprise Systems", "text": "Management information systems, workflow automation, RBAC, reporting engines and legacy modernization." },
+      { "icon": "shield", "title": "Security & Identity", "text": "Passkeys, WebAuthn, MFA/TOTP, OAuth 2.0, OIDC, JWT, trusted devices and identity verification integrations." },
+      { "icon": "cloud", "title": "DevOps & Cloud Operations", "text": "Linux, Nginx, Docker, AWS and GitHub Actions CI/CD, plus SSL, SSH hardening and production monitoring." },
+      { "icon": "spark", "title": "AI Integration & Automation", "text": "OpenAI and Claude API integrations, LLM-powered workflows and AI-assisted business process automation." },
+      { "icon": "card", "title": "Payments & FinTech Integrations", "text": "Stripe, PayPal, PayFort, PayFast, Checkout.com, Apple Pay, Google Pay, EasyPaisa, JazzCash, Plaid and Bond/Atelio." },
+      { "icon": "access", "title": "Accessibility Compliance", "text": "WCAG 2.1 and ADA compliance engineering, including automated scanning with Puppeteer and axe-core." },
+      { "icon": "device", "title": "Cross-Platform Apps", "text": "Flutter mobile apps, Electron desktop clients, mobile APIs, store publishing and Firebase App Distribution." }
+    ]
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "A toolkit shaped by production.",
+    "intro": "Grouped by how I use them. Search, or pick a group to explore.",
+    "groups": [
+      { "id": "languages", "label": "Languages", "items": ["PHP", "JavaScript (ES6+)", "TypeScript", "SQL", "HTML5", "CSS3", "Bash"] },
+      { "id": "backend", "label": "Backend", "items": ["Laravel", "CodeIgniter", "CakePHP", "WordPress", "Mezzio", "Laminas", "Node.js", "NestJS", "FastAPI", "Express.js", "REST APIs", "GraphQL", "Webhooks"] },
+      { "id": "architecture", "label": "Architecture & Engineering", "items": ["Application Architecture", "Software Architecture", "Modular Architecture", "MVC", "SOA", "Multi-Tenant Systems", "Event-Driven Architecture", "Asynchronous Processing", "Enterprise Workflow Systems", "Microservices Concepts", "API Design"] },
+      { "id": "frontend", "label": "Frontend & Cross-Platform", "items": ["React.js", "Next.js", "AngularJS", "Bootstrap", "jQuery", "AJAX", "Flutter", "Electron.js", "Responsive UI Development"] },
+      { "id": "data", "label": "Databases & Caching", "items": ["MySQL", "MariaDB", "PostgreSQL", "MSSQL", "MongoDB", "Firebase", "Redis", "Bull Queue", "Background Jobs", "Database Design", "Query Optimization", "Data Migration"] },
+      { "id": "security", "label": "Security & Authentication", "items": ["Passkeys", "WebAuthn", "Passwordless Authentication", "MFA", "TOTP", "OTP Verification", "Google Authenticator", "Microsoft Authenticator", "OAuth 2.0", "OpenID Connect (OIDC)", "JWT", "RBAC", "Trusted Device Authentication", "Step-Up Authentication", "Identity Verification", "Facial Recognition Integration"] },
+      { "id": "ai", "label": "AI & Automation", "items": ["OpenAI API", "Claude API", "LLM Integration", "Prompt Engineering", "AI Workflow Automation", "AI-Assisted Development", "ChatGPT", "Claude", "GitHub Copilot", "Cursor", "OpenAI Codex", "DeepSeek", "Perplexity", "Google AI Studio"] },
+      { "id": "devops", "label": "Cloud & DevOps", "items": ["Linux (Ubuntu/CentOS)", "Nginx", "LAMP/LEMP", "Docker", "Docker Compose", "Multi-Stage Docker Builds", "AWS (EC2, S3, IAM, SES)", "GitHub Actions", "CI/CD Pipelines", "Deployment Automation", "Server Administration", "SSL/TLS", "SSH Hardening", "SMTP Configuration", "Cron Jobs", "VPS & Dedicated Servers"] },
+      { "id": "payments", "label": "Payments & FinTech", "items": ["Stripe", "PayPal", "PayFort (Amazon Payment Services)", "PayFast", "Checkout.com", "Apple Pay", "Google Pay", "EasyPaisa", "JazzCash", "Plaid", "Bond/Atelio"] },
+      { "id": "integrations", "label": "Integrations & Messaging", "items": ["Salesforce APIs", "NADRA APIs", "Firebase Cloud Messaging (FCM)", "OneSignal", "WhatsApp Business API", "SMS Gateways (Zong, Telenor)", "SMTP", "Third-Party API Integrations"] },
+      { "id": "mobile", "label": "Mobile Deployment", "items": ["Google Play Console", "Android App Publishing", "Apple App Store Deployment", "Mobile CI/CD", "Firebase App Distribution"] },
+      { "id": "quality", "label": "Quality & Monitoring", "items": ["WCAG 2.1", "ADA Compliance", "Accessibility Auditing", "API Testing", "Postman", "Honeybadger", "UptimeRobot", "CodeRabbit (AI Code Review)", "Application Monitoring", "Error Tracking"] },
+      { "id": "tools", "label": "Tools & Version Control", "items": ["Git", "GitHub", "GitLab", "Bitbucket", "Figma", "Adobe Photoshop", "Adobe Illustrator"] }
+    ]
+  },
+  "domains": {
+    "title": "Domain experience",
+    "items": ["Government & Public Sector", "SaaS Platforms", "FinTech Applications", "AI-Powered Business Solutions", "Workflow Automation Systems", "E-Commerce & Subscription Platforms", "Education Technology", "Human Resource Management (HRM)", "Logistics & Transportation", "Healthcare & Laboratory Systems", "Real Estate Platforms", "Membership & Event Management", "Marketing Technology", "Inventory Management Systems", "Welfare & Grants Management", "Animal Welfare Systems"]
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Nearly a decade of shipping and operating software.",
+    "items": [
+      {
+        "id": "ikonic",
+        "role": "Senior Full Stack Developer (PHP / CodeIgniter / Laravel)",
+        "company": "IKONIC Dev Pvt Ltd",
+        "location": "Islamabad",
+        "start": "2024-01",
+        "end": "2026-06",
+        "period": "Jan 2024 – Jun 2026",
+        "highlights": [
+          "Led development of SaaS, fintech and accessibility modules using CodeIgniter, Laravel, CakePHP, NestJS and Next.js.",
+          "Designed an asynchronous processing architecture using Redis and Bull Queue for scalable background job execution.",
+          "Built a WCAG 2.1 accessibility automation engine using Puppeteer and axe-core for compliance scanning and reporting.",
+          "Integrated Stripe, Google Pay, Apple Pay, S3, Salesforce APIs, Plaid, Bond/Atelio and Honeybadger for billing, storage, third-party integrations and error monitoring across enterprise systems.",
+          "Contributed to a multi-repository enterprise ecosystem (admin portals, user portals, widgets, APIs) with a focus on modular architecture, maintainability, Docker-based deployments, daily ticket handling and production reliability through enhanced monitoring and error tracking."
+        ],
+        "stack": ["CodeIgniter", "Laravel", "CakePHP", "NestJS", "Next.js", "Redis", "Bull Queue", "Docker"],
+        "projects": ["ada-compliance-checker", "revenue-reverb", "aspca-doobert", "own-your-finances", "americas-mailbox", "lineskip", "championship-life-ai"]
+      },
+      {
+        "id": "sigma",
+        "role": "Senior Backend Developer",
+        "company": "Sigma Digital Solutions / SpiralClicks",
+        "location": "Islamabad",
+        "start": "2021-09",
+        "end": "2023-12",
+        "period": "Sep 2021 – Dec 2023",
+        "highlights": [
+          "Built and maintained multi-country SaaS and event management platforms using PHP, CodeIgniter and AngularJS.",
+          "Developed and enhanced APIs for mobile applications, CMS systems and large-scale event workflows under AMC, collaborating with mobile app teams on integration and with UAE teams on daily project management.",
+          "Engineered and delivered an end-to-end race-day and real-time event processing system, taking the RaceDay application from problem definition to production deployment with live operational workflows and role-based controls.",
+          "Worked across aviation, events and membership platforms to improve scalability, stability and performance through continuous bug fixing, backend optimization and system enhancements in production."
+        ],
+        "stack": ["PHP", "CodeIgniter", "Laravel", "AngularJS", "MySQL"],
+        "projects": ["aviation-professional-club", "premier-online", "premier-online-raceday"]
+      },
+      {
+        "id": "ahbab",
+        "role": "Senior Web Developer",
+        "company": "Ahbab Solutions Pvt Ltd",
+        "location": "Islamabad",
+        "start": "2019-05",
+        "end": "2021-08",
+        "period": "May 2019 – Aug 2021",
+        "highlights": [
+          "Led full-stack development of e-commerce, logistics, marketplace and OOH mobile marketing platforms using CodeIgniter and Core PHP, implementing multi-tenant and multilingual architectures for global-scale operations.",
+          "Collaborated on mobile-integrated systems for Android and iOS, supporting APIs, localization and real-time tracking while working with business and mobile teams, clients and marketplaces.",
+          "Delivered end-to-end systems for inventory, laboratory management, advertising and real estate, integrating Google Maps APIs and translation services for scalable global applications."
+        ],
+        "stack": ["CodeIgniter", "Core PHP", "MySQL", "Google Maps APIs", "Google Translate API"],
+        "projects": ["dr-reefs-quarantined-fish", "kalam4-laboratory-management", "4-breeders", "cartisement", "walk-the-startup", "umrah-mubarak-raffle", "real-estate-management"]
+      },
+      {
+        "id": "creatrixe",
+        "role": "Web Application Developer",
+        "company": "Creatrixe Solutions",
+        "location": "Islamabad",
+        "start": "2018-10",
+        "end": "2019-03",
+        "period": "Oct 2018 – Mar 2019",
+        "highlights": [
+          "Developed backend APIs and dashboards for mobile-first platforms including in-game campaign management, smart bicycle-sharing (CYKIQ) and a healthcare job marketplace (WorQR) using Core PHP, CodeIgniter and Laravel.",
+          "Delivered and maintained scalable backends supporting real-time operations, user workflows, scheduling and campaign management on MySQL, with Bootstrap, JavaScript and jQuery frontends."
+        ],
+        "stack": ["Core PHP", "CodeIgniter", "Laravel", "MySQL", "jQuery"],
+        "projects": ["lugus-magnus-cross-marketing", "cykiq", "worqr"]
+      },
+      {
+        "id": "intellectual-works",
+        "role": "Web Developer & Digital Solutions Associate",
+        "company": "Intellectual Works",
+        "location": "Lahore",
+        "start": "2017-10",
+        "end": "2018-09",
+        "period": "Oct 2017 – Sep 2018",
+        "highlights": [
+          "Developed SEO-driven web platforms, CMS systems and business/educational management solutions using Core PHP and WordPress, including inventory and structured content systems.",
+          "Built automation tools such as content extraction scripts and Chrome extensions, and improved search visibility through technical SEO implementation."
+        ],
+        "stack": ["Core PHP", "WordPress", "JavaScript", "Chrome Extensions", "SEO"],
+        "projects": ["get-answers", "seo-automation-tools", "web-development-seo", "css-pms-cms", "inventory-management-system"]
+      }
+    ]
+  },
+  "recognition": {
+    "eyebrow": "Recognition",
+    "title": "Shield of Honour",
+    "subtitle": "Workers Welfare Fund MIS · Government of Pakistan",
+    "project": "mis-workers-welfare-fund",
+    "story": [
+      "I received a Shield of Honour from Federal Minister Chaudhry Salik Hussain for my work on the Management Information System (MIS) of the Workers Welfare Fund.",
+      "The recognition was presented at the inauguration of the WWF MIS, under the Ministry of Overseas Pakistanis and Human Resource Development, Government of Pakistan."
+    ],
+    "acknowledgement": "I am grateful to Mr. Zulfiqar Ahmad, Secretary WWF, for his exemplary leadership and guidance throughout the project.",
+    "images": [
+      {
+        "src": "assets/image/work/Shield1.jpg",
+        "alt": "Federal Minister Chaudhry Salik Hussain presenting the Shield of Honour to Atta Ullah Tariq on stage, flanked by two officials",
+        "caption": "Receiving the Shield of Honour from Federal Minister Chaudhry Salik Hussain at the WWF MIS inauguration."
+      },
+      {
+        "src": "assets/image/work/Shield2.jpg",
+        "alt": "Collage from the WWF MIS inauguration: the shield presentation, a speaker presenting the MIS governance layer, and the audience in the hall",
+        "caption": "Moments from the inauguration of the MIS of Workers Welfare Fund."
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "Education",
+    "title": "Academic foundation",
+    "items": [
+      { "period": "2019 – 2021", "degree": "MS Information Technology", "institution": "National University of Sciences & Technology (NUST)", "detail": "Coursework completed" },
+      { "period": "2013 – 2017", "degree": "BS Information Technology", "institution": "The Islamia University of Bahawalpur, Pakistan", "detail": "73.5% · CGPA 3.13" },
+      { "period": "2011 – 2013", "degree": "ICS (Computer Science)", "institution": "BISE DG Khan · Sir Syed College, Muzaffargarh", "detail": "72.2% · A Grade" },
+      { "period": "2009 – 2011", "degree": "Matriculation (Science)", "institution": "BISE DG Khan · Sir Syed School, Muzaffargarh", "detail": "84.2% · A+ Grade" }
+    ],
+    "references": "References available upon request."
+  },
+  "testimonials": [],
+  "work": {
+    "eyebrow": "Selected work",
+    "title": "Systems in production, not just on paper.",
+    "intro": "A few highlights. The full portfolio, with screenshots, stacks and responsibilities, lives on the projects page.",
+    "cta": { "label": "Explore all projects", "href": "projects/" }
+  },
+  "blog": {
+    "eyebrow": "Writing",
+    "title": "Notes from the build.",
+    "cta": { "label": "Visit the blog", "href": "blog/" }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Have a system to build, scale or rescue?",
+    "text": "I'm open to senior engineering, technical leadership and architecture roles, as well as project-based collaboration with international teams.",
+    "composer": {
+      "title": "Write me a message",
+      "note": "This opens your email app with the message ready to send. Nothing is stored on this site.",
+      "fields": {
+        "name": "Your name",
+        "email": "Your email",
+        "subject": "Subject",
+        "message": "How can I help?"
+      },
+      "submit": "Compose email"
+    }
+  },
+  "socials": [
+    { "id": "linkedin", "label": "LinkedIn", "handle": "attaatariq", "url": "https://www.linkedin.com/in/attaatariq" },
+    { "id": "github", "label": "GitHub", "handle": "attaatariq", "url": "https://github.com/attaatariq" },
+    { "id": "x", "label": "X", "handle": "@attaatariq", "url": "https://www.x.com/attaatariq" },
+    { "id": "facebook", "label": "Facebook", "handle": "attaatariq", "url": "https://www.facebook.com/attaatariq" },
+    { "id": "instagram", "label": "Instagram", "handle": "attaa.tariq", "url": "https://www.instagram.com/attaa.tariq" }
   ],
-  // Other content goes here
-  // Other content goes here
-  // Other content goes here
+  "footer": {
+    "tagline": "Senior Full Stack Software Engineer building enterprise, government and SaaS platforms from Islamabad, for the world.",
+    "developedBy": "Developed by",
+    "copyright": "Atta Ullah Tariq. All rights reserved."
+  },
   "inixioProfile": {
     "name": "Inixio Technologies",
     "description": "Inixio Technologies is a software development company specializing in web and mobile applications, DevOps solutions, AI-driven systems, and automation technologies.",

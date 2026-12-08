@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><clipPath id="atc1"><rect x="0" y="11.5" width="64" height="39"/></clipPath></defs>
+  <g clip-path="url(#atc1)" fill="none" stroke-width="5">
+    <path d="M7 53 19.6 14H57" stroke="#000" stroke-linejoin="miter" stroke-miterlimit="8"/>
+    <path d="M27.5 14 39 53M46 14v39" stroke="#000"/>
+  </g>
+  <path d="M15.2 37h16.3" stroke="#000" stroke-width="4" fill="none"/></svg>

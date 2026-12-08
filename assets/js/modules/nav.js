@@ -170,6 +170,8 @@ export function renderFooter(content, page, version) {
   const exploreLabels = { blog: 'Notes' };
   const connectLabels = { x: 'Twitter / X' };
   const watermark = f.watermark || profile.shortName || profile.name;
+  const [wmFirst, ...wmRest] = String(watermark).trim().split(/\s+/);
+  const wmLast = wmRest.join(' ') || wmFirst;
 
   footer.className = 'site-footer';
   footer.innerHTML = `
@@ -212,7 +214,10 @@ export function renderFooter(content, page, version) {
       </div>
     </div>
     <div class="footer-watermark" aria-hidden="true">
-      <span class="footer-watermark__glow">${esc(watermark)}</span>
-      <span class="footer-watermark__text">${esc(watermark)}</span>
+      <div class="footer-watermark__rail"></div>
+      <div class="footer-watermark__stack">
+        <span class="footer-watermark__line footer-watermark__line--fill">${esc(wmFirst)}</span>
+        <span class="footer-watermark__line footer-watermark__line--stroke">${esc(wmLast)}</span>
+      </div>
     </div>`;
 }

@@ -1,0 +1,34 @@
+{
+  "id": ".",
+  "name": "Atta Ullah Tariq — Full Stack Software Engineer",
+  "short_name": "Atta Ullah Tariq",
+  "description": "Description goes here...",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "Colour code here",
+  "background_color": "Colour code here",
+  "icons": [
+    {
+      "src": "./assets/image/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/image/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/image/icons/imsk-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

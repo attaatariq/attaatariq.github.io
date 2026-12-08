@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.1.0",
+  "meta": {
+    "title": "Atta Ullah Tariq | Here",
+    "description": "Here",
+    "language": "en",
+    "locale": "en_US"
+  },
+  "profile": {
+    "name": "Atta Ullah Tariq",
+    "initials": "AT",
+    "role": "Here",
+    "brandRole": "Here",
+    "cv": "assets/resume/Attaa-Tariq-Cv.pdf",
+    "cvLabel": "Download CV",
+    "email": "attaatariq@gmail.com",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan",
+      "label": "Islamabad, Pakistan"
+    },
+    "collaboration": "International Collaboration",
+    "workingHours": "EST-Aligned Working Hours",
+    "summary": "Here"
+  },
+  "nav": [
+    // Here
+  ],
+  // Other content goes here
+  // Other content goes here
+  // Other content goes here
+  "inixioProfile": {
+    "name": "Inixio Technologies",
+    "description": "Inixio Technologies is a software development company specializing in web and mobile applications, DevOps solutions, AI-driven systems, and automation technologies.",
+    "logo": "assets/image/inixio/logo.png",
+    "ceoImage": "assets/image/inixio/ceo.png",
+    "ceoImageAlt": "Atta Ullah Tariq, CEO and Founder of Inixio Technologies",
+    "founder": "Atta Ullah Tariq",
+    "title": "CEO & Founder",
+    "designation": "Full-Stack Developer & DevOps Engineer",
+    "contactTitle": "Contact Information",
+    "websiteLabel": "Website",
+    "website": "https://inixiotechnologies.com",
+    "emailLabel": "Email",
+    "email": "info@inixiotechnologies.com",
+    "phoneLabel": "Phone",
+    "phone": "+92 (333) 665 8622"
+  }
+}

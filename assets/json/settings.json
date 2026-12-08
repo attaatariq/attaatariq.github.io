@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "1.1.0",
+  "productionURL": "https://attaatariq.github.io/",
+  "deployment": {
+    "basePath": "./",
+    "resolveAssetsRelativeToDocument": true
+  },
+  "design": {
+    "colors": {
+      "bg": "Here",
+      "bgElevated": "Here",
+      "bgSoft": "Here",
+      "surface": "Here",
+      "border": "Here",
+      "text": "Here",
+      "textMuted": "Here",
+      "navy": "Here",
+      "royal": "Here",
+      "cyan": "Here",
+      "gold": "Here",
+      "white": "Here",
+      "focus": "Here",
+      "danger": "Here"
+    },
+    "typography": {
+      "heading": "Here",
+      "body": "Here",
+      "mono": "Here"
+    }
+  },
+  "features": {
+    "portfolioFilters": true,
+    "toolFilters": true,
+    "detailDialogs": true,
+    "scrollReveal": true,
+    "academicCounters": true,
+    "welcomePopup": true,
+    "copyEmail": true,
+    "contactComposer": true,
+    "backToTop": true,
+    "pwa": true,
+    "parallax": true,
+    "tilt": true,
+    "cursorSpotlight": true,
+    "scrollProgress": true,
+    "verifiedMetrics": false,
+    "telemetry": false
+  },
+  "verifiedMetrics": {
+    "enabled": false
+  },
+  "welcomePopup": {
+    "enabled": true,
+    "display": "first-visit",
+    "delayMs": 3000,
+    "storageKey": "aneesa-shell:v1",
+    "dismissible": true,
+    "modal": true,
+    "stealFocus": true,
+    "storageFailureBehavior": "session-only"
+  },
+  "motion": {
+    "respectReducedMotion": true,
+    "revealDurationMs": 700,
+    "counterDurationMs": 1500
+  },
+  "contact": {
+    "mode": "mailto",
+    "storeMessages": false,
+    "composer": {
+      "subjectMaxLength": 160,
+      "messageMaxLength": 2000
+    }
+  },
+  "pwa": {
+    "enabled": true,
+    "id": ".",
+    "name": "Atta Ullah Tariq — Here",
+    "shortName": "Atta Ullah Tariq",
+    "description": "Here",
+    "lang": "en",
+    "startURL": ".",
+    "scope": ".",
+    "display": "standalone",
+    "orientation": "any",
+    "themeColor": "Here",
+    "backgroundColor": "Here",
+    "cacheNamespace": "attaa-preface",
+    "scopeCacheByDeployment": true,
+    "install": {
+      "enabled": true,
+      "autoPrompt": false,
+      "requireSupportedBrowser": true
+    },
+    "update": {
+      "enabled": true,
+      "requireConfirmation": true,
+      "reloadAfterActivation": true
+    },
+    "offline": {
+      "enabled": true,
+      "cacheOriginalImages": false,
+      "maxPrecacheBytes": 2500000
+    },
+    "telemetry": false
+  },
+  "assets": {
+    "images": {
+      "hero": {
+        "src": "assets/image/covers/hero-800.jpg",
+        "width": 800,
+        "height": 1000,
+        "alt": "Atta Ullah Tariq in a ...",
+        "aspectRatio": "4 / 5",
+        "objectPosition": "50% 50%",
+        "sources": {
+          "webp": [
+            { "src": "assets/image/covers/hero-480.webp", "width": 480, "height": 600 },
+            { "src": "assets/image/covers/hero-800.webp", "width": 800, "height": 1000 },
+            { "src": "assets/image/covers/hero-1200.webp", "width": 1200, "height": 1500 }
+          ],
+          "jpeg": [
+            { "src": "assets/image/covers/hero-480.jpg", "width": 480, "height": 600 },
+            { "src": "assets/image/covers/hero-800.jpg", "width": 800, "height": 1000 },
+            { "src": "assets/image/covers/hero-1200.jpg", "width": 1200, "height": 1500 }
+          ]
+        }
+      },
+      "about": {
+        "src": "assets/image/covers/about-800.jpg",
+        "width": 800,
+        "height": 1000,
+        "alt": "Atta Ullah Tariq in a ...",
+        "aspectRatio": "4 / 5",
+        "objectPosition": "50% 50%",
+        "sources": {
+          "webp": [
+            { "src": "assets/image/covers/about-480.webp", "width": 480, "height": 600 },
+            { "src": "assets/image/covers/about-800.webp", "width": 800, "height": 1000 },
+            { "src": "assets/image/covers/about-1200.webp", "width": 1200, "height": 1500 }
+          ],
+          "jpeg": [
+            { "src": "assets/image/covers/about-480.jpg", "width": 480, "height": 600 },
+            { "src": "assets/image/covers/about-800.jpg", "width": 800, "height": 1000 },
+            { "src": "assets/image/covers/about-1200.jpg", "width": 1200, "height": 1500 }
+          ]
+        }
+      },
+      "social": {
+        "src": "assets/image/covers/og-image.jpg",
+        "width": 1200,
+        "height": 630,
+        "type": "image/jpeg",
+        "alt": "Atta Ullah Tariq — Here | Here | Here ..."
+      }
+    },
+    "fonts": {
+      "outfit": {
+        "src": "assets/fonts/Here",
+        "type": "Here",
+        "family": "Here"
+      },
+      "inter": {
+        "src": "assets/fonts/Here",
+        "type": "Here",
+        "family": "Here"
+      }
+    },
+    "icons": {
+      "favicon": { "src": "assets/image/icons/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+      "icon192": { "src": "assets/image/icons/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+      "icon512": { "src": "assets/image/icons/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+      "maskable512": { "src": "assets/image/icons/imsk-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" },
+      "appleTouch": { "src": "assets/image/icons/favicon.png", "type": "image/png", "sizes": "180x180" },
+      "faviconIco": { "src": "assets/image/icons/favicon.ico", "type": "image/x-icon", "sizes": "48x48" }
+    }
+  }
+}

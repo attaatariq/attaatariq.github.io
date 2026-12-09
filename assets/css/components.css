@@ -1314,8 +1314,9 @@
 .article__cover img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
+  object-position: center top;
 }
 
 .article__header {
@@ -1409,10 +1410,6 @@
 }
 
 @media (max-width: 640px) {
-  .article__cover img {
-    aspect-ratio: 16 / 10;
-  }
-
   .article__title {
     max-width: none;
     padding-right: 2rem;

@@ -1,11 +1,11 @@
 // Home page: renders every section from content.json, projects.json and blog.json.
-import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce, prefersReducedMotion, initials } from './dom.js?v=2.0.14';
-import { postCard, bindPostCards } from './posts.js?v=2.0.14';
-import { icon } from './icons.js?v=2.0.14';
-import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.14';
-import { openLightbox } from './gallery.js?v=2.0.14';
-import { initRotator } from './motion.js?v=2.0.14';
-import { initComposer } from './contact.js?v=2.0.14';
+import { esc, html, img, render, resolve, qs, qsa, monthsBetween, formatDuration, externalAttrs, debounce, prefersReducedMotion, initials } from './dom.js?v=2.0.15';
+import { postCard, bindPostCards } from './posts.js?v=2.0.15';
+import { icon } from './icons.js?v=2.0.15';
+import { coverMarkup, projectHref, realImages, categoryLabel } from './project-ui.js?v=2.0.15';
+import { openLightbox } from './gallery.js?v=2.0.15';
+import { initRotator } from './motion.js?v=2.0.15';
+import { initComposer } from './contact.js?v=2.0.15';
 
 const sectionHead = ({ eyebrow, title, intro }, extra = '') => html`
   <header class="section-head" data-reveal>

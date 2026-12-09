@@ -12,8 +12,10 @@ export function renderHeader(content, page) {
   if (!header) return;
   const { profile, nav } = content;
 
+  const pageLabels = { projects: 'My Work', blog: 'My Blog' };
+  const homeLink = `<a class="nav__link" href="${esc(ROOT.href)}" data-nav-home>Home</a>`;
   const sections = nav.sections.map((s) => `<a class="nav__link" href="${sectionHref(s.id, page)}" data-section-link="${s.id}">${esc(s.label)}</a>`).join('');
-  const pages = nav.pages.map((p) => `<a class="nav__page${p.id === page ? ' is-current' : ''}" href="${esc(resolve(p.href))}"${p.id === page ? ' aria-current="page"' : ''}>${esc(p.label)}${icon('arrow-up-right')}</a>`).join('');
+  const pages = nav.pages.map((p) => `<a class="nav__page${p.id === page ? ' is-current' : ''}" href="${esc(resolve(p.href))}"${p.id === page ? ' aria-current="page"' : ''}>${esc(pageLabels[p.id] || p.label)}${icon('arrow-up-right')}</a>`).join('');
 
   header.className = 'site-header';
   header.innerHTML = `
@@ -26,7 +28,7 @@ export function renderHeader(content, page) {
         </span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <div class="nav__sections">${sections}</div>
+        <div class="nav__sections">${homeLink}${sections}</div>
         <span class="nav__divider" aria-hidden="true"></span>
         ${pages}
       </nav>
@@ -48,7 +50,8 @@ export function renderHeader(content, page) {
   menu.innerHTML = `
     <p class="mobile-menu__label">Pages</p>
     <div class="mobile-menu__pages">
-      ${nav.pages.map((p) => `<a class="mobile-menu__page" href="${esc(resolve(p.href))}"${p.id === page ? ' aria-current="page"' : ''}>${esc(p.label)}${icon('arrow-up-right')}</a>`).join('')}
+      <a class="mobile-menu__page" href="${esc(ROOT.href)}" data-nav-home>Home</a>
+      ${nav.pages.map((p) => `<a class="mobile-menu__page" href="${esc(resolve(p.href))}"${p.id === page ? ' aria-current="page"' : ''}>${esc(pageLabels[p.id] || p.label)}${icon('arrow-up-right')}</a>`).join('')}
     </div>
     <p class="mobile-menu__label">On the home page</p>
     <div class="mobile-menu__list">
@@ -63,6 +66,7 @@ export function renderHeader(content, page) {
   setupMobileMenu(header, menu);
   setupScrollChrome(header);
   if (page === 'home') trackActiveSection(nav.sections.map((s) => s.id));
+  else setHomeActive(false);
 }
 
 function setupMobileMenu(header, menu) {
@@ -131,6 +135,15 @@ function setupScrollChrome(header) {
   if (progress) progress.setAttribute('aria-hidden', 'true');
 }
 
+function setHomeActive(on) {
+  qsa('[data-nav-home]').forEach((a) => {
+    a.classList.toggle('is-active', on);
+    a.classList.toggle('is-current', on);
+    if (on) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+}
+
 function trackActiveSection(ids) {
   const links = qsa('[data-section-link]');
   const visible = new Map();
@@ -141,6 +154,12 @@ function trackActiveSection(ids) {
       if (on) a.setAttribute('aria-current', 'location');
       else a.removeAttribute('aria-current');
     });
+    setHomeActive(!id);
+  };
+
+  const pickFromHash = () => {
+    const hash = location.hash.replace(/^#/, '');
+    return hash && ids.includes(hash) ? hash : null;
   };
 
   const io = new IntersectionObserver((entries) => {
@@ -151,13 +170,17 @@ function trackActiveSection(ids) {
       const r = visible.get(id) || 0;
       if (r > bestRatio) { best = id; bestRatio = r; }
     });
-    setActive(best);
+    // Prefer an in-view section; otherwise Home (base URL / hero, no section hash).
+    setActive(bestRatio > 0 ? best : null);
   }, { rootMargin: '-35% 0px -55% 0px', threshold: [0, 0.01, 0.25, 0.5, 1] });
 
   ids.forEach((id) => {
     const el = document.getElementById(id);
     if (el) io.observe(el);
   });
+
+  setActive(pickFromHash());
+  window.addEventListener('hashchange', () => setActive(pickFromHash()));
 }
 
 export function renderFooter(content, page, version) {
@@ -167,7 +190,7 @@ export function renderFooter(content, page, version) {
   const year = new Date().getFullYear();
   const github = socials.find((s) => s.id === 'github');
   const connectSocials = socials.filter((s) => s.id !== 'github');
-  const exploreLabels = { blog: 'Notes' };
+  const exploreLabels = { projects: 'My Work', blog: 'My Blog' };
   const connectLabels = { x: 'Twitter / X' };
   const watermark = f.watermark || profile.shortName || profile.name;
   const [wmFirst, ...wmRest] = String(watermark).trim().split(/\s+/);
@@ -187,7 +210,7 @@ export function renderFooter(content, page, version) {
         </div>
         <div class="footer-col">
           <h2>Sections</h2>
-          <ul role="list">${nav.sections.filter((s) => s.id !== 'contact').map((s) => `<li><a href="${sectionHref(s.id, page)}">${esc(s.label)}</a></li>`).join('')}</ul>
+          <ul role="list">${nav.sections.filter((s) => !['contact', 'services', 'education'].includes(s.id)).map((s) => `<li><a href="${sectionHref(s.id, page)}">${esc(s.label)}</a></li>`).join('')}</ul>
         </div>
         <div class="footer-col">
           <h2>Explore</h2>

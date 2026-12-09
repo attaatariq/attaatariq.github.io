@@ -65,9 +65,11 @@
     "sections": [
       { "id": "about", "label": "About" },
       { "id": "expertise", "label": "Expertise" },
+      { "id": "services", "label": "Services" },
       { "id": "experience", "label": "Experience" },
       { "id": "skills", "label": "Skills" },
       { "id": "recognition", "label": "Recognition" },
+      { "id": "education", "label": "Education" },
       { "id": "contact", "label": "Contact" }
     ],
     "pages": [
@@ -78,7 +80,7 @@
   "hero": {
     "eyebrow": "Islamabad, Pakistan · Available for international collaboration",
     "greeting": "Hi, I'm",
-    "title": "Senior Full Stack Software Engineer",
+    "title": "Senior Full Stack Software Engineer & DevOps-Enabled Tech Lead",
     "rotatingPrefix": "Engineering",
     "rotating": [
       "government & enterprise systems",

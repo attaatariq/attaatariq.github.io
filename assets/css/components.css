@@ -1356,7 +1356,7 @@
 }
 
 .article__title {
-  max-width: 22ch;
+  max-width: 100%;
   padding-right: 2.5rem;
   font-size: clamp(1.9rem, 1.35rem + 1.8vw, 2.85rem);
   line-height: 1.05;

@@ -51,7 +51,7 @@
       "date": "2026-02-26",
       "readingTime": "6 min read",
       "tags": ["AI", "Geopolitics", "Strategy"],
-      "featured": false,
+      "featured": true,
       "cover": {
         "src": "assets/image/blog/blog2.jpg",
         "alt": "Global map style graphic representing international AI competition"
@@ -129,7 +129,7 @@
       "date": "2025-11-08",
       "readingTime": "4 min read",
       "tags": ["Mindset", "Growth", "Systems"],
-      "featured": true,
+      "featured": false,
       "cover": {
         "src": "assets/image/blog/blog5.jpg",
         "alt": "Dynamic abstract forms suggesting change, disruption and renewal"

@@ -1,7 +1,7 @@
 // Copy-to-clipboard for contact details and the mailto message composer.
-import { qs, qsa } from './dom.js?v=2.0.13';
-import { icon } from './icons.js?v=2.0.13';
-import { showToast } from './toast.js?v=2.0.13';
+import { qs, qsa } from './dom.js?v=2.0.14';
+import { icon } from './icons.js?v=2.0.14';
+import { showToast } from './toast.js?v=2.0.14';
 
 async function copyText(text) {
   try {

@@ -1,8 +1,8 @@
 // Shared project presentation: cards and the detail dialog with gallery.
-import { esc, img, initials, resolve, externalAttrs } from './dom.js?v=2.0.15';
-import { icon } from './icons.js?v=2.0.15';
-import { createDialog } from './dialog.js?v=2.0.15';
-import { galleryMarkup, mountGallery, openLightbox } from './gallery.js?v=2.0.15';
+import { esc, img, initials, resolve, externalAttrs } from './dom.js?v=2.0.16';
+import { icon } from './icons.js?v=2.0.16';
+import { createDialog } from './dialog.js?v=2.0.16';
+import { galleryMarkup, mountGallery, openLightbox } from './gallery.js?v=2.0.16';
 
 export const firstImage = (project) => project.images?.find((i) => !i.pending) || null;
 export const realImages = (project) => (project.images || []).filter((i) => !i.pending);

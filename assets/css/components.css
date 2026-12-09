@@ -1277,6 +1277,17 @@
   max-height: min(100% - 24px, 920px);
 }
 
+.dialog--article .dialog__scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.dialog--article .dialog__scroll::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
 .article {
   display: flex;
   flex-direction: column;

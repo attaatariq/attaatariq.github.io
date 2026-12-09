@@ -403,7 +403,14 @@ function renderRecognition(content, projects) {
           </div>
         </div>` : ''}
         <div class="recognition__seal" aria-hidden="true">
-          <svg viewBox="0 0 108 108"><defs><path id="seal-path" d="M54 54m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><text><textPath href="#seal-path">Shield of Honour · Govt. of Pakistan · </textPath></text></svg>
+          <svg viewBox="0 0 108 108">
+            <defs>
+              <path id="seal-path" d="M54 54m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/>
+            </defs>
+            <text>
+              <textPath href="#seal-path">Shield of Honour · Govt of Pak · </textPath>
+            </text>
+          </svg>
           ${icon('award')}
         </div>
       </div>

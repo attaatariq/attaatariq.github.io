@@ -1,6 +1,7 @@
 /* Blog page: tag filter and empty state. Post cards live in components.css. Shares page hero styles from projects.css. */
 
 .blog-toolbar {
+  min-width: 0;
   margin-bottom: var(--s-6);
 }
 

@@ -60,18 +60,31 @@
   -webkit-text-stroke: 1.5px var(--c-brass);
 }
 
-.page-hero__lead {
-  max-width: 62ch;
+.page-hero__row {
+  display: grid;
+  gap: var(--s-5);
   margin-top: var(--s-5);
+  align-items: center;
+}
+
+@media (min-width: 720px) {
+  .page-hero__row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s-6);
+  }
+}
+
+.page-hero__lead {
+  margin: 0;
   font-size: var(--fs-md);
   color: var(--c-text-soft);
+  text-align: justify;
 }
 
 /* Compact portfolio metrics — value + label, separated by hairlines */
 .page-hero__stats {
-  width: min(100%, 44rem);
-  max-width: 50%;
-  margin-top: var(--s-6);
+  width: 100%;
+  min-width: 0;
   min-height: 4.25rem;
 }
 
@@ -89,12 +102,6 @@
 
   .ph-stats {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 719px) {
-  .page-hero__stats {
-    max-width: 100%;
   }
 }
 
@@ -173,6 +180,7 @@ body:has(.site-header.is-hidden) .toolbar {
 }
 
 .toolbar__chips {
+  min-width: 0;
   margin-top: var(--s-3);
 }
 

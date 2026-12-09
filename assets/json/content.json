@@ -96,8 +96,8 @@
     "stats": [
       { "value": 8, "suffix": "+", "label": "Years building production systems" },
       { "source": "projects", "suffix": "", "label": "Projects delivered & supported" },
-      { "value": 20, "suffix": "+", "label": "Roles & permissions designed in production" },
-      { "source": "domains", "suffix": "", "label": "Industry domains" }
+      { "value": 20, "suffix": "+", "label": "Production-ready roles & permissions" },
+      { "source": "domains", "suffix": "", "label": "Industry-specific domains & expertise" }
     ],
     "marquee": ["PHP", "Laravel", "CodeIgniter", "CakePHP", "NestJS", "Next.js", "React", "Flutter", "Electron.js", "MySQL", "PostgreSQL", "Redis", "GraphQL", "Docker", "AWS", "GitHub Actions", "Nginx", "OpenAI API", "Passkeys & WebAuthn", "Stripe", "WCAG 2.1"]
   },

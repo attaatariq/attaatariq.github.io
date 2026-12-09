@@ -55,7 +55,7 @@ function renderHero(content, projects, settings) {
         <p class="hero__lead" data-enter style="--enter:4">${esc(hero.lead)}</p>
         <div class="hero__actions" data-enter style="--enter:5">
           <a class="btn btn--primary" href="${esc(resolve(hero.primaryCta.href))}" data-magnetic><span class="hero__cta-full">${esc(hero.primaryCta.label)}</span><span class="hero__cta-short">My Work</span>${icon('arrow-right', 'icon--arrow')}</a>
-          <a class="btn btn--ghost" href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}">${icon('download', 'icon--download')}<span class="hero__cta-full">${esc(profile.cvLabel)}</span><span class="hero__cta-short">CV</span></a>
+          <a class="btn btn--ghost" href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}">${icon('download', 'icon--download')}${esc(profile.cvLabel)}</a>
           <a class="link-arrow" href="${esc(hero.secondaryCta.href)}">${esc(hero.secondaryCta.label)}${icon('arrow-right')}</a>
         </div>
         <ul class="hero__socials socials" data-enter style="--enter:6" aria-label="Social profiles">

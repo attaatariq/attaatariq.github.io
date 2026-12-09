@@ -354,31 +354,31 @@
   "testimonials": [
     {
       "id": "zulfiqar-ahmad",
-      "name": "Zulfiqar Ahmad",
+      "name": "Mr. Zulfiqar Ahmad",
       "label": "National Digital Transformation",
       "title": "WWF MIS at National Scale",
-      "subtitle": "Secretary, Workers Welfare Fund",
+      "subtitle": "Secretary, Workers Welfare Fund, ICT",
       "org": "Government of Pakistan",
       "text": "Atta brought clarity and discipline to a national-scale Management Information System. From architecture through live operations, delivery stayed steady, secure and aligned with how WWF actually works — so welfare programmes could run on software teams trust in production, not on temporary demos.",
       "image": "assets/image/impact/Secretary-WWF.png"
     },
     {
       "id": "faiza-shabbir",
-      "name": "Faiza Shabbir",
+      "name": "Ms. Faiza Shabbir",
       "label": "Secure Government Systems",
       "title": "Integration You Can Operate",
-      "subtitle": "Director IT, Workers Welfare Fund",
+      "subtitle": "Director IT, Workers Welfare Fund, ICT",
       "org": "Workers Welfare Fund",
       "text": "Connecting a new MIS to existing government infrastructure is rarely simple. His approach to technical connectivity, NADRA-related identity flows, RBAC and day-to-day reliability made the platform something IT and operations teams could run with confidence — with clear roles, fewer surprises and support that matched real workloads.",
       "image": "assets/image/impact/Director-IT.png"
     },
     {
       "id": "sher-alam-khan",
-      "name": "Sher Alam Khan",
+      "name": "Mr. Sher Alam Khan",
       "label": "Welfare Operations",
       "title": "From Digitisation to Outcomes",
-      "subtitle": "Secretary, Workers Welfare Board",
-      "org": "WWB",
+      "subtitle": "Secretary, Workers Welfare Board, KPK",
+      "org": "Workers Welfare Board",
       "text": "The MIS improved how we coordinate welfare operations across the board. Clear workflows, accountable roles and responsive support turned a complex digitisation effort into practical outcomes — faster coordination, better visibility and systems that serve officers and beneficiaries instead of adding process for its own sake.",
       "image": "assets/image/impact/Secretary-WWB.png"
     }

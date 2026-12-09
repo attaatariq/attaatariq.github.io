@@ -1,7 +1,7 @@
 // Loads the versioned JSON content files. A version bump changes every URL,
 // so browsers and the service worker fetch fresh content after a release.
-import { VERSION } from './version.js?v=2.0.10';
-import { resolve } from './dom.js?v=2.0.10';
+import { VERSION } from './version.js?v=2.0.11';
+import { resolve } from './dom.js?v=2.0.11';
 
 const cache = new Map();
 

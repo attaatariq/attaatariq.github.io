@@ -1,19 +1,19 @@
 // Application entry point. Each page declares <body data-page="home|projects|blog">;
 // the matching renderer is loaded on demand after the shared JSON content.
-import { VERSION } from './modules/version.js?v=2.0.10';
-import { loadAll } from './modules/data.js?v=2.0.10';
-import { setImageManifest, installImageFallback, qs } from './modules/dom.js?v=2.0.10';
-import { renderHeader, renderFooter } from './modules/nav.js?v=2.0.10';
-import { observeReveals, initCounters, initParallax, initPointerEffects, initAmbientMotion } from './modules/motion.js?v=2.0.10';
-import { initInixio } from './modules/inixio.js?v=2.0.10';
-import { initCopyButtons } from './modules/contact.js?v=2.0.10';
-import { initPWA } from './modules/pwa.js?v=2.0.10';
-import { initWelcome } from './modules/welcome.js?v=2.0.10';
+import { VERSION } from './modules/version.js?v=2.0.11';
+import { loadAll } from './modules/data.js?v=2.0.11';
+import { setImageManifest, installImageFallback, qs } from './modules/dom.js?v=2.0.11';
+import { renderHeader, renderFooter } from './modules/nav.js?v=2.0.11';
+import { observeReveals, initCounters, initParallax, initPointerEffects, initAmbientMotion } from './modules/motion.js?v=2.0.11';
+import { initInixio } from './modules/inixio.js?v=2.0.11';
+import { initCopyButtons } from './modules/contact.js?v=2.0.11';
+import { initPWA } from './modules/pwa.js?v=2.0.11';
+import { initWelcome } from './modules/welcome.js?v=2.0.11';
 
 const PAGES = {
-  home: { data: ['projects', 'blog'], load: () => import('./modules/home.js?v=2.0.10').then((m) => m.renderHome) },
-  projects: { data: ['projects'], load: () => import('./modules/projects.js?v=2.0.10').then((m) => m.renderProjects) },
-  blog: { data: ['blog'], load: () => import('./modules/blog.js?v=2.0.10').then((m) => m.renderBlog) }
+  home: { data: ['projects', 'blog'], load: () => import('./modules/home.js?v=2.0.11').then((m) => m.renderHome) },
+  projects: { data: ['projects'], load: () => import('./modules/projects.js?v=2.0.11').then((m) => m.renderProjects) },
+  blog: { data: ['blog'], load: () => import('./modules/blog.js?v=2.0.11').then((m) => m.renderBlog) }
 };
 
 function showLoadError(error) {

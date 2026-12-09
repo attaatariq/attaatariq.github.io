@@ -99,7 +99,7 @@
       { "value": 20, "suffix": "+", "label": "User roles secured in a national MIS" },
       { "source": "domains", "suffix": "", "label": "Industry domains" }
     ],
-    "marquee": ["PHP", "Laravel", "CodeIgniter", "CakePHP", "NestJS", "Next.js", "React", "Flutter", "Electron.js", "MySQL", "PostgreSQL", "Redis", "GraphQL", "Docker", "AWS", "GitHub Actions", "Nginx", "OpenAI API", "Claude API", "Passkeys & WebAuthn", "Stripe", "WCAG 2.1"]
+    "marquee": ["PHP", "Laravel", "CodeIgniter", "CakePHP", "NestJS", "Next.js", "React", "Flutter", "Electron.js", "MySQL", "PostgreSQL", "Redis", "GraphQL", "Docker", "AWS", "GitHub Actions", "Nginx", "OpenAI API", "Passkeys & WebAuthn", "Stripe", "WCAG 2.1"]
   },
   "about": {
     "eyebrow": "About",
@@ -116,9 +116,9 @@
     },
     "facts": [
       { "label": "Based in", "value": "Islamabad, Pakistan" },
-      { "label": "Working style", "value": "International collaboration · EST-aligned hours" },
+      { "label": "Working style", "value": "Global collaboration · EST-aligned hours" },
       { "label": "Education", "value": "MS IT (NUST, coursework) · BS IT (IUB)" },
-      { "label": "Recognition", "value": "Shield of Honour, WWF MIS" }
+      { "label": "Recognition", "value": "Shield of Honour, Government of Pakistan" }
     ]
   },
   "expertise": {

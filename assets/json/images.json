@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "images": {
     "assets/image/work/ADA1.jpg": {
       "width": 1664,
@@ -1051,6 +1051,27 @@
         }
       ]
     },
+    "assets/image/covers/banner.png": {
+      "width": 1280,
+      "height": 640,
+      "variants": [
+        {
+          "src": "assets/image/covers/optimized/banner-480.webp",
+          "width": 480,
+          "height": 240
+        },
+        {
+          "src": "assets/image/covers/optimized/banner-800.webp",
+          "width": 800,
+          "height": 400
+        },
+        {
+          "src": "assets/image/covers/optimized/banner-1200.webp",
+          "width": 1200,
+          "height": 600
+        }
+      ]
+    },
     "assets/image/covers/hero.png": {
       "width": 526,
       "height": 700,
@@ -1144,23 +1165,23 @@
     },
     "assets/image/blog/blog3.jpg": {
       "width": 516,
-      "height": 565,
+      "height": 375,
       "variants": [
         {
           "src": "assets/image/blog/optimized/blog3-516.webp",
           "width": 516,
-          "height": 565
+          "height": 375
         }
       ]
     },
     "assets/image/blog/blog4.jpg": {
       "width": 516,
-      "height": 565,
+      "height": 385,
       "variants": [
         {
           "src": "assets/image/blog/optimized/blog4-516.webp",
           "width": 516,
-          "height": 565
+          "height": 385
         }
       ]
     },
@@ -1182,17 +1203,17 @@
     },
     "assets/image/blog/blog6.jpg": {
       "width": 1080,
-      "height": 1442,
+      "height": 758,
       "variants": [
         {
           "src": "assets/image/blog/optimized/blog6-640.webp",
           "width": 640,
-          "height": 855
+          "height": 449
         },
         {
           "src": "assets/image/blog/optimized/blog6-1080.webp",
           "width": 1080,
-          "height": 1442
+          "height": 758
         }
       ]
     },

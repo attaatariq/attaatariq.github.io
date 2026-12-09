@@ -51,7 +51,7 @@
       "date": "2026-02-26",
       "readingTime": "6 min read",
       "tags": ["AI", "Geopolitics", "Strategy"],
-      "featured": true,
+      "featured": false,
       "cover": {
         "src": "assets/image/blog/blog2.jpg",
         "alt": "Global map style graphic representing international AI competition"
@@ -81,7 +81,7 @@
       "date": "2026-01-30",
       "readingTime": "5 min read",
       "tags": ["AI", "Engineering", "Careers"],
-      "featured": true,
+      "featured": false,
       "cover": {
         "src": "assets/image/blog/blog3.jpg",
         "alt": "Developer working alongside AI coding tools on a dark interface"
@@ -104,7 +104,7 @@
       "date": "2025-12-12",
       "readingTime": "8 min read",
       "tags": ["Philosophy", "Science", "Technology"],
-      "featured": false,
+      "featured": true,
       "cover": {
         "src": "assets/image/blog/blog4.jpg",
         "alt": "Abstract cosmic and digital layers suggesting nested realities"
@@ -129,7 +129,7 @@
       "date": "2025-11-08",
       "readingTime": "4 min read",
       "tags": ["Mindset", "Growth", "Systems"],
-      "featured": false,
+      "featured": true,
       "cover": {
         "src": "assets/image/blog/blog5.jpg",
         "alt": "Dynamic abstract forms suggesting change, disruption and renewal"

@@ -67,27 +67,73 @@
   color: var(--c-text-soft);
 }
 
-/* Stats and toolbar are rendered from JSON; min-heights reserve their space to avoid layout shift. */
+/* Compact portfolio metrics — value + label, separated by hairlines */
 .page-hero__stats {
-  display: grid;
-  grid-template-columns: repeat(2, max-content);
-  gap: var(--s-5) var(--s-6);
-  min-height: 130px;
+  width: min(100%, 44rem);
+  max-width: 50%;
   margin-top: var(--s-6);
-  padding-top: var(--s-5);
+  min-height: 4.25rem;
+}
+
+.ph-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   border-top: 1px solid var(--c-border);
+  border-bottom: 1px solid var(--c-border);
 }
 
 @media (min-width: 720px) {
   .page-hero__stats {
-    grid-template-columns: repeat(4, max-content);
-    min-height: 60px;
+    min-height: 3.5rem;
+  }
+
+  .ph-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
-.page-hero__stats .stat {
-  padding: 0;
-  border: 0;
+@media (max-width: 719px) {
+  .page-hero__stats {
+    max-width: 100%;
+  }
+}
+
+.ph-stat {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.85rem 1rem 0.85rem 0;
+}
+
+.ph-stat + .ph-stat {
+  padding-left: 1rem;
+  border-left: 1px solid var(--c-border);
+}
+
+@media (max-width: 719px) {
+  .ph-stat:nth-child(2n + 1) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .ph-stat:nth-child(n + 3) {
+    border-top: 1px solid var(--c-border);
+  }
+}
+
+.ph-stat__value {
+  font-family: var(--f-display);
+  font-size: clamp(1.55rem, 1.3rem + 0.9vw, 2rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  color: var(--c-text);
+}
+
+.ph-stat__label {
+  font-size: var(--fs-xs);
+  line-height: 1.35;
+  color: var(--c-text-muted);
 }
 
 /* Toolbar */

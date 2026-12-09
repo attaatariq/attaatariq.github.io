@@ -23,11 +23,20 @@ export function renderProjects({ projects: data }) {
   let current = [];
 
   const withScreens = all.filter((p) => realImages(p).length).length;
+  const metrics = [
+    { value: all.length, label: 'Projects' },
+    { value: data.categories.length, label: 'Categories' },
+    { value: withScreens, label: 'With screenshots' },
+    { value: data.groups.length, label: 'Organizations' }
+  ];
   render('#projects-stats', html`
-    <div class="stat"><span class="stat__value"><span data-count="${all.length}">${all.length}</span></span><span class="stat__label">Projects</span></div>
-    <div class="stat"><span class="stat__value"><span data-count="${data.categories.length}">${data.categories.length}</span></span><span class="stat__label">Categories</span></div>
-    <div class="stat"><span class="stat__value"><span data-count="${withScreens}">${withScreens}</span></span><span class="stat__label">With screenshots</span></div>
-    <div class="stat"><span class="stat__value"><span data-count="${data.groups.length}">${data.groups.length}</span></span><span class="stat__label">Organizations & tracks</span></div>`);
+    <div class="ph-stats" role="list" aria-label="Portfolio metrics">
+      ${metrics.map((m, i) => `
+        <div class="ph-stat" role="listitem">
+          <span class="ph-stat__value"><span data-count="${m.value}">${m.value}</span></span>
+          <span class="ph-stat__label">${esc(m.label)}</span>
+        </div>`).join('')}
+    </div>`);
 
   const countFor = (id) => all.filter((p) => p.categories.includes(id)).length;
   render('#projects-toolbar', html`

@@ -1,7 +1,7 @@
 // Inixio Technologies company profile popup, populated from content.json → inixioProfile.
-import { esc, img } from './dom.js?v=2.0.16';
-import { icon } from './icons.js?v=2.0.16';
-import { createDialog } from './dialog.js?v=2.0.16';
+import { esc, img } from './dom.js?v=3.0.0';
+import { icon } from './icons.js?v=3.0.0';
+import { createDialog } from './dialog.js?v=3.0.0';
 
 let dialog;
 

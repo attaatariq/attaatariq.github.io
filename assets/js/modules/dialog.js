@@ -1,8 +1,8 @@
 // Accessible modal dialogs built on the native <dialog> element:
 // focus trapping and Escape come from showModal(); this adds animated close,
 // backdrop-click close, scroll locking and focus return.
-import { icon } from './icons.js?v=2.0.16';
-import { prefersReducedMotion } from './dom.js?v=2.0.16';
+import { icon } from './icons.js?v=3.0.0';
+import { prefersReducedMotion } from './dom.js?v=3.0.0';
 
 const openStack = [];
 

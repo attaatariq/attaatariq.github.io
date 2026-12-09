@@ -1,8 +1,8 @@
 // Projects page: filtering, search, sorting, deep-linkable detail dialog.
-import { esc, html, render, qs, qsa, debounce } from './dom.js?v=2.0.16';
-import { icon } from './icons.js?v=2.0.16';
-import { coverMarkup, openProject, closeProject, realImages, categoryLabel, groupLabel } from './project-ui.js?v=2.0.16';
-import { observeReveals, initCounters } from './motion.js?v=2.0.16';
+import { esc, html, render, qs, qsa, debounce } from './dom.js?v=3.0.0';
+import { icon } from './icons.js?v=3.0.0';
+import { coverMarkup, openProject, closeProject, realImages, categoryLabel, groupLabel } from './project-ui.js?v=3.0.0';
+import { observeReveals, initCounters } from './motion.js?v=3.0.0';
 
 const SORTS = {
   featured: { label: 'Featured first', fn: (a, b) => Number(!!b.flagship) - Number(!!a.flagship) || Number(!!b.featured) - Number(!!a.featured) || a._i - b._i },

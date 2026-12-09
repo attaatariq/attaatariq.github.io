@@ -1,7 +1,7 @@
 // Site chrome: header, mobile menu, footer, active-section tracking,
 // scroll progress and back-to-top.
-import { ROOT, esc, qs, qsa, resolve, sectionHref, externalAttrs } from './dom.js?v=2.0.16';
-import { icon } from './icons.js?v=2.0.16';
+import { ROOT, esc, qs, qsa, resolve, sectionHref, externalAttrs } from './dom.js?v=3.0.0';
+import { icon } from './icons.js?v=3.0.0';
 
 function cvLink(profile, className, label = profile.cvLabel, { dual = false } = {}) {
   const labelHtml = dual

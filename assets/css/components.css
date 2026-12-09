@@ -573,6 +573,25 @@
   .dialog.is-closing {
     animation-name: sheet-out;
   }
+
+  /* Welcome + article stay centered modals on mobile */
+  .dialog--welcome,
+  .dialog--article {
+    width: min(100% - 24px, 880px);
+    max-height: min(90dvh, 920px);
+    margin: auto;
+    border-radius: var(--r-xl);
+  }
+
+  .dialog--welcome[open],
+  .dialog--article[open] {
+    animation-name: dialog-in;
+  }
+
+  .dialog--welcome.is-closing,
+  .dialog--article.is-closing {
+    animation-name: dialog-out;
+  }
 }
 
 /* ---------- Toasts ---------- */
@@ -674,6 +693,12 @@
   height: 100%;
   object-fit: contain;
   cursor: zoom-in;
+}
+
+@media (max-width: 719px) {
+  .gallery__slide img {
+    cursor: default;
+  }
 }
 
 .gallery__slide figcaption {
@@ -1252,18 +1277,18 @@
 
 @media (max-width: 799px) {
   .dialog--welcome {
-    max-height: min(100% - 16px, 92dvh);
+    max-height: min(90dvh, 640px);
   }
 
   .dialog--welcome .dialog__scroll.welcome {
     grid-template-columns: 1fr;
-    max-height: min(100dvh - 32px, 92dvh);
+    max-height: min(90dvh - 24px, 620px);
     overflow: auto;
   }
 
   .welcome__media {
-    min-height: 200px;
-    max-height: 240px;
+    min-height: 180px;
+    max-height: 220px;
   }
 
   .welcome__shape {

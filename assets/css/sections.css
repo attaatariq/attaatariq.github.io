@@ -104,6 +104,27 @@
   }
 }
 
+@media (max-width: 719px) {
+  .hero__name {
+    font-size: clamp(2.64rem, 1.76rem + 3.96vw, 5.2rem);
+  }
+}
+
+.hero__actions .btn {
+  padding-inline: 1.15rem 1.25rem;
+}
+
+.hero__actions .btn--primary {
+  padding-inline: 1.2rem 1.15rem;
+}
+
+@media (max-width: 719px) {
+  .hero__actions .btn {
+    padding-inline: 1rem 1.05rem;
+    min-height: 44px;
+  }
+}
+
 .hero__role {
   font-family: var(--f-display);
   font-size: clamp(1.35rem, 1.15rem + 0.7vw, 1.85rem);
@@ -468,6 +489,24 @@
 
 .about__frame:hover img {
   --zoom: 1.1;
+}
+
+@media (max-width: 979px) {
+  .about__frame {
+    aspect-ratio: auto;
+  }
+
+  .about__frame img {
+    height: auto;
+    object-fit: contain;
+    object-position: center top;
+    transform: none;
+  }
+
+  .about__frame:hover img {
+    --zoom: 1;
+    transform: none;
+  }
 }
 
 .about__frame::after {
@@ -1362,6 +1401,17 @@
   cursor: zoom-in;
 }
 
+@media (max-width: 719px) {
+  .recognition__photo,
+  .recognition__slide {
+    cursor: default;
+  }
+
+  .recognition__photo:hover img {
+    transform: none;
+  }
+}
+
 .recognition__photo img {
   width: 100%;
   aspect-ratio: 1024 / 855;
@@ -1644,6 +1694,33 @@ a.contact-item__value:hover {
   flex-wrap: wrap;
   gap: var(--s-3);
   margin-top: var(--s-6);
+}
+
+.contact__email-short {
+  display: none;
+}
+
+@media (max-width: 719px) {
+  .contact__cta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s-2);
+  }
+
+  .contact__cta .btn {
+    width: 100%;
+    min-height: 44px;
+    padding-inline: 0.75rem;
+    font-size: 0.92rem;
+  }
+
+  .contact__email-full {
+    display: none;
+  }
+
+  .contact__email-short {
+    display: inline;
+  }
 }
 
 .composer {

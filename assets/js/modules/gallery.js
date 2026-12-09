@@ -112,7 +112,11 @@ export function mountGallery(root, { onZoom, startAt = 0 } = {}) {
 let lightbox;
 let lightboxController;
 
+const MOBILE_PREVIEW_MQ = '(max-width: 719px)';
+
 export function openLightbox(images, startAt = 0, { label = 'Image', trigger } = {}) {
+  // Fullscreen image preview is desktop/tablet only.
+  if (matchMedia(MOBILE_PREVIEW_MQ).matches) return;
   const visible = images.filter((i) => !i.pending);
   if (!visible.length) return;
   lightbox ||= createDialog({ id: 'lightbox', label: 'Image viewer', className: 'lightbox', onClose: () => lightboxController?.destroy() });

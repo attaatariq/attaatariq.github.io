@@ -3,8 +3,11 @@
 import { ROOT, esc, qs, qsa, resolve, sectionHref, externalAttrs } from './dom.js?v=2.0.12';
 import { icon } from './icons.js?v=2.0.12';
 
-function cvLink(profile, className, label = profile.cvLabel) {
-  return `<a class="${className}" href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}" data-cv>${icon('download', 'icon--download')}<span>${esc(label)}</span></a>`;
+function cvLink(profile, className, label = profile.cvLabel, { dual = false } = {}) {
+  const labelHtml = dual
+    ? `<span class="header-cv__full">${esc(label)}</span><span class="header-cv__short">CV</span>`
+    : `<span>${esc(label)}</span>`;
+  return `<a class="${className}" href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}" data-cv>${icon('download', 'icon--download')}${labelHtml}</a>`;
 }
 
 export function renderHeader(content, page) {
@@ -33,7 +36,7 @@ export function renderHeader(content, page) {
         ${pages}
       </nav>
       <div class="header-actions">
-        ${cvLink(profile, 'btn btn--primary btn--sm header-cv', 'Download CV')}
+        ${cvLink(profile, 'btn btn--primary btn--sm header-cv', 'Download CV', { dual: true })}
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
           <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
@@ -50,7 +53,6 @@ export function renderHeader(content, page) {
   menu.innerHTML = `
     <p class="mobile-menu__label">Pages</p>
     <div class="mobile-menu__pages">
-      <a class="mobile-menu__page" href="${esc(ROOT.href)}" data-nav-home>Home</a>
       ${nav.pages.map((p) => `<a class="mobile-menu__page" href="${esc(resolve(p.href))}"${p.id === page ? ' aria-current="page"' : ''}>${esc(pageLabels[p.id] || p.label)}${icon('arrow-up-right')}</a>`).join('')}
     </div>
     <p class="mobile-menu__label">On the home page</p>

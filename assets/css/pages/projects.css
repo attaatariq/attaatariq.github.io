@@ -464,6 +464,17 @@ body:has(.site-header.is-hidden) .toolbar {
   cursor: zoom-in;
 }
 
+@media (max-width: 719px) {
+  .recognition-card__photos button,
+  .gallery__slide img {
+    cursor: default;
+  }
+
+  .recognition-card__photos button:hover img {
+    transform: none;
+  }
+}
+
 .recognition-card__photos img {
   width: 100%;
   aspect-ratio: 1;

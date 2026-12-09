@@ -633,7 +633,7 @@ function renderContact(content, settings) {
         </ul>
         <div class="contact__cta">
           <a class="btn btn--primary" href="${esc(resolve(profile.cv))}" download="${esc(profile.cvFileName)}" data-magnetic>${icon('download', 'icon--download')}${esc(profile.cvLabel)}</a>
-          <a class="btn btn--ghost" href="mailto:${esc(profile.email)}">${icon('mail')}Email me directly</a>
+          <a class="btn btn--ghost" href="mailto:${esc(profile.email)}">${icon('mail')}<span class="contact__email-full">Email me directly</span><span class="contact__email-short">Email me</span></a>
         </div>
       </div>
       <form class="composer card ticks" id="composer" novalidate data-reveal>

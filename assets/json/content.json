@@ -96,7 +96,7 @@
     "stats": [
       { "value": 8, "suffix": "+", "label": "Years building production systems" },
       { "source": "projects", "suffix": "", "label": "Projects delivered & supported" },
-      { "value": 20, "suffix": "+", "label": "User roles secured in a national MIS" },
+      { "value": 20, "suffix": "+", "label": "Roles & permissions designed in production" },
       { "source": "domains", "suffix": "", "label": "Industry domains" }
     ],
     "marquee": ["PHP", "Laravel", "CodeIgniter", "CakePHP", "NestJS", "Next.js", "React", "Flutter", "Electron.js", "MySQL", "PostgreSQL", "Redis", "GraphQL", "Docker", "AWS", "GitHub Actions", "Nginx", "OpenAI API", "Passkeys & WebAuthn", "Stripe", "WCAG 2.1"]
@@ -123,29 +123,29 @@
   },
   "expertise": {
     "eyebrow": "Expertise",
-    "title": "Six disciplines, proven on a national-scale system.",
-    "intro": "The Workers Welfare Fund MIS brought every part of my skill set into one live government platform. These are the disciplines it demanded, and the ones I bring to every engagement.",
+    "title": "Six disciplines, proven from idea to production.",
+    "intro": "I design and ship software end to end — from architecture and build through deployment and ongoing operations. These are the disciplines behind the SaaS, enterprise, fintech and digital platforms I deliver.",
     "pillars": [
       {
         "id": "enterprise",
         "number": "01",
         "title": "Enterprise Software Engineering",
-        "text": "Large-scale government and enterprise information systems with multi-module workflows, financial engines, reporting and dashboards.",
-        "points": ["Welfare grant modules: Education, Marriage, Death, Hajj, Estate and more", "Administrative dashboards and financial management engines", "Legacy modernization and greenfield delivery"]
+        "text": "Complex business platforms with multi-module workflows, reporting, dashboards and financial or operational engines.",
+        "points": ["Greenfield builds and legacy modernization", "Admin portals, workflow modules and reporting engines", "Reliable delivery across web, API and integrated clients"]
       },
       {
         "id": "security",
         "number": "02",
         "title": "Security Engineering",
         "text": "Modern identity and access control: passwordless sign-in, multi-factor authentication and identity verification.",
-        "points": ["Passkeys, WebAuthn, TOTP and OTP verification", "Trusted-device registration and step-up authentication", "NADRA identity APIs and facial recognition verification"]
+        "points": ["Passkeys, WebAuthn, TOTP and OTP verification", "Trusted-device registration and step-up authentication", "OAuth 2.0, OIDC, JWT and identity verification flows"]
       },
       {
         "id": "ai",
         "number": "03",
         "title": "AI Integration",
         "text": "Practical AI in production: LLM-powered workflows that remove manual effort from real business processes.",
-        "points": ["OpenAI-powered complaint management and handling", "Claude API and LLM integrations, prompt engineering", "AI workflow automation"]
+        "points": ["OpenAI and Claude API integrations", "Prompt engineering for reliable production use", "AI-assisted workflow and business-process automation"]
       },
       {
         "id": "cross-platform",
@@ -166,7 +166,7 @@
         "number": "06",
         "title": "Architecture & Technical Leadership",
         "text": "Multi-module system design, granular access control and end-to-end ownership from requirements to operations.",
-        "points": ["RBAC for 20+ user roles with granular permissions", "Modular, event-driven and multi-tenant architectures", "Stakeholder engagement and live production support"]
+        "points": ["RBAC with granular roles and permissions", "Modular, event-driven and multi-tenant architectures", "Stakeholder alignment and live production support"]
       }
     ]
   },

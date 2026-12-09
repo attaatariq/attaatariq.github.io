@@ -1,7 +1,7 @@
 // First-visit welcome dialog: split layout with cover portrait + hire-inspired pitch.
-import { createDialog } from './dialog.js?v=2.0.11';
-import { esc, html, resolve, qs } from './dom.js?v=2.0.11';
-import { icon } from './icons.js?v=2.0.11';
+import { createDialog } from './dialog.js?v=2.0.12';
+import { esc, html, resolve, qs } from './dom.js?v=2.0.12';
+import { icon } from './icons.js?v=2.0.12';
 
 const STORAGE_KEY = 'attaatariq:welcome-v1';
 

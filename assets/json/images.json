@@ -1031,23 +1031,23 @@
       ]
     },
     "assets/image/covers/about.png": {
-      "width": 1151,
-      "height": 1234,
+      "width": 1086,
+      "height": 1448,
       "variants": [
         {
           "src": "assets/image/covers/optimized/about-480.webp",
           "width": 480,
-          "height": 515
+          "height": 640
         },
         {
           "src": "assets/image/covers/optimized/about-800.webp",
           "width": 800,
-          "height": 858
+          "height": 1067
         },
         {
-          "src": "assets/image/covers/optimized/about-1151.webp",
-          "width": 1151,
-          "height": 1234
+          "src": "assets/image/covers/optimized/about-1086.webp",
+          "width": 1086,
+          "height": 1448
         }
       ]
     },
@@ -1085,17 +1085,6 @@
           "src": "assets/image/covers/optimized/hero-526.webp",
           "width": 526,
           "height": 700
-        }
-      ]
-    },
-    "assets/image/covers/image-roud.png": {
-      "width": 400,
-      "height": 400,
-      "variants": [
-        {
-          "src": "assets/image/covers/optimized/image-roud-400.webp",
-          "width": 400,
-          "height": 400
         }
       ]
     },

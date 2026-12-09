@@ -1,7 +1,7 @@
 // Progressive Web App: service worker registration, update prompts,
 // install prompt handling and online/offline notices.
-import { ROOT, qsa, resolve } from './dom.js?v=2.0.11';
-import { showToast } from './toast.js?v=2.0.11';
+import { ROOT, qsa, resolve } from './dom.js?v=2.0.12';
+import { showToast } from './toast.js?v=2.0.12';
 
 let deferredPrompt = null;
 let reloading = false;

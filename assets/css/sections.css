@@ -118,10 +118,40 @@
   padding-inline: 1.2rem 1.15rem;
 }
 
+.hero__cta-short {
+  display: none;
+}
+
 @media (max-width: 719px) {
+  .hero__actions {
+    flex-wrap: nowrap;
+    gap: var(--s-2);
+  }
+
   .hero__actions .btn {
-    padding-inline: 1rem 1.05rem;
-    min-height: 44px;
+    flex: 0 0 auto;
+    padding-inline: 0.7rem 0.75rem;
+    min-height: 40px;
+    font-size: 0.9rem;
+  }
+
+  .hero__actions .btn .icon--arrow,
+  .hero__actions .btn .icon--download {
+    display: none;
+  }
+
+  .hero__actions .link-arrow {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 0.9rem;
+  }
+
+  .hero__cta-full {
+    display: none;
+  }
+
+  .hero__cta-short {
+    display: inline;
   }
 }
 

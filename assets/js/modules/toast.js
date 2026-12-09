@@ -1,5 +1,5 @@
 // Lightweight, accessible toast notifications.
-import { esc, qs } from './dom.js?v=2.0.12';
+import { esc, qs } from './dom.js?v=2.0.13';
 
 function region() {
   let el = qs('.toast-region');

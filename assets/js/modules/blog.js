@@ -1,8 +1,8 @@
 // Blog page: JSON-driven post list with tag filtering and article dialogs.
-import { esc, html, render, resolve, qs, qsa } from './dom.js?v=2.0.12';
-import { icon } from './icons.js?v=2.0.12';
-import { postCard, bindPostCards, openArticle } from './posts.js?v=2.0.12';
-import { observeReveals } from './motion.js?v=2.0.12';
+import { esc, html, render, resolve, qs, qsa } from './dom.js?v=2.0.13';
+import { icon } from './icons.js?v=2.0.13';
+import { postCard, bindPostCards, openArticle } from './posts.js?v=2.0.13';
+import { observeReveals } from './motion.js?v=2.0.13';
 
 export function renderBlog({ blog }) {
   const posts = [...(blog.posts || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)));

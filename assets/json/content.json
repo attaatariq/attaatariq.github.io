@@ -206,7 +206,25 @@
   },
   "domains": {
     "title": "Domain experience",
-    "items": ["Government & Public Sector", "SaaS Platforms", "FinTech Applications", "AI-Powered Business Solutions", "Workflow Automation Systems", "E-Commerce & Subscription Platforms", "Education Technology", "Human Resource Management (HRM)", "Logistics & Transportation", "Healthcare & Laboratory Systems", "Real Estate Platforms", "Membership & Event Management", "Marketing Technology", "Inventory Management Systems", "Welfare & Grants Management", "Animal Welfare Systems"]
+    "intro": "Industries and product areas where I have designed, shipped and supported production systems.",
+    "items": [
+      { "id": "government", "label": "Government & Public Sector", "icon": "building" },
+      { "id": "saas", "label": "SaaS Platforms", "icon": "layers" },
+      { "id": "fintech", "label": "FinTech Applications", "icon": "card" },
+      { "id": "ai", "label": "AI-Powered Business Solutions", "icon": "spark" },
+      { "id": "workflow", "label": "Workflow Automation Systems", "icon": "workflow" },
+      { "id": "ecommerce", "label": "E-Commerce & Subscription Platforms", "icon": "cart" },
+      { "id": "education", "label": "Education Technology", "icon": "book" },
+      { "id": "hrm", "label": "Human Resource Management (HRM)", "icon": "users" },
+      { "id": "logistics", "label": "Logistics & Transportation", "icon": "truck" },
+      { "id": "healthcare", "label": "Healthcare & Laboratory Systems", "icon": "heart-pulse" },
+      { "id": "realestate", "label": "Real Estate Platforms", "icon": "home" },
+      { "id": "events", "label": "Membership & Event Management", "icon": "award" },
+      { "id": "martech", "label": "Marketing Technology", "icon": "megaphone" },
+      { "id": "inventory", "label": "Inventory Management Systems", "icon": "package" },
+      { "id": "welfare", "label": "Welfare & Grants Management", "icon": "hand-heart" },
+      { "id": "animal", "label": "Animal Welfare Systems", "icon": "paw" }
+    ]
   },
   "experience": {
     "eyebrow": "Experience",

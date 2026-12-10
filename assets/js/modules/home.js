@@ -247,8 +247,19 @@ function renderSkills(content) {
       <p class="visually-hidden" aria-live="polite" id="skills-status"></p>
       <div class="skills__board" id="skills-board"></div>
       <div class="domains" data-reveal>
-        <h3>${esc(domains.title)}</h3>
-        <ul>${domains.items.map((d) => `<li>${esc(d)}</li>`).join('')}</ul>
+        <header class="domains__head">
+          <div>
+            <h3>${esc(domains.title)}</h3>
+            ${domains.intro ? `<p class="domains__intro">${esc(domains.intro)}</p>` : ''}
+          </div>
+          <span class="domains__count" aria-hidden="true">${String(domains.items.length).padStart(2, '0')}</span>
+        </header>
+        <ul class="domains__grid" role="list">
+          ${domains.items.map((d, i) => `<li class="domain" style="--domain-i:${i}">
+            <span class="domain__icon">${icon(d.icon)}</span>
+            <span class="domain__label">${esc(d.label)}</span>
+          </li>`).join('')}
+        </ul>
       </div>
     </div>`);
 

@@ -661,6 +661,32 @@
         { "src": "assets/image/work/Preface3.2.png", "alt": "About section: 'Freelance bidding. Project acquisition. Clear communication.'", "caption": "About section." },
         { "src": "assets/image/work/Preface3.3.png", "alt": "Tools and platforms section with a filterable grid of Freelancer.com, Upwork, Fiverr, Teams, Slack and more", "caption": "Filterable tools and platforms directory." }
       ]
+    },
+    {
+      "slug": "salaal-hamza-portfolio",
+      "title": "Salaal Hamza Sultan — ACCA Student Portfolio",
+      "client": "Salaal Hamza Sultan",
+      "group": "independent",
+      "categories": ["web-experience", "education"],
+      "featured": false,
+      "summary": "Personal brand platform for an ACCA student, Hafiz-e-Quran and aspiring finance professional, presenting study, faith and professional development in one disciplined profile.",
+      "links": [{ "label": "salaalhamza.github.io", "url": "https://salaalhamza.github.io" }],
+      "overview": "A portfolio for Salaal Hamza Sultan, an ACCA student at SKANS School of Accountancy in Multan. The site presents a profile shaped by study, faith and discipline: ACCA progress, Matric Science, complete Hifz of the Holy Quran, employability training, martial-arts discipline and workplace competencies.",
+      "stack": ["HTML5", "CSS3", "JavaScript (ES modules)", "JSON-driven content", "PWA (Web App Manifest)", "GitHub Pages"],
+      "responsibilities": [
+        "Hero with ACCA status, Hafiz-e-Quran badge (100/100 · Mumtaz), papers passed and Paras memorized.",
+        "About section with career vision for ethical accounting and finance practice.",
+        "Academic path: ACCA at SKANS (January 2026–present, 2 of 17 examinations) and Matriculation Science (Biology) at BISE Dera Ghazi Khan.",
+        "Dedicated Hifz-e-Quran section covering all 30 Paras, 2018–2023 completion, Wifaq-ul-Madaris Al-Arabia Pakistan, and the Shahadat-e-Hifz-ul-Quran-ul-Kareem certificate details.",
+        "Developing Employability Skills Program (communication, computer literacy and professional grooming), Taekwondo Red Belt, and professional, personal and academic competencies.",
+        "Contact section with email, phone and online presence for students, educators and accounting professionals."
+      ],
+      "impact": ["Gives a student a credible public profile that presents academic progress, religious achievement and professional development in one place."],
+      "images": [
+        { "src": "assets/image/work/Preface4.1.png", "alt": "Salaal Hamza Sultan portfolio hero with portrait, ACCA status and stats for papers passed and Paras memorized", "caption": "Hero with Hafiz-e-Quran badge and ACCA / Hifz progress." },
+        { "src": "assets/image/work/Preface4.2.png", "alt": "About section: 'A profile shaped by study, faith, and discipline' with a portrait and career vision panel", "caption": "About section with career vision." },
+        { "src": "assets/image/work/Preface4.3.png", "alt": "Hifz-e-Quran section with 30-Para grid and official Shahadat certificate showing 100/100 Mumtaz", "caption": "Hifz section and Shahadat-e-Hifz-ul-Quran-ul-Kareem certificate." }
+      ]
     }
   ]
 }

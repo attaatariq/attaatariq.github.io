@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-22",
   "images": {
     "assets/image/work/ADA1.jpg": {
       "width": 1664,
@@ -795,6 +795,69 @@
         {
           "src": "assets/image/work/optimized/Preface3.3-1899.webp",
           "width": 1899,
+          "height": 944
+        }
+      ]
+    },
+    "assets/image/work/Preface4.1.png": {
+      "width": 1766,
+      "height": 941,
+      "variants": [
+        {
+          "src": "assets/image/work/optimized/Preface4.1-640.webp",
+          "width": 640,
+          "height": 341
+        },
+        {
+          "src": "assets/image/work/optimized/Preface4.1-1200.webp",
+          "width": 1200,
+          "height": 639
+        },
+        {
+          "src": "assets/image/work/optimized/Preface4.1-1766.webp",
+          "width": 1766,
+          "height": 941
+        }
+      ]
+    },
+    "assets/image/work/Preface4.2.png": {
+      "width": 1758,
+      "height": 944,
+      "variants": [
+        {
+          "src": "assets/image/work/optimized/Preface4.2-640.webp",
+          "width": 640,
+          "height": 344
+        },
+        {
+          "src": "assets/image/work/optimized/Preface4.2-1200.webp",
+          "width": 1200,
+          "height": 644
+        },
+        {
+          "src": "assets/image/work/optimized/Preface4.2-1758.webp",
+          "width": 1758,
+          "height": 944
+        }
+      ]
+    },
+    "assets/image/work/Preface4.3.png": {
+      "width": 1721,
+      "height": 944,
+      "variants": [
+        {
+          "src": "assets/image/work/optimized/Preface4.3-640.webp",
+          "width": 640,
+          "height": 351
+        },
+        {
+          "src": "assets/image/work/optimized/Preface4.3-1200.webp",
+          "width": 1200,
+          "height": 658
+        },
+        {
+          "src": "assets/image/work/optimized/Preface4.3-1721.webp",
+          "width": 1721,
           "height": 944
         }
       ]
